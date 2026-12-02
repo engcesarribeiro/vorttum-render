@@ -1,7 +1,5 @@
-pasta=videos/dilema-100k-5m-en
-qualidade=final
+pasta=videos/triangulos-ondas-en
+qualidade=rascunho
 vertical=false
-fps=60
-alvo=30
-privado=true
-# revisão 4 do final 1080p60 do VORTTUM 004 (encerramento sem chamada a outro vídeo); privado, só artefato
+skill_ref=main
+# rascunho 960x540 30 fps de triangulos e ondas (20 partes Remotion)
