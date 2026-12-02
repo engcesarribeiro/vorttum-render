@@ -3,6 +3,7 @@
 from pathlib import Path
 
 from explainer import *
+import vorttum  # noqa: F401
 
 F = falas_do_roteiro(Path(__file__).parent / "roteiro.md")
 VOZ = "en-US-AndrewMultilingualNeural"
