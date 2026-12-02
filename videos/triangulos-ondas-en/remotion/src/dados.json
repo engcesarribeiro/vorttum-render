@@ -1,0 +1,3132 @@
+{
+ "cenas": {
+  "V01a_Parte": [
+   {
+    "id": "V01-F01",
+    "fala": 0,
+    "trecho": "A triangle has straight sides and sharp corners. So why is its math so good at describing smooth waves, like sound, Wi-Fi, and light?",
+    "variante": "v_colagem",
+    "base": "colagem",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "why",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "straight sides",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "smooth waves",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "sound",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "wifi",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "light",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V01-F02A",
+    "fala": 1,
+    "trecho": "With a pure tone, the air pressure next to your ear rises and falls along this curve.",
+    "variante": "v_remotion",
+    "base": "recorte",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "air pressure",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "rises and falls",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "curve",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V01-F02B",
+    "fala": 1,
+    "trecho": "The radio signal from your router is built on it.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "radio signal",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "router",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "built",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "built on it",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V01-F02C",
+    "fala": 1,
+    "trecho": "Light can be described with it too. And not one of those things contains a triangle you could point to.",
+    "variante": "v_marfim",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "light",
+      false
+     ],
+     [
+      [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "described",
+      true
+     ],
+     [
+      [
+       22
+      ],
+      "described",
+      false
+     ],
+     [
+      [
+       23
+      ],
+      "not one of those",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V01b_Parte": [
+   {
+    "id": "V01-F03",
+    "fala": 0,
+    "trecho": "The missing piece is a single moving dot. Once you see what it draws, the corners and the curves stop looking like opposites. Then we'll put numbers on it, and use it to make one sound erase another.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       2
+      ],
+      "moving dot",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "corners",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "curves",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "curves",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "numbers",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V02a_Parte": [
+   {
+    "id": "V02-F01",
+    "fala": 0,
+    "trecho": "The starting point is a right triangle. Let's pick one of its two smaller angles. The longest side is called the hypotenuse, and the side facing your angle is called the opposite side. The opposite side divided by the hypotenuse gives the sine of that angle.",
+    "variante": "v_quadro",
+    "base": "quadro",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "smaller angles",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "hypotenuse",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "opposite side",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "divided by",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V02-F02",
+    "fala": 1,
+    "trecho": "In a triangle with sides three, four, and five, we're using the angle across from the side of length three. Three divided by five is zero point six. So the sine of that angle, which is about thirty-six point nine degrees, is zero point six.",
+    "variante": "v_papel",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "three four",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "four and five",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "five",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "three divided",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "zero point six",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "thirtysix",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V02-F03A",
+    "fala": 2,
+    "trecho": "Scale the drawing up ten times and its sides measure thirty, forty, and fifty.",
+    "variante": "v_colagem",
+    "base": "colagem",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "thirty",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "forty",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "fifty",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "scale",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "thirty forty",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "fifty",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V02-F03B",
+    "fala": 2,
+    "trecho": "It could just as easily shrink to the size of a fingernail. The opposite side and the hypotenuse change together, so their ratio doesn't budge. That's the quiet superpower here. Sine doesn't care how big the triangle is. It only cares about the angle.",
+    "variante": "v_marfim",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "shrink",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "fingernail",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "ratio",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "sine doesnt care",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V02b_Parte": [
+   {
+    "id": "V02-F04",
+    "fala": 0,
+    "trecho": "Its partner, the cosine, does the same job with the side next to the angle, which here is four divided by five, or zero point eight. So sine and cosine are really a translation tool. You give them an angle, and they hand back how much of a slanted length points up, and how much points sideways.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       2
+      ],
+      "cosine",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "sideways",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "sine and cosine",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "points up",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "slanted",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "slanted",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V02-F05",
+    "fala": 1,
+    "trecho": "But there's a catch. Inside a right triangle, that angle has to stay between zero and ninety degrees. A wave goes on and on. So what could the sine of a hundred and twenty degrees possibly mean? Or of a thousand?",
+    "variante": "v_quadro",
+    "base": "lousa",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "zero and ninety",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "hundred and twenty",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "thousand",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V03a_Parte": [
+   {
+    "id": "V03-F01",
+    "fala": 0,
+    "trecho": "Here's the move that changes everything. A circle of radius one gives us room to turn. The dot starts on the right edge, with a line connecting it to the center. As the dot travels counterclockwise, that line sweeps out an angle that can be anything you like.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "radius one",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "right edge",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "angle",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "counterclockwise",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      960,
+      560,
+      340,
+      55,
+      0,
+      -1
+     ]
+    ]
+   },
+   {
+    "id": "V03-F02",
+    "fala": 1,
+    "trecho": "A vertical line down to the horizontal axis makes a right triangle inside the circle. Its hypotenuse is the radius, which is one. So opposite divided by hypotenuse is just the opposite side divided by one. In other words, the sine of the angle is simply the height of the dot.",
+    "variante": "v_quadro",
+    "base": "quadro",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "hypotenuse",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "which is one",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "which is one",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "opposite divided",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "height of the dot",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      720,
+      560,
+      340,
+      55,
+      0,
+      -1
+     ]
+    ]
+   }
+  ],
+  "V03b_Parte": [
+   {
+    "id": "V03-F03A",
+    "fala": 0,
+    "trecho": "And height still makes sense after ninety degrees. At a hundred and twenty degrees, the dot is on the way down, about zero point eight six six above the axis.",
+    "variante": "v_remotion",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "height still",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "hundred and twenty",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "zero point eight",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "above the axis",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      960,
+      590,
+      340,
+      120,
+      0,
+      -1
+     ]
+    ]
+   },
+   {
+    "id": "V03-F03B",
+    "fala": 0,
+    "trecho": "At two hundred and ten degrees, it's below the axis, at negative one half. Negative doesn't mean anything strange. It just means below the middle line.",
+    "variante": "v_doc",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "two hundred and ten",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "negative one half",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "anything strange",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "below the middle",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      960,
+      520,
+      340,
+      210,
+      0,
+      -1
+     ]
+    ]
+   },
+   {
+    "id": "V03-F04",
+    "fala": 1,
+    "trecho": "After three hundred and sixty degrees, the dot is back where it began, and it does the whole thing again. A thousand degrees is just two full turns plus two hundred and eighty more. The triangle gave us the definition, and the circle lets it run forever.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "thousand degrees",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "two full turns",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "two full turns",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "two hundred and eighty",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "circle lets",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      620,
+      540,
+      300,
+      1000,
+      0,
+      -1
+     ]
+    ]
+   }
+  ],
+  "V04a_Parte": [
+   {
+    "id": "V04-F01A",
+    "fala": 0,
+    "trecho": "The dot keeps turning at a steady speed. This time, we're only recording its height. Up. Slower near the top. Back down, fast through the middle. Slower near the bottom. And up again.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       25
+      ],
+      "recording its height",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23
+      ],
+      "up",
+      true
+     ],
+     [
+      [
+       24
+      ],
+      "up",
+      false
+     ],
+     [
+      [
+       26
+      ],
+      "and up again",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V04-F01B",
+    "fala": 0,
+    "trecho": "What shape will those heights make when we connect them?",
+    "variante": "v_marfim",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       24
+      ],
+      "what shape",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      "heights",
+      true
+     ],
+     [
+      [
+       23
+      ],
+      "connect",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V04-F02",
+    "fala": 1,
+    "trecho": "The height traces a sine wave. The dot went around the circle at a steady pace. The curve appeared when we graphed its height against time.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       4
+      ],
+      "traces a sine wave",
+      false
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "steady pace",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "height traces",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "curve appeared",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      500,
+      560,
+      280,
+      740.43,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "V04-F03",
+    "fala": 2,
+    "trecho": "The numbers let us check. With a steady spin, each step of thirty degrees takes the same amount of time. At the start, the height is zero. One step later, it's zero point five. Two steps, about zero point eight six six. Three steps, exactly one.",
+    "variante": "v_quadro",
+    "base": "lousa",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "thirty degrees",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "numbers",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "height is zero",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "zero point five",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "two steps",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "three steps",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V04b_Parte": [
+   {
+    "id": "V04-F04",
+    "fala": 0,
+    "trecho": "The interesting part is how much height each step adds. The first adds zero point five. The second adds only about zero point three seven. The third adds barely zero point one three. Same time, same distance along the circle, but less and less of that motion points upward. Near the top, the dot is mostly moving sideways. That's why the wave has a rounded crest instead of a spike.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "how much height",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "how much height",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "first adds",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "second adds",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "third adds",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "near the top",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "mostly moving sideways",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V04-F05A",
+    "fala": 1,
+    "trecho": "And this one picture gives you the three knobs of any sine wave. A bigger circle gives a taller wave. That's amplitude.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "three knobs",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "taller wave",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "amplitude",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "amplitude",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      480,
+      560,
+      280,
+      720,
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "id": "V04-F05B",
+    "fala": 1,
+    "trecho": "A faster spin brings the crests closer together. Frequency counts the cycles per second, in hertz.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       2
+      ],
+      "faster spin",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "frequency",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      420,
+      560,
+      240,
+      1800,
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "id": "V04-F05C",
+    "fala": 1,
+    "trecho": "A different starting point shifts the wave in time. That starting angle is its initial phase.",
+    "variante": "v_marfim",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       3
+      ],
+      "starting point",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "starting point",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "shifts the wave",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "initial phase",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      470,
+      540,
+      250,
+      720,
+      60,
+      3
+     ]
+    ]
+   }
+  ],
+  "V05a_Parte": [
+   {
+    "id": "V05-F01",
+    "fala": 0,
+    "trecho": "Take a pure tone at four hundred and forty hertz, the A that many orchestras tune to. In our circle picture, the dot is going around four hundred and forty times every second.",
+    "variante": "v_colagem",
+    "base": "retro",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "four hundred and forty",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      "the a that",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "pure tone",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "take",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "every second",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V05-F02A",
+    "fala": 1,
+    "trecho": "So one full cycle lasts one four hundred and fortieth of a second, about two point two seven thousandths of a second.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "one four hundred",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "full cycle",
+      false
+     ],
+     [
+      [
+       3,
+       4,
+       5
+      ],
+      "two point two",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "two point two",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V05-F02B",
+    "fala": 1,
+    "trecho": "If the cycle starts at normal pressure and heading up, then about zero point five seven milliseconds later, the pressure hits its peak. After half a cycle, it's back to normal, and then it dips below.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       8
+      ],
+      "cycle",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "starts at normal",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "zero point five",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "peak",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "half a cycle",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "back to normal",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "dips below",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "dips below",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V05b_Parte": [
+   {
+    "id": "V05-F03A",
+    "fala": 0,
+    "trecho": "The size of that wiggle is tiny. As an example, suppose the pressure swings a tenth of a pascal above and below normal. Normal atmospheric pressure is about a hundred and one thousand pascals, so the ripple is roughly one part in a million.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       5
+      ],
+      "example",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "swings",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "atmospheric pressure",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "one part in a million",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V05-F03B",
+    "fala": 0,
+    "trecho": "Yet that's around seventy-one decibels, clearly audible.",
+    "variante": "v_doc",
+    "base": "jornal",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "clearly",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "seventyone",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "seventyone",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "decibels",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "decibels",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V05-F04",
+    "fala": 1,
+    "trecho": "Here's the part people often get wrong. The air is not snaking toward you in the shape of that curve. In a sound wave in air, the molecules, on top of their random jiggling, are nudged back and forth along the direction the sound travels. They bunch up, then spread out. The curve is a graph of the pressure. It's a record of crowding, not a photo of anything shaped like a hill.",
+    "variante": "v_colagem",
+    "base": "recorte",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "heres the part",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "molecules",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "bunch up",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "curve is a graph",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V06a_Parte": [
+   {
+    "id": "V06-F01A",
+    "fala": 0,
+    "trecho": "So far, our graph has had time running along the bottom. It answers one question: what happens at this one spot, moment after moment?",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "one question",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "what happens",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "moment after moment",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V06-F01B",
+    "fala": 0,
+    "trecho": "There's a second question that produces an almost identical picture. If you could freeze a single instant, what would the pressure be at every position across the room?",
+    "variante": "v_quadro",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "freeze",
+      false
+     ],
+     [
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "every position",
+      true
+     ],
+     [
+      [
+       2
+      ],
+      "every position",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V06-F02",
+    "fala": 1,
+    "trecho": "Now the horizontal axis is measured in meters, not seconds. The distance from one crest to the next is called the wavelength. In air at twenty degrees Celsius, or sixty-eight Fahrenheit, sound travels about three hundred and forty-three meters per second. At four hundred and forty cycles a second, that gives us about zero point seven eight meters per cycle. That's a bit over two and a half feet.",
+    "variante": "v_remotion",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "horizontal axis",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "one crest to the next",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "wavelength",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "twenty degrees",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "cycles a second",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "crest",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V06b_Parte": [
+   {
+    "id": "V06-F03",
+    "fala": 0,
+    "trecho": "The two pictures are linked by travel. A second listener is one meter farther from the source. The same pattern reaches them about two point nine two milliseconds later. That's more than one whole cycle at this pitch, so their wiggle is shifted compared with yours.",
+    "variante": "v_remotion",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "one meter farther",
+      false
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "linked by travel",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "same pattern",
+      false
+     ],
+     [
+      [
+       5,
+       6,
+       7,
+       8
+      ],
+      "two point nine",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V06-F04",
+    "fala": 1,
+    "trecho": "One expression can hold both views. Inside the sine, one part counts turns as time passes, and another part counts turns as you move through space. A snapshot shows the wave across the room. A measurement at one spot shows how it changes over time. Same shape, different axis, and mixing them up is the fastest way to get confused.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "one expression",
+      false
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "time passes",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "through space",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "snapshot",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "one spot",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V07a_Parte": [
+   {
+    "id": "V07-F01A",
+    "fala": 0,
+    "trecho": "Let's line up wavelengths on one ruler, one meter long. Our sound wave takes up about seventy-eight centimeters.",
+    "variante": "v_colagem",
+    "base": "colagem",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "one ruler",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "one meter long",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "our sound",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      "seventyeight",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V07-F01B",
+    "fala": 0,
+    "trecho": "A Wi-Fi signal at two point four gigahertz, which means two point four billion cycles per second, has a wavelength of about twelve and a half centimeters. At five gigahertz, it's about six.",
+    "variante": "v_blueprint",
+    "base": "terminal",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "wifi",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "two point four gigahertz",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "five gigahertz",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "wifi",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V07-F02",
+    "fala": 1,
+    "trecho": "Green light has a wavelength of about five hundred and fifty billionths of a meter. On this ruler, you can't even see it. Roughly one point four million of those waves would fit inside a single wave of our sound. We have to zoom in about a hundred thousand times before it's more than a speck.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "green light",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "five hundred and fifty",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "cant even see",
+      false
+     ],
+     [
+      [
+       7,
+       8
+      ],
+      "one point four million",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "zoom in",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V07b_Parte": [
+   {
+    "id": "V07-F03A",
+    "fala": 0,
+    "trecho": "Wi-Fi and light are the same family: electromagnetic waves. And they don't need air.",
+    "variante": "v_papel",
+    "base": "colagem",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "same family",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "wifi",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "light",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "dont need air",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V07-F03B",
+    "fala": 0,
+    "trecho": "What rises and falls is an electric field, together with a magnetic field at right angles to it. In an ideal plane wave in empty space, the two peak together, and both are perpendicular to the direction of travel.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "electric field",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "electric field",
+      false
+     ],
+     [
+      [
+       10
+      ],
+      "electric field",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       12
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       11
+      ],
+      "right angles",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "ideal plane wave",
+      false
+     ],
+     [
+      [
+       13
+      ],
+      "peak together",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "direction of travel",
+      false
+     ],
+     [
+      [
+       8,
+       9
+      ],
+      "direction of travel",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V07-F04",
+    "fala": 1,
+    "trecho": "So when you see a wavy drawing of light, don't picture a beam slithering side to side. The height of that curve is the strength and direction of a field at each point, not a distance that anything moved.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "wavy drawing",
+      false
+     ],
+     [
+      [
+       22
+      ],
+      "slithering",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "height of that curve",
+      false
+     ],
+     [
+      [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "strength and direction",
+      true
+     ],
+     [
+      [
+       24
+      ],
+      "not a distance",
+      false
+     ],
+     [
+      [
+       23
+      ],
+      "light",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V07-F05",
+    "fala": 2,
+    "trecho": "One more honest detail. A real Wi-Fi signal isn't one endless, perfect sine. Modern Wi-Fi can carry data by changing the amplitude and phase of many closely spaced frequencies, called subcarriers. But sines and cosines are still the language used to build it and to take it apart again.",
+    "variante": "v_remotion",
+    "base": "darkui",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "honest detail",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      "changing the amplitude",
+      true
+     ],
+     [
+      [
+       5,
+       6,
+       7
+      ],
+      "changing the amplitude",
+      false
+     ],
+     [
+      [
+       8,
+       9,
+       10,
+       11
+      ],
+      "frequencies",
+      true
+     ],
+     [
+      [
+       12
+      ],
+      "subcarriers",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V08a_Parte": [
+   {
+    "id": "V08-F01",
+    "fala": 0,
+    "trecho": "The spinning dot isn't only a drawing trick. Sometimes there really is something going around. Picture a loop of wire turning at a steady speed inside a uniform magnetic field. That's the heart of an idealized electric generator.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "loop of wire",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "magnetic field",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "idealized",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V08-F02",
+    "fala": 1,
+    "trecho": "Flux describes how much magnetic field passes through the loop. When the loop faces the field head-on, the flux is at its maximum. A quarter turn later, the loop is edge-on, and the flux is zero. The graph of flux against time is a cosine, the same wave as before, just starting at the top.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       2
+      ],
+      "flux",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "headon",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "maximum",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "edgeon",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "edgeon",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "graph of flux",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "cosine",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V08-F03A",
+    "fala": 2,
+    "trecho": "But the voltage doesn't follow the amount of flux. It follows how fast the flux is changing. When the flux is at its peak, it has momentarily stopped changing, so the voltage is zero.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0,
+       1
+      ],
+      "amount of flux",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "voltage",
+      false
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "how fast",
+      false
+     ],
+     [
+      [
+       4,
+       5,
+       6
+      ],
+      "at its peak",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "voltage is zero",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V08-F03B",
+    "fala": 2,
+    "trecho": "When the flux crosses zero, it's changing fastest, so the voltage peaks. The two waves are a quarter of a cycle apart.",
+    "variante": "v_remotion",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       4,
+       5,
+       6
+      ],
+      "crosses zero",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "voltage peaks",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "quarter of a cycle",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V08b_Parte": [
+   {
+    "id": "V08-F04A",
+    "fala": 0,
+    "trecho": "For example, a coil with a hundred turns spins sixty times a second in a magnetic field of a tenth of a tesla. Each turn encloses two hundredths of a square meter.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       5
+      ],
+      "example",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "hundred turns",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "sixty times",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "tenth of a tesla",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "two hundredths",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V08-F04B",
+    "fala": 0,
+    "trecho": "The peak voltage works out to about seventy-five volts. And it arrives about four point one seven milliseconds after the flux was at its maximum.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0,
+       1
+      ],
+      "peak voltage",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "seventyfive",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "arrives",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "four point one seven",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "maximum",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V08-F05",
+    "fala": 1,
+    "trecho": "On our circle, that's two dots turning together, a right angle apart. Their heights, after you scale each one, are the two waves. A phase difference, which sounds abstract, is just the angle between the dots. And that angle is about to do something surprising.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       1
+      ],
+      "two dots",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "two dots",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "their heights",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "their heights",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "right angle",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      480,
+      560,
+      280,
+      720,
+      90,
+      -1
+     ],
+     [
+      480,
+      560,
+      280,
+      720,
+      0,
+      -1
+     ]
+    ]
+   }
+  ],
+  "V09a_Parte": [
+   {
+    "id": "V09-F01",
+    "fala": 0,
+    "trecho": "Two identical speakers play the same four hundred and forty hertz tone, in step with each other. At a listening point where the waves arrive with equal amplitude and there are no echoes, the pressure changes simply add.",
+    "variante": "v_colagem",
+    "base": "recorte",
+    "anc": [
+     [
+      [
+       3
+      ],
+      "same four hundred",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "waves arrive",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "no echoes",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "listening point",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F02",
+    "fala": 1,
+    "trecho": "If both paths are the same length, the crests arrive together. Each wave has a height of one, and the sum has a height of two. The two dots on the circle are sitting right on top of each other.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "both paths",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "both paths",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "sum",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "height of two",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F03A",
+    "fala": 2,
+    "trecho": "Slide one speaker straight back by half a wavelength, about thirty-nine centimeters. The volume is adjusted so the waves still reach the listener with equal amplitude.",
+    "variante": "v_blueprint",
+    "base": "blueprint",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "slide one speaker",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "thirtynine",
+      false
+     ],
+     [
+      [
+       3,
+       4,
+       5
+      ],
+      "volume is adjusted",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "listener",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F03B",
+    "fala": 2,
+    "trecho": "One crest now arrives with the other speaker's trough. What pressure change is left?",
+    "variante": "v_marfim",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       1,
+       2
+      ],
+      "one crest",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "trough",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "what pressure",
+      false
+     ],
+     [
+      [
+       5,
+       6,
+       7
+      ],
+      "what pressure",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F03C",
+    "fala": 2,
+    "trecho": "The changes add to zero. On the circle, the dots are on opposite sides, so one is always as far above the line as the other is below. At that spot, in our ideal setup, the tone vanishes.",
+    "variante": "v_bauhaus",
+    "base": "bauhaus",
+    "anc": [
+     [
+      [
+       1,
+       2
+      ],
+      "changes add",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "add to zero",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "add to zero",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "opposite sides",
+      false
+     ],
+     [
+      [
+       0
+      ],
+      "tone vanishes",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V09b_Parte": [
+   {
+    "id": "V09-F04A",
+    "fala": 0,
+    "trecho": "And in between, you can predict it. A quarter-cycle apart, the combined height is about one point four one. A third of a cycle apart, it's exactly one, the same as a single speaker.",
+    "variante": "v_quadro",
+    "base": "quadro",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "predict",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "quartercycle",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "one point four",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "third of a cycle",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "exactly one",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F04B",
+    "fala": 0,
+    "trecho": "The same result comes from adding the two arrows tip to tail.",
+    "variante": "v_remotion",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "same result",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "adding the two",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "adding the two",
+      false
+     ],
+     [
+      [
+       9
+      ],
+      "adding the two",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "two arrows",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "two arrows",
+      false
+     ],
+     [
+      [
+       10
+      ],
+      "two arrows",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "arrows tip",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "arrows tip",
+      false
+     ],
+     [
+      [
+       11
+      ],
+      "arrows tip",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "to tail",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "to tail",
+      false
+     ],
+     [
+      [
+       12
+      ],
+      "to tail",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V09-F05",
+    "fala": 1,
+    "trecho": "The energy hasn't been destroyed. Move a little, and the path difference changes, so you find places where the sound is stronger. In a real room, echoes and unequal volumes usually leave something behind. Noise-canceling headphones chase the same idea, making a pressure wave that opposes the noise right where your ear is.",
+    "variante": "v_colagem",
+    "base": "jornal",
+    "anc": [
+     [
+      [
+       1205,
+       1206
+      ],
+      "energy",
+      false
+     ],
+     [
+      [
+       1200,
+       1201
+      ],
+      "path difference",
+      false
+     ],
+     [
+      [
+       1203
+      ],
+      "stronger",
+      false
+     ],
+     [
+      [
+       1202
+      ],
+      "something behind",
+      false
+     ],
+     [
+      [
+       1204
+      ],
+      "right where",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V10a_Parte": [
+   {
+    "id": "V10-F01A",
+    "fala": 0,
+    "trecho": "Here's a final twist on the corners and the curves. A smooth sine is joined by a smaller one at three times the frequency. Then another comes in at five times the frequency.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "smooth sine",
+      false
+     ],
+     [
+      [
+       4
+      ],
+      "smooth sine",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "smooth sine",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "three times",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "five times",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V10-F01B",
+    "fala": 0,
+    "trecho": "The sum creeps toward a square wave, with flat tops and steep walls.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "sum",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "creeps",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "square wave",
+      false
+     ],
+     [
+      [
+       3
+      ],
+      "flat tops",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V10-F02",
+    "fala": 1,
+    "trecho": "At the middle of the flat top, the target is one. With one sine, you get about one point two seven. With two, about zero point eight five. With three, about one point one. It overshoots, undershoots, and slowly closes in. This is the doorway to Fourier analysis: breaking a repeating signal into simple turning dots of different speeds and sizes.",
+    "variante": "v_marfim",
+    "base": "papel",
+    "anc": [
+     [
+      [
+       2
+      ],
+      "target is one",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "target is one",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "one sine",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "with two",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "with three",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "middle",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ],
+  "V10b_Parte": [
+   {
+    "id": "V10-F03A",
+    "fala": 0,
+    "trecho": "And why does nature keep landing on this shape? Very often, something gets pushed away from its resting state, and it's pulled back in proportion to how far it went. A mass on an ideal spring is the classic case.",
+    "variante": "v_quadro",
+    "base": "quadro",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "resting state",
+      false
+     ],
+     [
+      [
+       1
+      ],
+      "pulled back",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "proportion",
+      false
+     ],
+     [
+      [
+       3,
+       4,
+       5
+      ],
+      "proportion",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "resting state",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "ideal spring",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V10-F03B",
+    "fala": 0,
+    "trecho": "The motion that rule produces is exactly the height of our turning dot. Many things behave this way, at least for small disturbances.",
+    "variante": "v_doc",
+    "base": "documentario",
+    "anc": [
+     [
+      [
+       0,
+       1
+      ],
+      "turning dot",
+      false
+     ],
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "height of our",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "small disturbances",
+      false
+     ]
+    ],
+    "orb": [
+     [
+      1360,
+      540,
+      320,
+      150,
+      0,
+      -1
+     ]
+    ]
+   },
+   {
+    "id": "V10-F04",
+    "fala": 1,
+    "trecho": "So the triangle was never claiming that waves have corners. It gave us a way to measure height from an angle. The circle let that angle keep turning. And time stretched the turning into a wave. Pressure in air, voltage in a coil, fields in light: different things being measured, one shared rhythm.",
+    "variante": "v_papel",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       0,
+       1
+      ],
+      "height from an angle",
+      false
+     ],
+     [
+      [
+       2
+      ],
+      "height from an angle",
+      false
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "time stretched",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "into a wave",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "pressure in air",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "voltage in a coil",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "fields in light",
+      false
+     ]
+    ],
+    "orb": []
+   },
+   {
+    "id": "V10-F05",
+    "fala": 2,
+    "trecho": "Now it's your turn. You're standing in that silent spot, with both speakers still playing. Someone switches one of them off. Does what you hear get louder or quieter, and how would you explain it with the two dots on the circle?",
+    "variante": "v_marfim",
+    "base": "envelhecido",
+    "anc": [
+     [
+      [
+       0
+      ],
+      "both speakers",
+      false
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      "silent spot",
+      false
+     ],
+     [
+      [
+       5
+      ],
+      "silent spot",
+      false
+     ],
+     [
+      [
+       6
+      ],
+      "switches",
+      false
+     ],
+     [
+      [
+       7
+      ],
+      "louder or quieter",
+      false
+     ],
+     [
+      [
+       8
+      ],
+      "how would you",
+      false
+     ]
+    ],
+    "orb": []
+   }
+  ]
+ }
+}
