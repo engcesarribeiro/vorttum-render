@@ -5,3 +5,4 @@ skill_ref=main
 # rascunho 960x540 30 fps de triangulos e ondas (20 partes Remotion)
 # nova tentativa: cache de pacotes separado para ubuntu-24.04
 # nova tentativa: pacotes instalados direto, sem cache
+# reaproveita voz e 8 partes do 46956952807; renderiza 12

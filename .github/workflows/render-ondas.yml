@@ -1,236 +1,150 @@
-# Cópia de render.yml só para o rascunho "triangulos e ondas", fixada em ubuntu-24.04: o cache de pacotes
-# não instala nas máquinas ubuntu-26.04. Disparar: editar .github/ondas-pedido.txt e dar push em main.
+# Rascunho 540p30 de "triangulos e ondas" (só este vídeo). Reaproveita do run 46956952807 a voz e 8 partes
+# (mesmo código, roteiro e skill) e renderiza as 12 restantes. Sem LaTeX: as 20 partes são Remotion.
+# Disparar: editar .github/ondas-pedido.txt e dar push em main.
 name: Renderizar ondas (ubuntu 24.04)
 
 on:
   push:
     branches: [main]
     paths: [".github/ondas-pedido.txt"]
-  workflow_dispatch:
 
 permissions:
   contents: write
-  actions: read
+  actions: write
 
 env:
+  PASTA: videos/triangulos-ondas-en
   SKILL: .claude/skills/aula-animada
   EXPLAINER_SKILL: ${{ github.workspace }}/.claude/skills/aula-animada
   EXPLAINER_VOZ: en-US-AndrewMultilingualNeural
+  SKILL_SHA: 043881641161ef3095482bf60e7af5a472fd7535
+  ANTERIOR: "46956952807"
+  NOME: triangulos-ondas-en-rascunho-30fps
 
 jobs:
-  vozes:
+  limpar:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    outputs:
-      pasta: ${{ steps.p.outputs.pasta }}
-      qualidade: ${{ steps.p.outputs.qualidade }}
-      vertical: ${{ steps.p.outputs.vertical }}
-      fps: ${{ steps.p.outputs.fps }}
-      nome: ${{ steps.p.outputs.nome }}
-      sub: ${{ steps.p.outputs.sub }}
-      args: ${{ steps.p.outputs.args }}
-      tarefas: ${{ steps.f.outputs.tarefas }}
-      skill_sha: ${{ steps.s.outputs.sha }}
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - name: Ler pedido
-        id: p
-        run: |
-          get() { grep -E "^$1=" .github/ondas-pedido.txt | head -1 | cut -d= -f2- | tr -d '\r '; }
-          PASTA=$(get pasta); QUAL=$(get qualidade); VERT=$(get vertical); FPS=$(get fps); ALVO=$(get alvo)
-          QUAL=${QUAL:-final}; VERT=${VERT:-false}
-          if [ -z "$FPS" ]; then FPS=30; [ "$QUAL" = "previa" ] && FPS=15; fi
-          MODO=$QUAL; [ "$QUAL" = "previa" ] && MODO=preview
-          SUB=$MODO; [ "$VERT" = "true" ] && SUB="${MODO}_v"
-          ARGS=""
-          [ "$QUAL" = "final" ] && ARGS="--final --fps $FPS"
-          [ "$QUAL" = "rascunho" ] && ARGS="--rascunho"
-          [ "$VERT" = "true" ] && ARGS="$ARGS --vertical"
-          SUF=""; [ "$VERT" = "true" ] && SUF="-vertical"
-          echo "pasta=$PASTA" >> "$GITHUB_OUTPUT"; echo "qualidade=$QUAL" >> "$GITHUB_OUTPUT"
-          echo "vertical=$VERT" >> "$GITHUB_OUTPUT"; echo "fps=$FPS" >> "$GITHUB_OUTPUT"
-          echo "sub=$SUB" >> "$GITHUB_OUTPUT"; echo "args=$ARGS" >> "$GITHUB_OUTPUT"
-          echo "alvo=${ALVO:-35}" >> "$GITHUB_OUTPUT"
-          REF=$(get skill_ref); echo "skill_ref=${REF:-main}" >> "$GITHUB_OUTPUT"
-          echo "nome=$(basename "$PASTA")-$QUAL$SUF-${FPS}fps" >> "$GITHUB_OUTPUT"
-      - name: Baixar a skill aula-animada (repositório skills)
-        uses: actions/checkout@v4
-        with:
-          repository: engcesarribeiro/skills
-          ref: ${{ steps.p.outputs.skill_ref }}
-          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
-          path: _skills
-          sparse-checkout: aula-animada
-      - name: Instalar a skill e o explainer dela na pasta do vídeo
-        id: s
-        run: |
-          SHA=$(git -C _skills rev-parse HEAD); echo "sha=$SHA" >> "$GITHUB_OUTPUT"; echo "skill aula-animada @ $SHA"
-          mkdir -p .claude/skills && rm -rf "$SKILL" && mv _skills/aula-animada "$SKILL" && rm -rf _skills
-          cp -f "$SKILL/template/explainer.py" "${{ steps.p.outputs.pasta }}/explainer.py"
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - name: Instalar LaTeX, ffmpeg e Manim
-        run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends \
-            ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
-            texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
-            texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
-          pip install -q "manim==0.20.1" "pillow<12" edge-tts
-      - name: Gerar todas as vozes (em fila)
-        working-directory: ${{ steps.p.outputs.pasta }}
-        run: python "$GITHUB_WORKSPACE/$SKILL/scripts/pre_voz.py"
-      - name: Planejar as fatias
-        id: f
-        working-directory: ${{ steps.p.outputs.pasta }}
-        run: |
-          R=""; [ "${{ steps.p.outputs.vertical }}" = "true" ] && R="--vertical"
-          python "$GITHUB_WORKSPACE/$SKILL/scripts/fatias.py" plano video.py --fps ${{ steps.p.outputs.fps }} \
-            --alvo ${{ steps.p.outputs.alvo }} --out planos $R > /tmp/tarefas.json
-          echo "tarefas=$(cat /tmp/tarefas.json)" >> "$GITHUB_OUTPUT"
-          cat /tmp/tarefas.json
-          rm -rf planos/_m
-      - uses: actions/upload-artifact@v4
-        with:
-          name: vozes
-          path: |
-            ${{ steps.p.outputs.pasta }}/media/tts
-            ${{ steps.p.outputs.pasta }}/planos
-          retention-days: 2
-          if-no-files-found: error
+      - name: Cancelar o run preso na instalação
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run cancel 46958214586 -R "$GITHUB_REPOSITORY" || true
 
   cena:
-    needs: vozes
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 20
       matrix:
-        t: ${{ fromJSON(needs.vozes.outputs.tarefas) }}
+        cena: [V02a_Parte, V02b_Parte, V03a_Parte, V03b_Parte, V04a_Parte, V05a_Parte, V06a_Parte, V07a_Parte, V08b_Parte, V09b_Parte, V10a_Parte, V10b_Parte]
     steps:
       - uses: actions/checkout@v4
-      - name: Baixar a skill aula-animada (repositório skills)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: engcesarribeiro/skills
-          ref: ${{ needs.vozes.outputs.skill_sha }}
+          ref: ${{ env.SKILL_SHA }}
           ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
           path: _skills
           sparse-checkout: aula-animada
       - name: Instalar a skill e o explainer dela na pasta do vídeo
         run: |
-          SHA=$(git -C _skills rev-parse HEAD); echo "sha=$SHA" >> "$GITHUB_OUTPUT"; echo "skill aula-animada @ $SHA"
           mkdir -p .claude/skills && rm -rf "$SKILL" && mv _skills/aula-animada "$SKILL" && rm -rf _skills
-          cp -f "$SKILL/template/explainer.py" "${{ needs.vozes.outputs.pasta }}/explainer.py"
+          cp -f "$SKILL/template/explainer.py" "$PASTA/explainer.py"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Instalar LaTeX, ffmpeg e Manim
+      - name: Dependências nativas mínimas (com limite de tempo e novas tentativas)
+        timeout-minutes: 20
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends \
-            ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
-            texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
-            texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
-          pip install -q "manim==0.20.1" "pillow<12" edge-tts
+          O="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          for t in 1 2 3; do
+            sudo timeout 120 apt-get $O update -q || true
+            sudo timeout 300 apt-get $O install -y -q --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-liberation && break
+            echo "tentativa $t falhou"; sudo dpkg --configure -a || true
+          done
+          ffmpeg -version | head -1; ffprobe -version | head -1
+          timeout 300 pip install -q "manim==0.20.1" "pillow<12" edge-tts
       - uses: actions/setup-node@v4
-        if: matrix.t.fatia == '' && hashFiles(format('{0}/remotion/package.json', needs.vozes.outputs.pasta)) != ''
         with: {node-version: 22}
       - name: Instalar o Remotion do vídeo
-        if: matrix.t.fatia == '' && hashFiles(format('{0}/remotion/package.json', needs.vozes.outputs.pasta)) != ''
-        working-directory: ${{ needs.vozes.outputs.pasta }}/remotion
-        run: npm ci --no-audit --no-fund
-      - uses: actions/download-artifact@v4
+        working-directory: ${{ env.PASTA }}/remotion
+        run: timeout 600 npm ci --no-audit --no-fund
+      - name: Baixar a voz do run anterior
+        uses: actions/download-artifact@v4
         with:
           name: vozes
-          path: ${{ needs.vozes.outputs.pasta }}
+          path: ${{ env.PASTA }}
+          run-id: ${{ env.ANTERIOR }}
+          github-token: ${{ github.token }}
       - name: Renderizar
-        working-directory: ${{ needs.vozes.outputs.pasta }}
+        working-directory: ${{ env.PASTA }}
         run: |
-          F=""; [ -n "${{ matrix.t.fatia }}" ] && F="--fatia ${{ matrix.t.fatia }}"
-          python "$GITHUB_WORKSPACE/$SKILL/scripts/render.py" video.py ${{ needs.vozes.outputs.args }} \
-            --only "${{ matrix.t.cena }}" $F --timeout 19000 --tentativas 2 2>&1 | tee log.txt
+          python "$GITHUB_WORKSPACE/$SKILL/scripts/render.py" video.py --rascunho --only "${{ matrix.cena }}" --timeout 3000 --tentativas 2 2>&1 | tee log.txt
           test "${PIPESTATUS[0]}" -eq 0
-      - name: Separar o vídeo
-        working-directory: ${{ needs.vozes.outputs.pasta }}
-        run: |
-          mkdir -p saida
-          F=$(find "media/${{ needs.vozes.outputs.sub }}" -name "${{ matrix.t.id }}.mp4" -not -path "*partial_movie_files*" | head -1)
-          cp "$F" "saida/${{ matrix.t.id }}.mp4"
+          mkdir -p saida && cp "$(find media/rascunho -name '${{ matrix.cena }}.mp4' -not -path '*partial_movie_files*' | head -1)" "saida/${{ matrix.cena }}.mp4"
       - uses: actions/upload-artifact@v4
         with:
-          name: cena-${{ matrix.t.id }}
-          path: ${{ needs.vozes.outputs.pasta }}/saida/${{ matrix.t.id }}.mp4
+          name: cena-${{ matrix.cena }}
+          path: ${{ env.PASTA }}/saida/${{ matrix.cena }}.mp4
           retention-days: 2
           if-no-files-found: error
 
   juntar:
-    needs: [vozes, cena]
+    needs: cena
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Baixar a skill aula-animada (repositório skills)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: engcesarribeiro/skills
-          ref: ${{ needs.vozes.outputs.skill_sha }}
+          ref: ${{ env.SKILL_SHA }}
           ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
           path: _skills
           sparse-checkout: aula-animada
-      - name: Instalar a skill e o explainer dela na pasta do vídeo
-        run: |
-          SHA=$(git -C _skills rev-parse HEAD); echo "sha=$SHA" >> "$GITHUB_OUTPUT"; echo "skill aula-animada @ $SHA"
+      - run: |
           mkdir -p .claude/skills && rm -rf "$SKILL" && mv _skills/aula-animada "$SKILL" && rm -rf _skills
-          cp -f "$SKILL/template/explainer.py" "${{ needs.vozes.outputs.pasta }}/explainer.py"
+          cp -f "$SKILL/template/explainer.py" "$PASTA/explainer.py"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Instalar ffmpeg
+      - name: ffmpeg (com limite de tempo)
+        timeout-minutes: 15
         run: |
-          if sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg; then
-            echo "ffmpeg do apt"
-          else
-            curl -sSL -o /tmp/ff.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
-            mkdir -p /tmp/ff && tar xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
-            sudo cp /tmp/ff/ffmpeg /tmp/ff/ffprobe /usr/local/bin/
-          fi
-      - uses: actions/download-artifact@v4
-        with:
-          name: vozes
-          path: ${{ needs.vozes.outputs.pasta }}
-      - uses: actions/download-artifact@v4
+          command -v ffmpeg || { sudo timeout 120 apt-get update -q || true; sudo timeout 400 apt-get install -y -q --no-install-recommends ffmpeg; }
+          ffprobe -version | head -1
+      - name: Partes reaproveitadas (run anterior)
+        uses: actions/download-artifact@v4
         with:
           pattern: cena-*
-          path: ${{ needs.vozes.outputs.pasta }}/media/${{ needs.vozes.outputs.sub }}
-      - name: Emendar as fatias e juntar as cenas
-        working-directory: ${{ needs.vozes.outputs.pasta }}
+          path: ${{ env.PASTA }}/media/rascunho
+          run-id: ${{ env.ANTERIOR }}
+          github-token: ${{ github.token }}
+      - name: Partes novas
+        uses: actions/download-artifact@v4
+        with:
+          pattern: cena-*
+          path: ${{ env.PASTA }}/media/rascunho
+      - name: Juntar as 20 partes
+        working-directory: ${{ env.PASTA }}
         run: |
-          S="$GITHUB_WORKSPACE/$SKILL/scripts"
-          python "$S/fatias.py" juntar video.py --sub ${{ needs.vozes.outputs.sub }} --planos planos
-          python "$S/render.py" video.py ${{ needs.vozes.outputs.args }} --concat-only
+          test "$(find media/rascunho -name 'V*_Parte.mp4' | wc -l)" -eq 20
+          python "$GITHUB_WORKSPACE/$SKILL/scripts/render.py" video.py --rascunho --concat-only
+          for f in out/*.mp4; do echo "$f"; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of compact "$f"; done
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ needs.vozes.outputs.nome }}
-          path: ${{ needs.vozes.outputs.pasta }}/out/*.mp4
+          name: ${{ env.NOME }}
+          path: ${{ env.PASTA }}/out/*.mp4
           retention-days: 14
-      - name: Ler se o render é privado
-        id: priv
-        run: |
-          P=$(grep -E "^privado=" .github/ondas-pedido.txt | head -1 | cut -d= -f2- | tr -d '\r ')
-          echo "privado=${P:-false}" >> "$GITHUB_OUTPUT"
-      - name: Publicar no ramo renders (para baixar com git)
-        if: steps.priv.outputs.privado != 'true'
+      - name: Publicar no ramo renders
         run: |
           set -e
-          mkdir -p /tmp/v && cp ${{ needs.vozes.outputs.pasta }}/out/*.mp4 /tmp/v/
-          N="${{ needs.vozes.outputs.nome }}"
+          mkdir -p /tmp/v && cp $PASTA/out/*.mp4 /tmp/v/
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code origin renders >/dev/null; then git fetch -q --depth 1 origin renders && git checkout -q -f renders
-          else git checkout -q --orphan renders && git rm -rqf .; fi
+          git fetch -q --depth 1 origin renders && git checkout -q -f renders
           git clean -fdq
           mkdir -p videos
-          for f in /tmp/v/*.mp4; do d="videos/$N-$(basename "$f")"; rm -f "$d" "$d".parte*
-            # arquivo acima de 95 MB vai em partes de 90 MB (limite do GitHub); para juntar: cat arquivo.mp4.parte* > arquivo.mp4
+          for f in /tmp/v/*.mp4; do d="videos/$NOME-$(basename "$f")"; rm -f "$d" "$d".parte*
             if [ "$(stat -c%s "$f")" -gt 95000000 ]; then split -b 90m -d "$f" "$d.parte"; else cp "$f" "$d"; fi; done
           git add -A videos
-          git add videos && git commit -qm "Render $N (execução ${{ github.run_id }})" && git push -q origin renders
+          git commit -qm "Render $NOME (execução ${{ github.run_id }})" && git push -q origin renders
