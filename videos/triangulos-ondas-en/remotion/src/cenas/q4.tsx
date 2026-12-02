@@ -1,7 +1,7 @@
 // Quadros V09 e V10.
 import React from 'react';
 import {Tx, L, Curva, Eixos, Ponto, Seta, C, seno, TAU, pt} from './onda';
-import {nova, rect, sino, arco, polar, falante, ondasSom, ouvinte, mola, circ, mao} from './formas';
+import {nova, rect, sino, arco, polar, falante, ondasSom, ouvinte, mola, circ} from './formas';
 import type {Q} from './tipos';
 
 const D = Math.PI / 180;
@@ -37,7 +37,6 @@ export const q4: Record<string, Q> = {
       <L x1={260} y1={840} x2={960} y2={840} w={14} c={C.ink} /><Tx x={230} y={840} z={56} a="end">sum</Tx><Tx x={610} y={940} z={64} c={C.gold}>+1 and −1: zero</Tx><Tx x={1440} y={950} z={56}>opposite sides</Tx></g>}; },
   'V09-F04A': (v) => { const n = nova(); const par = (cx: number, g: number) => { const r = 170, cy = 600; const x1 = cx + r, x2 = x1 + r * Math.cos(g * D), y2 = cy - r * Math.sin(g * D); n.linha(circ(cx, cy, r, 50), 4, '#6b6256', true); n.seta(cx, cy, x1, cy, 11, v.c2); n.seta(x1, cy, x2, y2, 11, v.c1); n.seta(cx, cy, x2, y2, 13, '#17130f'); };
     par(480, 90); par(1300, 120);
-    mao(n, 650, 600, 0.7);
     return {art: n.peca([[230, 260, 650, 640], [1050, 260, 650, 640]]), svg: <g>
       <Tx x={960} y={110} z={64}>add the arrows tip to tail (one source = 1)</Tx>
       <Tx x={555} y={200} z={60} c={C.mut}>90° apart</Tx><Tx x={1375} y={200} z={60} c={C.mut}>120° apart</Tx><Tx x={555} y={975} z={96} c={C.gold}>1.41</Tx><Tx x={1375} y={975} z={96} c={C.gold}>1</Tx></g>}; },
@@ -76,7 +75,6 @@ export const q4: Record<string, Q> = {
       <Tx x={640} y={1000} z={56} c={C.mut}>middle of the flat top</Tx></g>}; },
   'V10-F03A': (v) => { const n = nova(), eq = 470, y = 700; n.linha([[470, 170], [770, 170]], 20, '#1d1b19'); n.linha(mola(620, 180, y - 80), 10, '#4e5a63'); n.area(rect(540, y - 80, 160, 160), v.c2); n.linha([[300, eq], [900, eq]], 6, '#6b6256');
     n.seta(390, eq, 390, y, 14, '#1d1b19'); n.seta(850, y, 850, eq - 0 - 40, 14, v.c1);
-    mao(n, 390, 700, 0.45, -1, 1);
     return {art: n.peca([[250, 130, 740, 760]]), svg: <g>
       <Tx x={330} y={600} z={80} c="#252321">x</Tx><Tx x={920} y={560} z={80} c="#a4452f">F</Tx>
       <Tx x={1440} y={300} z={72}>F = −kx</Tx><Tx x={1440} y={480} z={56}>restoring force</Tx><Tx x={1440} y={560} z={56}>proportional to</Tx><Tx x={1440} y={640} z={56}>displacement</Tx><Tx x={1440} y={850} z={56} c={C.mut}>equilibrium: dashed line</Tx>

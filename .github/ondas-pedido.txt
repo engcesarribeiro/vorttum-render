@@ -6,3 +6,4 @@ skill_ref=main
 # nova tentativa: cache de pacotes separado para ubuntu-24.04
 # nova tentativa: pacotes instalados direto, sem cache
 # reaproveita voz e 8 partes do 46956952807; renderiza 12
+# v2: sem a mao; refaz 5 partes, reaproveita voz e 15

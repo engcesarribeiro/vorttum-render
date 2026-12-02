@@ -1,6 +1,5 @@
-# Rascunho 540p30 de "triangulos e ondas" (só este vídeo). Reaproveita do run 46956952807 a voz e 8 partes
-# (mesmo código, roteiro e skill) e renderiza as 12 restantes. Sem LaTeX: as 20 partes são Remotion.
-# Disparar: editar .github/ondas-pedido.txt e dar push em main.
+# Rascunho v2 540p30 de "triangulos e ondas" (só este vídeo): refaz as 5 partes sem a mão e reaproveita a voz
+# e 15 partes dos runs 46956952807 e 46965465556. Disparar: editar .github/ondas-pedido.txt e dar push em main.
 name: Renderizar ondas (ubuntu 24.04)
 
 on:
@@ -19,18 +18,11 @@ env:
   EXPLAINER_VOZ: en-US-AndrewMultilingualNeural
   SKILL_SHA: 043881641161ef3095482bf60e7af5a472fd7535
   ANTERIOR: "46956952807"
-  NOME: triangulos-ondas-en-rascunho-30fps
+  SEGUNDO: "46965465556"
+  REFEITAS: "V02a V03a V06a V09b V10b"
+  NOME: triangulos-ondas-en-rascunho-v2-30fps
 
 jobs:
-  limpar:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      - name: Cancelar o run preso na instalação
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh run cancel 46958214586 -R "$GITHUB_REPOSITORY" || true
-
   cena:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
@@ -38,7 +30,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        cena: [V02a_Parte, V02b_Parte, V03a_Parte, V03b_Parte, V04a_Parte, V05a_Parte, V06a_Parte, V07a_Parte, V08b_Parte, V09b_Parte, V10a_Parte, V10b_Parte]
+        cena: [V02a_Parte, V03a_Parte, V06a_Parte, V09b_Parte, V10b_Parte]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -113,18 +105,36 @@ jobs:
         run: |
           command -v ffmpeg || { sudo timeout 120 apt-get update -q || true; sudo timeout 400 apt-get install -y -q --no-install-recommends ffmpeg; }
           ffprobe -version | head -1
-      - name: Partes reaproveitadas (run anterior)
+      - name: Partes do run 46956952807
         uses: actions/download-artifact@v4
         with:
           pattern: cena-*
-          path: ${{ env.PASTA }}/media/rascunho
+          path: _a
           run-id: ${{ env.ANTERIOR }}
           github-token: ${{ github.token }}
-      - name: Partes novas
+      - name: Partes do run 46965465556
         uses: actions/download-artifact@v4
         with:
           pattern: cena-*
-          path: ${{ env.PASTA }}/media/rascunho
+          path: _b
+          run-id: ${{ env.SEGUNDO }}
+          github-token: ${{ github.token }}
+      - name: Partes novas (5)
+        uses: actions/download-artifact@v4
+        with:
+          pattern: cena-*
+          path: _n
+      - name: Montar as 20 partes (15 reaproveitadas + 5 novas)
+        run: |
+          D="$PASTA/media/rascunho"; mkdir -p "$D"
+          for f in $(find _a _b -name 'V*_Parte.mp4'); do
+            n=$(basename "$f"); case " $REFEITAS " in *" ${n%_Parte.mp4} "*) continue;; esac
+            test ! -e "$D/$n"; cp "$f" "$D/$n"
+          done
+          test "$(ls $D | wc -l)" -eq 15
+          for f in $(find _n -name 'V*_Parte.mp4'); do n=$(basename "$f"); test ! -e "$D/$n"; cp "$f" "$D/$n"; done
+          test "$(ls $D | wc -l)" -eq 20
+          sha256sum $D/*.mp4
       - name: Juntar as 20 partes
         working-directory: ${{ env.PASTA }}
         run: |

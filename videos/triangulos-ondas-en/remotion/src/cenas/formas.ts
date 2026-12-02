@@ -44,13 +44,3 @@ export const relogio = (n: N, x: number, y: number, r: number, face: string, tra
   n.linha([[x, y], polar(x, y, r * 0.55, 90)], 11, traco); n.linha([[x, y], polar(x, y, r * 0.7, -10)], 7, alt); n.ponto([x, y], 12, alt);
 };
 export const mola = (x: number, y0: number, y1: number, voltas = 9, larg = 44): P[] => { const p: P[] = [[x, y0]]; for (let i = 1; i < voltas * 2; i++) p.push([x + (i % 2 ? larg : -larg), y0 + (y1 - y0) * i / (voltas * 2)]); p.push([x, y1]); return p; };
-
-/** Mão segurando um riscador; (x,y) é a ponta, sx/sy dão o lado para onde o braço sai. */
-export function mao(n: any, x: number, y: number, k: number, sx = 1, sy = 1, pele = '#d9a77c', cor = '#2a2826') {
-  const p = (a: number, b: number): [number, number] => [x + sx * a * k, y + sy * b * k];
-  n.area([p(210, 255), p(270, 215), p(310, 285), p(250, 330)], '#4e5a63');
-  n.area([p(75, 105), p(105, 60), p(160, 75), p(225, 125), p(270, 215), p(210, 258), p(140, 220), p(100, 160)], pele);
-  n.linha([p(0, 0), p(185, 185)], 22 * k, cor);
-  n.linha([p(85, 125), p(62, 80), p(92, 68), p(125, 108)], 24 * k, pele);
-  n.linha([p(108, 170), p(150, 140), p(185, 150)], 8 * k, '#8a5a3c');
-}

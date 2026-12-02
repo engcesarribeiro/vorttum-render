@@ -1,7 +1,7 @@
 // Quadros V04 a V06.
 import React from 'react';
 import {Tx, L, Curva, Eixos, Ponto, Seta, C, seno, TAU, pt} from './onda';
-import {nova, rect, sino, arco, polar, falante, ondasSom, microfone, relogio, ouvinte, circ, mao} from './formas';
+import {nova, rect, sino, arco, polar, falante, ondasSom, microfone, relogio, ouvinte, circ} from './formas';
 import type {Q} from './tipos';
 
 const D = Math.PI / 180;
@@ -89,7 +89,6 @@ export const q2: Record<string, Q> = {
       <Eixos x={820} yc={540} w={940} h={260} xn="time (ms)" yn="pressure" /><Curva x0={820} x1={1760} yc={540} amp={220} f={seno(3)} w={11} />
       <Tx x={1270} y={940} z={56} c={C.mut}>the clock runs; you stay put</Tx></g>}; },
   'V06-F01B': (v) => { const n = nova(); n.linha(rect(190, 210, 1540, 340), 9, '#1d1b19', true); falante(n, 340, 380, 0.75, v.c1, '#1d1b19'); [0, 1, 2, 3, 4].forEach((i) => { n.ponto([600 + i * 240, 380], 22, v.c2); n.linha([[600 + i * 240, 420], [600 + i * 240, 500]], 7, '#1d1b19'); });
-    mao(n, 1560, 500, 0.5, 1, -1);
     return {art: n.peca([[130, 170, 1660, 420]]), svg: <g>
       <Tx x={960} y={100} z={68}>freeze one instant, read many places</Tx>
       <Eixos x={360} yc={820} w={1200} h={130} xn="position (m)" yn="pressure" /><Curva x0={360} x1={1560} yc={820} amp={110} f={seno(2.5)} c={C.or} w={10} />

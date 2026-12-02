@@ -1,7 +1,7 @@
 // Quadros V01 a V03. Cada função devolve a peça ilustrada (art) e a camada exata (svg).
 import React from 'react';
 import {Tx, L, Curva, Eixos, Ponto, Seta, Arco, pt, C, seno, TAU} from './onda';
-import {nova, rect, sino, arco, polar, falante, ondasSom, orelha, roteador, lampada, circ, mao} from './formas';
+import {nova, rect, sino, arco, polar, falante, ondasSom, orelha, roteador, lampada, circ} from './formas';
 import type {Q} from './tipos';
 
 const D = Math.PI / 180;
@@ -37,7 +37,6 @@ export const q1: Record<string, Q> = {
 
   'V02-F01': (v) => { const n = nova(); n.linha([[560, 780], [1360, 780], [1360, 250]], 16, '#1d1b19'); n.linha([[560, 780], [1360, 250]], 16, v.c2); n.linha([[1360, 780], [1360, 250]], 16, v.c1);
     n.linha([[1300, 780], [1300, 720], [1360, 720]], 8, '#1d1b19'); n.linha(arco(560, 780, 150, 0, Math.atan2(530, 800), 18), 10, v.c1);
-    mao(n, 1000, 780, 0.9, 1, -1);
     return {art: n.peca([[430, 190, 1040, 680]]), svg: <g>
       <Tx x={770} y={730} z={72} c="#252321">θ</Tx>
       <Tx x={1660} y={520} z={60} c={C.or}>opposite</Tx><Tx x={270} y={400} z={60} c={C.cyan}>hypotenuse</Tx>
@@ -73,7 +72,6 @@ export const q1: Record<string, Q> = {
       <L x1={cx} y1={cy} x2={cx + r} y2={cy} c="#6b6256" w={5} />
       <Tx x={270} y={470} z={60}>radius = 1</Tx><Tx x={1690} y={430} z={72} c={C.or}>angle θ</Tx><Tx x={1690} y={540} z={52} c={C.mut}>counter-</Tx><Tx x={1690} y={610} z={52} c={C.mut}>clockwise</Tx></g>}; },
   'V03-F02': (v) => { const n = nova(), cx = 720, cy = 560, r = 340; const [px, py] = polar(cx, cy, r, 55); n.linha(circ(cx, cy, r, 90), 7, '#1d1b19', true); n.linha([[cx, cy], [px, py]], 8, '#1d1b19'); n.linha([[cx, cy], [px, cy]], 8, v.c2); n.linha([[px, py], [px, cy]], 14, v.c1); n.linha([[px - 40, cy], [px - 40, cy - 40], [px, cy - 40]], 5, '#1d1b19'); n.ponto([px, py], 24, v.c1);
-    mao(n, px, cy, 0.8);
     return {art: n.peca([[280, 120, 900, 880]]), svg: <g>
       <Tx x={px - 150} y={py + 90} z={72} c="#252321">1</Tx>
       <Tx x={1500} y={230} z={64}>hypotenuse</Tx><Tx x={1500} y={320} z={64}>= radius = 1</Tx><Tx x={1480} y={500} z={60}>sin θ = opposite / 1</Tx><Tx x={1500} y={700} z={84} c={C.or}>= height</Tx></g>}; },
