@@ -69,24 +69,13 @@ jobs:
           cp -f "$SKILL/template/explainer.py" "${{ steps.p.outputs.pasta }}/explainer.py"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - uses: actions/cache@v4
-        with:
-          path: ~/aptdebs
-          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar LaTeX, ffmpeg e Manim
         run: |
-          # pacotes .deb guardados no cache do GitHub: instala sem depender do servidor do Ubuntu (que às vezes leva 15 min)
-          if ls ~/aptdebs/*.deb >/dev/null 2>&1 && sudo dpkg -i ~/aptdebs/*.deb > /tmp/dpkg.log 2>&1; then
-            echo "instalado do cache ($(ls ~/aptdebs/*.deb | wc -l) pacotes)"
-          else
-            sudo apt-get update -q
-            mkdir -p ~/aptdebs/partial
-            sudo apt-get install -y -q --no-install-recommends -o dir::cache::archives="$HOME/aptdebs" \
-              ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
-              texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
-              texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
-            sudo chown -R "$USER" ~/aptdebs; rm -rf ~/aptdebs/partial ~/aptdebs/lock
-          fi
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
+            texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
+            texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
           pip install -q "manim==0.20.1" "pillow<12" edge-tts
       - name: Gerar todas as vozes (em fila)
         working-directory: ${{ steps.p.outputs.pasta }}
@@ -136,24 +125,13 @@ jobs:
           cp -f "$SKILL/template/explainer.py" "${{ needs.vozes.outputs.pasta }}/explainer.py"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - uses: actions/cache/restore@v4
-        with:
-          path: ~/aptdebs
-          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar LaTeX, ffmpeg e Manim
         run: |
-          # pacotes .deb guardados no cache do GitHub: instala sem depender do servidor do Ubuntu (que às vezes leva 15 min)
-          if ls ~/aptdebs/*.deb >/dev/null 2>&1 && sudo dpkg -i ~/aptdebs/*.deb > /tmp/dpkg.log 2>&1; then
-            echo "instalado do cache ($(ls ~/aptdebs/*.deb | wc -l) pacotes)"
-          else
-            sudo apt-get update -q
-            mkdir -p ~/aptdebs/partial
-            sudo apt-get install -y -q --no-install-recommends -o dir::cache::archives="$HOME/aptdebs" \
-              ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
-              texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
-              texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
-            sudo chown -R "$USER" ~/aptdebs; rm -rf ~/aptdebs/partial ~/aptdebs/lock
-          fi
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
+            texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended \
+            texlive-science texlive-lang-portuguese cm-super lmodern dvisvgm fonts-liberation
           pip install -q "manim==0.20.1" "pillow<12" edge-tts
       - uses: actions/setup-node@v4
         if: matrix.t.fatia == '' && hashFiles(format('{0}/remotion/package.json', needs.vozes.outputs.pasta)) != ''
@@ -207,15 +185,9 @@ jobs:
           cp -f "$SKILL/template/explainer.py" "${{ needs.vozes.outputs.pasta }}/explainer.py"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - uses: actions/cache/restore@v4
-        with:
-          path: ~/aptdebs
-          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar ffmpeg
         run: |
-          if ls ~/aptdebs/ffmpeg_*.deb >/dev/null 2>&1 && sudo dpkg -i ~/aptdebs/*.deb > /tmp/dpkg.log 2>&1 && command -v ffprobe; then
-            echo "ffmpeg do cache"
-          elif sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg; then
+          if sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg; then
             echo "ffmpeg do apt"
           else
             curl -sSL -o /tmp/ff.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
