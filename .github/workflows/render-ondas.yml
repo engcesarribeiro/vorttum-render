@@ -72,7 +72,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/aptdebs
-          key: apt-manim-${{ runner.os }}-v1
+          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar LaTeX, ffmpeg e Manim
         run: |
           # pacotes .deb guardados no cache do GitHub: instala sem depender do servidor do Ubuntu (que às vezes leva 15 min)
@@ -139,7 +139,7 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: ~/aptdebs
-          key: apt-manim-${{ runner.os }}-v1
+          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar LaTeX, ffmpeg e Manim
         run: |
           # pacotes .deb guardados no cache do GitHub: instala sem depender do servidor do Ubuntu (que às vezes leva 15 min)
@@ -210,7 +210,7 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: ~/aptdebs
-          key: apt-manim-${{ runner.os }}-v1
+          key: apt-manim-ubuntu2404-ondas-v1
       - name: Instalar ffmpeg
         run: |
           if ls ~/aptdebs/ffmpeg_*.deb >/dev/null 2>&1 && sudo dpkg -i ~/aptdebs/*.deb > /tmp/dpkg.log 2>&1 && command -v ffprobe; then
