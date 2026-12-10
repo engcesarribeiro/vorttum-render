@@ -4,9 +4,21 @@ set -euo pipefail
 shopt -s nullglob
 parts=(partes/parte-*.mp4)
 test "${#parts[@]}" -eq 20
-for part in "${parts[@]}"; do
-    printf "file '%s'\n" "$part"
-done > partes.txt
+python3 - <<'PYTHON' > partes.txt
+import json
+import subprocess
+from pathlib import Path
+
+print("ffconcat version 1.0")
+for path in sorted(Path("partes").glob("parte-*.mp4")):
+    result = subprocess.check_output([
+        "ffprobe", "-v", "error", "-select_streams", "v:0",
+        "-show_entries", "stream=nb_frames", "-of", "json", str(path)
+    ])
+    frame_count = int(json.loads(result)["streams"][0]["nb_frames"])
+    print(f"file '{path}'")
+    print(f"duration {frame_count / 30:.9f}")
+PYTHON
 
 target=cruzamento-final_celular.mp4
 ffmpeg -v error -f concat -safe 0 -i partes.txt -i locucao.wav \
