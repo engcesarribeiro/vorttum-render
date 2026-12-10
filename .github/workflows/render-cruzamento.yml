@@ -1,0 +1,80 @@
+name: Render final do cruzamento
+
+on:
+  push:
+    branches: [render/cruzamento-final]
+    paths:
+      - '.github/workflows/render-cruzamento.yml'
+      - 'videos/cruzamento-fechado/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: videos/cruzamento-fechado
+
+jobs:
+  render:
+    name: Renderizar fatia ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: engcesarribeiro/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          path: _skills
+          sparse-checkout: aula-animada/template/remotion/public/vorttum
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.0.0
+      - name: Renderizar em 1080p30
+        env:
+          PART: ${{ matrix.part }}
+          VORTTUM_ASSETS: ${{ github.workspace }}/_skills/aula-animada/template/remotion/public/vorttum
+        run: |
+          printf -v filename 'parte-%02d.mp4' "$PART"
+          python render.py "$PART" "$filename"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cruzamento-parte-${{ matrix.part }}
+          path: videos/cruzamento-fechado/parte-*.mp4
+          retention-days: 2
+          compression-level: 0
+          if-no-files-found: error
+
+  montar:
+    name: Montar e validar MP4 final
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cruzamento-parte-*
+          path: videos/cruzamento-fechado/partes
+          merge-multiple: true
+      - name: Montar e validar a versão para celular
+        run: bash montar.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cruzamento-final
+          path: videos/cruzamento-fechado/cruzamento-final_celular.mp4
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: error
