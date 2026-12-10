@@ -14,7 +14,7 @@
     ],
     "imagem": "A01-01a.png",
     "start_frame": 0,
-    "end_frame": 89,
+    "end_frame": 178,
     "cue": null,
     "cue_frame": null
   },
@@ -32,10 +32,10 @@
       "full"
     ],
     "imagem": "A01-01b.png",
-    "start_frame": 89,
-    "end_frame": 257,
+    "start_frame": 178,
+    "end_frame": 514,
     "cue": "that intersection closes",
-    "cue_frame": 89
+    "cue_frame": 178
   },
   {
     "quadro": "A01-01c",
@@ -46,10 +46,10 @@
     "ancora_en_aproximada": "line with me. We turn",
     "ilustracao": null,
     "imagem": "A01-01c.png",
-    "start_frame": 257,
-    "end_frame": 402,
+    "start_frame": 514,
+    "end_frame": 804,
     "cue": "follow the blue line",
-    "cue_frame": 257
+    "cue_frame": 514
   },
   {
     "quadro": "A01-02a",
@@ -65,8 +65,8 @@
       "5 east|5 north"
     ],
     "imagem": "A01-02a.png",
-    "start_frame": 402,
-    "end_frame": 589,
+    "start_frame": 804,
+    "end_frame": 1178,
     "cue": null,
     "cue_frame": null
   },
@@ -79,10 +79,10 @@
     "ancora_en_aproximada": "corner closed, this map had",
     "ilustracao": null,
     "imagem": "A01-02b.png",
-    "start_frame": 589,
-    "end_frame": 702,
+    "start_frame": 1178,
+    "end_frame": 1404,
     "cue": "two hundred and fifty two",
-    "cue_frame": 589
+    "cue_frame": 1178
   },
   {
     "quadro": "A01-03a",
@@ -98,8 +98,8 @@
       "clean"
     ],
     "imagem": "A01-03a.png",
-    "start_frame": 702,
-    "end_frame": 747,
+    "start_frame": 1404,
+    "end_frame": 1494,
     "cue": null,
     "cue_frame": null
   },
@@ -112,10 +112,10 @@
     "ancora_en_aproximada": "Then I'll move the roadblock",
     "ilustracao": null,
     "imagem": "A01-03b.png",
-    "start_frame": 747,
-    "end_frame": 889,
+    "start_frame": 1494,
+    "end_frame": 1778,
     "cue": "see where the numbers come from",
-    "cue_frame": 747
+    "cue_frame": 1494
   },
   {
     "quadro": "A02-01a",
@@ -131,8 +131,8 @@
       "ends"
     ],
     "imagem": "A02-01a.png",
-    "start_frame": 889,
-    "end_frame": 1004,
+    "start_frame": 1778,
+    "end_frame": 2008,
     "cue": null,
     "cue_frame": null
   },
@@ -150,10 +150,10 @@
       "5 east|5 north"
     ],
     "imagem": "A02-01b.png",
-    "start_frame": 1004,
-    "end_frame": 1084,
+    "start_frame": 2008,
+    "end_frame": 2168,
     "cue": "five blocks east",
-    "cue_frame": 1004
+    "cue_frame": 2008
   },
   {
     "quadro": "A02-01c",
@@ -164,10 +164,10 @@
     "ancora_en_aproximada": "We can go across or",
     "ilustracao": null,
     "imagem": "A02-01c.png",
-    "start_frame": 1084,
-    "end_frame": 1283,
+    "start_frame": 2168,
+    "end_frame": 2566,
     "cue": "every block",
-    "cue_frame": 1084
+    "cue_frame": 2168
   },
   {
     "quadro": "A02-02a",
@@ -183,8 +183,8 @@
       "EENW"
     ],
     "imagem": "A02-02a.png",
-    "start_frame": 1283,
-    "end_frame": 1426,
+    "start_frame": 2566,
+    "end_frame": 2852,
     "cue": null,
     "cue_frame": null
   },
@@ -202,10 +202,10 @@
       "WEE"
     ],
     "imagem": "A02-02b.png",
-    "start_frame": 1426,
-    "end_frame": 1471,
+    "start_frame": 2852,
+    "end_frame": 2942,
     "cue": "an extra block east",
-    "cue_frame": 1426
+    "cue_frame": 2852
   },
   {
     "quadro": "A02-02c",
@@ -216,10 +216,10 @@
     "ancora_en_aproximada": "thing happens if we go",
     "ilustracao": null,
     "imagem": "A02-02c.png",
-    "start_frame": 1471,
-    "end_frame": 1687,
+    "start_frame": 2942,
+    "end_frame": 3374,
     "cue": "two extra blocks",
-    "cue_frame": 1471
+    "cue_frame": 2942
   },
   {
     "quadro": "A02-03a",
@@ -235,8 +235,8 @@
       "E|N"
     ],
     "imagem": "A02-03a.png",
-    "start_frame": 1687,
-    "end_frame": 1811,
+    "start_frame": 3374,
+    "end_frame": 3622,
     "cue": null,
     "cue_frame": null
   },
@@ -254,10 +254,10 @@
       "many"
     ],
     "imagem": "A02-03b.png",
-    "start_frame": 1811,
-    "end_frame": 1963,
+    "start_frame": 3622,
+    "end_frame": 3926,
     "cue": "we can turn north",
-    "cue_frame": 1811
+    "cue_frame": 3622
   },
   {
     "quadro": "A02-03c",
@@ -268,10 +268,10 @@
     "ancora_en_aproximada": "as we take five steps",
     "ilustracao": null,
     "imagem": "A02-03c.png",
-    "start_frame": 1963,
-    "end_frame": 2092,
+    "start_frame": 3926,
+    "end_frame": 4184,
     "cue": "as long as",
-    "cue_frame": 1963
+    "cue_frame": 3926
   },
   {
     "quadro": "A02-04a",
@@ -287,8 +287,8 @@
       "edge"
     ],
     "imagem": "A02-04a.png",
-    "start_frame": 2092,
-    "end_frame": 2317,
+    "start_frame": 4184,
+    "end_frame": 4634,
     "cue": null,
     "cue_frame": null
   },
@@ -301,10 +301,10 @@
     "ancora_en_aproximada": "them, I'm going to take",
     "ilustracao": null,
     "imagem": "A02-04b.png",
-    "start_frame": 2317,
-    "end_frame": 2359,
+    "start_frame": 4634,
+    "end_frame": 4718,
     "cue": "row of cards",
-    "cue_frame": 2317
+    "cue_frame": 4634
   },
   {
     "quadro": "A03-01a",
@@ -320,8 +320,8 @@
       "E"
     ],
     "imagem": "A03-01a.png",
-    "start_frame": 2359,
-    "end_frame": 2416,
+    "start_frame": 4718,
+    "end_frame": 4832,
     "cue": null,
     "cue_frame": null
   },
@@ -334,10 +334,10 @@
     "ancora_en_aproximada": "the map, that means we",
     "ilustracao": null,
     "imagem": "A03-01b.png",
-    "start_frame": 2416,
-    "end_frame": 2668,
+    "start_frame": 4832,
+    "end_frame": 5336,
     "cue": "these first five",
-    "cue_frame": 2416
+    "cue_frame": 4832
   },
   {
     "quadro": "A03-02a",
@@ -353,8 +353,8 @@
       "EEEEENNNNN"
     ],
     "imagem": "A03-02a.png",
-    "start_frame": 2668,
-    "end_frame": 2897,
+    "start_frame": 5336,
+    "end_frame": 5794,
     "cue": null,
     "cue_frame": null
   },
@@ -372,10 +372,10 @@
       "swap"
     ],
     "imagem": "A03-02b.png",
-    "start_frame": 2897,
-    "end_frame": 3044,
+    "start_frame": 5794,
+    "end_frame": 6088,
     "cue": "in a different order",
-    "cue_frame": 2897
+    "cue_frame": 5794
   },
   {
     "quadro": "A03-02c",
@@ -386,10 +386,10 @@
     "ancora_en_aproximada": "counting. Once we pick the",
     "ilustracao": null,
     "imagem": "A03-02c.png",
-    "start_frame": 3044,
-    "end_frame": 3074,
+    "start_frame": 6088,
+    "end_frame": 6148,
     "cue": "the other five",
-    "cue_frame": 3048
+    "cue_frame": 6096
   },
   {
     "quadro": "A03-03a",
@@ -405,8 +405,8 @@
       "abcde"
     ],
     "imagem": "A03-03a.png",
-    "start_frame": 3074,
-    "end_frame": 3203,
+    "start_frame": 6148,
+    "end_frame": 6406,
     "cue": null,
     "cue_frame": null
   },
@@ -421,13 +421,13 @@
       "math",
       "charcoal",
       "Count the open slots",
-      "10 \u00d7 9 \u00d7 8 \u00d7 7 \u00d7 6"
+      "10 × 9 × 8 × 7 × 6"
     ],
     "imagem": "A03-03b.png",
-    "start_frame": 3203,
-    "end_frame": 3452,
+    "start_frame": 6406,
+    "end_frame": 6904,
     "cue": "ten slots",
-    "cue_frame": 3203
+    "cue_frame": 6406
   },
   {
     "quadro": "A03-03c",
@@ -438,10 +438,10 @@
     "ancora_en_aproximada": "those choices and we get",
     "ilustracao": null,
     "imagem": "A03-03c.png",
-    "start_frame": 3452,
-    "end_frame": 3574,
+    "start_frame": 6904,
+    "end_frame": 7148,
     "cue": "thirty thousand",
-    "cue_frame": 3452
+    "cue_frame": 6904
   },
   {
     "quadro": "A03-04a",
@@ -457,8 +457,8 @@
       "bacde"
     ],
     "imagem": "A03-04a.png",
-    "start_frame": 3574,
-    "end_frame": 3671,
+    "start_frame": 7148,
+    "end_frame": 7342,
     "cue": null,
     "cue_frame": null
   },
@@ -476,10 +476,10 @@
       "swap"
     ],
     "imagem": "A03-04b.png",
-    "start_frame": 3671,
-    "end_frame": 3764,
+    "start_frame": 7342,
+    "end_frame": 7528,
     "cue": "nothing changes",
-    "cue_frame": 3671
+    "cue_frame": 7342
   },
   {
     "quadro": "A03-04c",
@@ -490,10 +490,10 @@
     "ancora_en_aproximada": "times three times two times",
     "ilustracao": null,
     "imagem": "A03-04c.png",
-    "start_frame": 3764,
-    "end_frame": 3995,
+    "start_frame": 7528,
+    "end_frame": 7990,
     "cue": "one hundred and twenty",
-    "cue_frame": 3764
+    "cue_frame": 7528
   },
   {
     "quadro": "A03-05a",
@@ -506,11 +506,11 @@
       "math",
       "hand",
       "Remove the repeated counts",
-      "30,240 \u00f7 120"
+      "30,240 ÷ 120"
     ],
     "imagem": "A03-05a.png",
-    "start_frame": 3995,
-    "end_frame": 4131,
+    "start_frame": 7990,
+    "end_frame": 8262,
     "cue": null,
     "cue_frame": null
   },
@@ -523,10 +523,10 @@
     "ancora_en_aproximada": "Now think back to that",
     "ilustracao": null,
     "imagem": "A03-05b.png",
-    "start_frame": 4131,
-    "end_frame": 4397,
+    "start_frame": 8262,
+    "end_frame": 8794,
     "cue": "two hundred and fifty two",
-    "cue_frame": 4131
+    "cue_frame": 8262
   },
   {
     "quadro": "A04-01a",
@@ -542,8 +542,8 @@
       "locate_a"
     ],
     "imagem": "A04-01a.png",
-    "start_frame": 4397,
-    "end_frame": 4615,
+    "start_frame": 8794,
+    "end_frame": 9230,
     "cue": null,
     "cue_frame": null
   },
@@ -561,10 +561,10 @@
       "split_a"
     ],
     "imagem": "A04-01b.png",
-    "start_frame": 4615,
-    "end_frame": 4776,
+    "start_frame": 9230,
+    "end_frame": 9552,
     "cue": "split each route",
-    "cue_frame": 4615
+    "cue_frame": 9230
   },
   {
     "quadro": "A04-01c",
@@ -575,10 +575,10 @@
     "ancora_en_aproximada": "pieces. First, how we get",
     "ilustracao": null,
     "imagem": "A04-01c.png",
-    "start_frame": 4776,
-    "end_frame": 4835,
+    "start_frame": 9552,
+    "end_frame": 9670,
     "cue": "then how",
-    "cue_frame": 4776
+    "cue_frame": 9552
   },
   {
     "quadro": "A04-02a",
@@ -594,8 +594,8 @@
       "EENNN"
     ],
     "imagem": "A04-02a.png",
-    "start_frame": 4835,
-    "end_frame": 4971,
+    "start_frame": 9670,
+    "end_frame": 9942,
     "cue": null,
     "cue_frame": null
   },
@@ -610,13 +610,13 @@
       "math",
       "hand",
       "The two east slots can trade places",
-      "5 \u00d7 4 \u00f7 2"
+      "5 × 4 ÷ 2"
     ],
     "imagem": "A04-02b.png",
-    "start_frame": 4971,
-    "end_frame": 5270,
+    "start_frame": 9942,
+    "end_frame": 10540,
     "cue": "five choices",
-    "cue_frame": 4971
+    "cue_frame": 9942
   },
   {
     "quadro": "A04-02c",
@@ -627,10 +627,10 @@
     "ancora_en_aproximada": "same two cards, so we",
     "ilustracao": null,
     "imagem": "A04-02c.png",
-    "start_frame": 5270,
-    "end_frame": 5345,
+    "start_frame": 10540,
+    "end_frame": 10690,
     "cue": "ten ways to reach",
-    "cue_frame": 5270
+    "cue_frame": 10540
   },
   {
     "quadro": "A04-03a",
@@ -646,8 +646,8 @@
       "EEENN"
     ],
     "imagem": "A04-03a.png",
-    "start_frame": 5345,
-    "end_frame": 5460,
+    "start_frame": 10690,
+    "end_frame": 10920,
     "cue": null,
     "cue_frame": null
   },
@@ -662,13 +662,13 @@
       "math",
       "blueprint",
       "Choose two slots for north",
-      "5 \u00d7 4 \u00f7 2"
+      "5 × 4 ÷ 2"
     ],
     "imagem": "A04-03b.png",
-    "start_frame": 5460,
-    "end_frame": 5630,
+    "start_frame": 10920,
+    "end_frame": 11260,
     "cue": "this time",
-    "cue_frame": 5460
+    "cue_frame": 10920
   },
   {
     "quadro": "A04-03c",
@@ -679,10 +679,10 @@
     "ancora_en_aproximada": "by two. There are ten",
     "ilustracao": null,
     "imagem": "A04-03c.png",
-    "start_frame": 5630,
-    "end_frame": 5717,
+    "start_frame": 11260,
+    "end_frame": 11434,
     "cue": "ten ways to leave",
-    "cue_frame": 5630
+    "cue_frame": 11260
   },
   {
     "quadro": "A04-04a",
@@ -698,8 +698,8 @@
       "1|10"
     ],
     "imagem": "A04-04a.png",
-    "start_frame": 5717,
-    "end_frame": 5867,
+    "start_frame": 11434,
+    "end_frame": 11734,
     "cue": null,
     "cue_frame": null
   },
@@ -717,10 +717,10 @@
       "10|10"
     ],
     "imagem": "A04-04b.png",
-    "start_frame": 5867,
-    "end_frame": 6082,
+    "start_frame": 11734,
+    "end_frame": 12164,
     "cue": "we switch",
-    "cue_frame": 5867
+    "cue_frame": 11734
   },
   {
     "quadro": "A04-04c",
@@ -731,10 +731,10 @@
     "ancora_en_aproximada": "again. Ten ways in, times",
     "ilustracao": null,
     "imagem": "A04-04c.png",
-    "start_frame": 6082,
-    "end_frame": 6139,
+    "start_frame": 12164,
+    "end_frame": 12278,
     "cue": "one hundred routes",
-    "cue_frame": 6082
+    "cue_frame": 12164
   },
   {
     "quadro": "A04-05a",
@@ -750,8 +750,8 @@
       "closed_a"
     ],
     "imagem": "A04-05a.png",
-    "start_frame": 6139,
-    "end_frame": 6188,
+    "start_frame": 12278,
+    "end_frame": 12376,
     "cue": null,
     "cue_frame": null
   },
@@ -764,10 +764,10 @@
     "ancora_en_aproximada": "make one simple change. The",
     "ilustracao": null,
     "imagem": "A04-05b.png",
-    "start_frame": 6188,
-    "end_frame": 6419,
+    "start_frame": 12376,
+    "end_frame": 12838,
     "cue": "one hundred and fifty two",
-    "cue_frame": 6188
+    "cue_frame": 12376
   },
   {
     "quadro": "A05-01a",
@@ -783,8 +783,8 @@
       "corner"
     ],
     "imagem": "A05-01a.png",
-    "start_frame": 6419,
-    "end_frame": 6570,
+    "start_frame": 12838,
+    "end_frame": 13140,
     "cue": null,
     "cue_frame": null
   },
@@ -802,10 +802,10 @@
       "NNNNN"
     ],
     "imagem": "A05-01b.png",
-    "start_frame": 6570,
-    "end_frame": 6830,
+    "start_frame": 13140,
+    "end_frame": 13660,
     "cue": "all five blocks north",
-    "cue_frame": 6570
+    "cue_frame": 13140
   },
   {
     "quadro": "A05-01c",
@@ -816,10 +816,10 @@
     "ancora_en_aproximada": "that corner is to go",
     "ilustracao": null,
     "imagem": "A05-01c.png",
-    "start_frame": 6830,
-    "end_frame": 6864,
+    "start_frame": 13660,
+    "end_frame": 13728,
     "cue": "ten blocks long",
-    "cue_frame": 6830
+    "cue_frame": 13660
   },
   {
     "quadro": "A05-02a",
@@ -835,8 +835,8 @@
       "EEEEE"
     ],
     "imagem": "A05-02a.png",
-    "start_frame": 6864,
-    "end_frame": 6961,
+    "start_frame": 13728,
+    "end_frame": 13922,
     "cue": null,
     "cue_frame": null
   },
@@ -851,13 +851,13 @@
       "math",
       "hand",
       "One way in, one way out",
-      "1 \u00d7 1"
+      "1 × 1"
     ],
     "imagem": "A05-02b.png",
-    "start_frame": 6961,
-    "end_frame": 7097,
+    "start_frame": 13922,
+    "end_frame": 14194,
     "cue": "one way in",
-    "cue_frame": 6961
+    "cue_frame": 13922
   },
   {
     "quadro": "A05-02c",
@@ -868,10 +868,10 @@
     "ancora_en_aproximada": "compared with one hundred and",
     "ilustracao": null,
     "imagem": "A05-02c.png",
-    "start_frame": 7097,
-    "end_frame": 7239,
+    "start_frame": 14194,
+    "end_frame": 14478,
     "cue": "two hundred and fifty one",
-    "cue_frame": 7097
+    "cue_frame": 14194
   },
   {
     "quadro": "A05-03a",
@@ -887,8 +887,8 @@
       "a_vs_corner"
     ],
     "imagem": "A05-03a.png",
-    "start_frame": 7239,
-    "end_frame": 7317,
+    "start_frame": 14478,
+    "end_frame": 14634,
     "cue": null,
     "cue_frame": null
   },
@@ -901,10 +901,10 @@
     "ancora_en_aproximada": "because each one can hit",
     "ilustracao": null,
     "imagem": "A05-03b.png",
-    "start_frame": 7317,
-    "end_frame": 7617,
+    "start_frame": 14634,
+    "end_frame": 15234,
     "cue": "just changed the corner",
-    "cue_frame": 7314
+    "cue_frame": 14628
   },
   {
     "quadro": "A05b-01a",
@@ -920,8 +920,8 @@
       "full"
     ],
     "imagem": "A05b-01a.png",
-    "start_frame": 7617,
-    "end_frame": 7791,
+    "start_frame": 15234,
+    "end_frame": 15582,
     "cue": null,
     "cue_frame": null
   },
@@ -939,10 +939,10 @@
       "east"
     ],
     "imagem": "A05b-01b.png",
-    "start_frame": 7791,
-    "end_frame": 7866,
+    "start_frame": 15582,
+    "end_frame": 15732,
     "cue": "the map on the right",
-    "cue_frame": 7791
+    "cue_frame": 15582
   },
   {
     "quadro": "A05b-01c",
@@ -953,10 +953,10 @@
     "ancora_en_aproximada": "block, so you can still",
     "ilustracao": null,
     "imagem": "A05b-01c.png",
-    "start_frame": 7866,
-    "end_frame": 7993,
+    "start_frame": 15732,
+    "end_frame": 15986,
     "cue": "one block",
-    "cue_frame": 7866
+    "cue_frame": 15732
   },
   {
     "quadro": "A05b-02a",
@@ -972,10 +972,11 @@
       "east"
     ],
     "imagem": "A05b-02a.png",
-    "start_frame": 7993,
-    "end_frame": 8241,
+    "start_frame": 15986,
+    "end_frame": 16515,
     "cue": null,
-    "cue_frame": null
+    "cue_frame": null,
+    "point_cue_frame": 16421
   },
   {
     "quadro": "A05b-02b",
@@ -991,10 +992,10 @@
       "E"
     ],
     "imagem": "A05b-02b.png",
-    "start_frame": 8241,
-    "end_frame": 8541,
-    "cue": "turns north",
-    "cue_frame": 8210
+    "start_frame": 16515,
+    "end_frame": 17082,
+    "cue": "every route that this roadblock cuts off",
+    "cue_frame": 16515
   },
   {
     "quadro": "A05b-02c",
@@ -1005,10 +1006,10 @@
     "ancora_en_aproximada": "first. We already know there",
     "ilustracao": null,
     "imagem": "A05b-02c.png",
-    "start_frame": 8541,
-    "end_frame": 8593,
+    "start_frame": 17082,
+    "end_frame": 17186,
     "cue": "single fixed step east",
-    "cue_frame": 8541
+    "cue_frame": 17082
   },
   {
     "quadro": "A05b-03a",
@@ -1024,8 +1025,8 @@
       "EENN"
     ],
     "imagem": "A05b-03a.png",
-    "start_frame": 8593,
-    "end_frame": 8764,
+    "start_frame": 17186,
+    "end_frame": 17528,
     "cue": null,
     "cue_frame": null
   },
@@ -1043,10 +1044,10 @@
       "10|6"
     ],
     "imagem": "A05b-03b.png",
-    "start_frame": 8764,
-    "end_frame": 9015,
+    "start_frame": 17528,
+    "end_frame": 18030,
     "cue": "six ways",
-    "cue_frame": 8764
+    "cue_frame": 17528
   },
   {
     "quadro": "A05b-03c",
@@ -1057,10 +1058,10 @@
     "ancora_en_aproximada": "paired with any of those",
     "ilustracao": null,
     "imagem": "A05b-03c.png",
-    "start_frame": 9015,
-    "end_frame": 9140,
+    "start_frame": 18030,
+    "end_frame": 18280,
     "cue": "sixty routes",
-    "cue_frame": 9015
+    "cue_frame": 18030
   },
   {
     "quadro": "A05b-04a",
@@ -1072,14 +1073,15 @@
     "ilustracao": [
       "junction",
       "paper",
-      "Move the barrier one block north",
+      "Close the block heading north",
       "north"
     ],
     "imagem": "A05b-04a.png",
-    "start_frame": 9140,
-    "end_frame": 9295,
+    "start_frame": 18280,
+    "end_frame": 18590,
     "cue": null,
-    "cue_frame": null
+    "cue_frame": null,
+    "regenerate_art": true
   },
   {
     "quadro": "A05b-04b",
@@ -1095,10 +1097,10 @@
       "EEEN"
     ],
     "imagem": "A05b-04b.png",
-    "start_frame": 9295,
-    "end_frame": 9587,
+    "start_frame": 18590,
+    "end_frame": 19174,
     "cue": "three east steps",
-    "cue_frame": 9295
+    "cue_frame": 18590
   },
   {
     "quadro": "A05b-04c",
@@ -1109,10 +1111,10 @@
     "ancora_en_aproximada": "ten ways in by four",
     "ilustracao": null,
     "imagem": "A05b-04c.png",
-    "start_frame": 9587,
-    "end_frame": 9688,
+    "start_frame": 19174,
+    "end_frame": 19376,
     "cue": "forty affected",
-    "cue_frame": 9587
+    "cue_frame": 19174
   },
   {
     "quadro": "A05b-05a",
@@ -1128,8 +1130,8 @@
       "EN"
     ],
     "imagem": "A05b-05a.png",
-    "start_frame": 9688,
-    "end_frame": 9869,
+    "start_frame": 19376,
+    "end_frame": 19738,
     "cue": null,
     "cue_frame": null
   },
@@ -1147,10 +1149,10 @@
       "60|40"
     ],
     "imagem": "A05b-05b.png",
-    "start_frame": 9869,
-    "end_frame": 9951,
+    "start_frame": 19738,
+    "end_frame": 19902,
     "cue": "we either go east",
-    "cue_frame": 9869
+    "cue_frame": 19738
   },
   {
     "quadro": "A05b-05c",
@@ -1161,10 +1163,10 @@
     "ancora_en_aproximada": "both lists. Hold on to",
     "ilustracao": null,
     "imagem": "A05b-05c.png",
-    "start_frame": 9951,
-    "end_frame": 10162,
+    "start_frame": 19902,
+    "end_frame": 20324,
     "cue": "same route can t",
-    "cue_frame": 9951
+    "cue_frame": 19902
   },
   {
     "quadro": "A06-01a",
@@ -1180,8 +1182,8 @@
       "locate_b"
     ],
     "imagem": "A06-01a.png",
-    "start_frame": 10162,
-    "end_frame": 10406,
+    "start_frame": 20324,
+    "end_frame": 20812,
     "cue": null,
     "cue_frame": null
   },
@@ -1199,10 +1201,10 @@
       "before_b"
     ],
     "imagem": "A06-01b.png",
-    "start_frame": 10406,
-    "end_frame": 10595,
+    "start_frame": 20812,
+    "end_frame": 21190,
     "cue": "three blocks east",
-    "cue_frame": 10406
+    "cue_frame": 20812
   },
   {
     "quadro": "A06-01c",
@@ -1213,10 +1215,10 @@
     "ancora_en_aproximada": "Before we combine the effects,",
     "ilustracao": null,
     "imagem": "A06-01c.png",
-    "start_frame": 10595,
-    "end_frame": 10659,
+    "start_frame": 21190,
+    "end_frame": 21318,
     "cue": "first intersection still open",
-    "cue_frame": 10595
+    "cue_frame": 21190
   },
   {
     "quadro": "A06-02a",
@@ -1232,8 +1234,8 @@
       "EEENNNN"
     ],
     "imagem": "A06-02a.png",
-    "start_frame": 10659,
-    "end_frame": 10847,
+    "start_frame": 21318,
+    "end_frame": 21612,
     "cue": null,
     "cue_frame": null
   },
@@ -1248,13 +1250,33 @@
       "math",
       "hand",
       "Choose three slots for east",
-      "7 \u00d7 6 \u00d7 5 \u00f7 6"
+      "7 × 6 × 5 ÷ 6"
     ],
     "imagem": "A06-02b.png",
-    "start_frame": 10847,
-    "end_frame": 11147,
+    "start_frame": 21612,
+    "end_frame": 21967,
     "cue": "choosing those three",
-    "cue_frame": 10806
+    "cue_frame": 21612
+  },
+  {
+    "quadro": "A06-02b-divisao",
+    "cena": "A06",
+    "fala": 2,
+    "inicio_estimado": 503.759,
+    "fim_estimado": 510.341,
+    "ancora_en_aproximada": "slots gives us seven times",
+    "ilustracao": [
+      "math",
+      "hand",
+      "The same three steps can trade places",
+      "7 × 6 × 5 ÷ 6"
+    ],
+    "imagem": "A06-02b.png",
+    "start_frame": 21967,
+    "end_frame": 22294,
+    "cue": "those three steps can trade places",
+    "cue_frame": 21967,
+    "regenerate_art": true
   },
   {
     "quadro": "A06-02c",
@@ -1265,10 +1287,10 @@
     "ancora_en_aproximada": "trade places six ways without",
     "ilustracao": null,
     "imagem": "A06-02c.png",
-    "start_frame": 11147,
-    "end_frame": 11193,
+    "start_frame": 22294,
+    "end_frame": 22386,
     "cue": "thirty five ways in",
-    "cue_frame": 11147
+    "cue_frame": 22294
   },
   {
     "quadro": "A06-03a",
@@ -1284,8 +1306,8 @@
       "EEN"
     ],
     "imagem": "A06-03a.png",
-    "start_frame": 11193,
-    "end_frame": 11384,
+    "start_frame": 22386,
+    "end_frame": 22768,
     "cue": null,
     "cue_frame": null
   },
@@ -1299,14 +1321,14 @@
     "ilustracao": [
       "math",
       "blueprint",
-      "Ways in \u00d7 ways out",
-      "35 \u00d7 3"
+      "Ways in × ways out",
+      "35 × 3"
     ],
     "imagem": "A06-03b.png",
-    "start_frame": 11384,
-    "end_frame": 11542,
+    "start_frame": 22768,
+    "end_frame": 23084,
     "cue": "three slots",
-    "cue_frame": 11384
+    "cue_frame": 22768
   },
   {
     "quadro": "A06-03c",
@@ -1317,10 +1339,10 @@
     "ancora_en_aproximada": "Thirty-five times three gives us",
     "ilustracao": null,
     "imagem": "A06-03c.png",
-    "start_frame": 11542,
-    "end_frame": 11618,
+    "start_frame": 23084,
+    "end_frame": 23236,
     "cue": "one hundred and five",
-    "cue_frame": 11542
+    "cue_frame": 23084
   },
   {
     "quadro": "A06-04a",
@@ -1336,8 +1358,8 @@
       "100 + 105"
     ],
     "imagem": "A06-04a.png",
-    "start_frame": 11618,
-    "end_frame": 11744,
+    "start_frame": 23236,
+    "end_frame": 23488,
     "cue": null,
     "cue_frame": null
   },
@@ -1355,10 +1377,10 @@
       "green"
     ],
     "imagem": "A06-04b.png",
-    "start_frame": 11744,
-    "end_frame": 11927,
+    "start_frame": 23488,
+    "end_frame": 23854,
     "cue": "follow this other route",
-    "cue_frame": 11744
+    "cue_frame": 23488
   },
   {
     "quadro": "A06-04c",
@@ -1369,10 +1391,10 @@
     "ancora_en_aproximada": "the first closed intersection and",
     "ilustracao": null,
     "imagem": "A06-04c.png",
-    "start_frame": 11927,
-    "end_frame": 11992,
+    "start_frame": 23854,
+    "end_frame": 23984,
     "cue": "counted the same route twice",
-    "cue_frame": 11927
+    "cue_frame": 23854
   },
   {
     "quadro": "A06-05a",
@@ -1388,8 +1410,8 @@
       "parts"
     ],
     "imagem": "A06-05a.png",
-    "start_frame": 11992,
-    "end_frame": 12236,
+    "start_frame": 23984,
+    "end_frame": 24472,
     "cue": null,
     "cue_frame": null
   },
@@ -1407,10 +1429,10 @@
       "NEEN"
     ],
     "imagem": "A06-05b.png",
-    "start_frame": 12236,
-    "end_frame": 12405,
+    "start_frame": 24472,
+    "end_frame": 24810,
     "cue": "between the two points",
-    "cue_frame": 12236
+    "cue_frame": 24472
   },
   {
     "quadro": "A06-05c",
@@ -1421,10 +1443,10 @@
     "ancora_en_aproximada": "do it in the other",
     "ilustracao": null,
     "imagem": "A06-05c.png",
-    "start_frame": 12405,
-    "end_frame": 12501,
+    "start_frame": 24810,
+    "end_frame": 25002,
     "cue": "after the second point",
-    "cue_frame": 12405
+    "cue_frame": 24810
   },
   {
     "quadro": "A06-06a",
@@ -1437,11 +1459,11 @@
       "math",
       "hand",
       "Count the routes on both lists",
-      "10 \u00d7 2 \u00d7 3"
+      "10 × 2 × 3"
     ],
     "imagem": "A06-06a.png",
-    "start_frame": 12501,
-    "end_frame": 12557,
+    "start_frame": 25002,
+    "end_frame": 25114,
     "cue": null,
     "cue_frame": null
   },
@@ -1459,10 +1481,10 @@
       "60"
     ],
     "imagem": "A06-06b.png",
-    "start_frame": 12557,
-    "end_frame": 12843,
+    "start_frame": 25114,
+    "end_frame": 25686,
     "cue": "sixty routes",
-    "cue_frame": 12557
+    "cue_frame": 25114
   },
   {
     "quadro": "A06-06c",
@@ -1473,10 +1495,10 @@
     "ancora_en_aproximada": "routes and one hundred and",
     "ilustracao": null,
     "imagem": "A06-06c.png",
-    "start_frame": 12843,
-    "end_frame": 13010,
+    "start_frame": 25686,
+    "end_frame": 26020,
     "cue": "one hundred and seven",
-    "cue_frame": 12843
+    "cue_frame": 25686
   },
   {
     "quadro": "A07-01a",
@@ -1492,8 +1514,8 @@
       "move_c"
     ],
     "imagem": "A07-01a.png",
-    "start_frame": 13010,
-    "end_frame": 13310,
+    "start_frame": 26020,
+    "end_frame": 26620,
     "cue": null,
     "cue_frame": null
   },
@@ -1511,10 +1533,10 @@
       "10|10"
     ],
     "imagem": "A07-01b.png",
-    "start_frame": 13310,
-    "end_frame": 13598,
+    "start_frame": 26620,
+    "end_frame": 27196,
     "cue": "ten ways to place",
-    "cue_frame": 13320
+    "cue_frame": 26640
   },
   {
     "quadro": "A07-01c",
@@ -1525,10 +1547,10 @@
     "ancora_en_aproximada": "five more steps, with ten",
     "ilustracao": null,
     "imagem": "A07-01c.png",
-    "start_frame": 13598,
-    "end_frame": 13628,
+    "start_frame": 27196,
+    "end_frame": 27256,
     "cue": "a hundred routes",
-    "cue_frame": 13599
+    "cue_frame": 27198
   },
   {
     "quadro": "A07-02a",
@@ -1544,8 +1566,8 @@
       "diagonal"
     ],
     "imagem": "A07-02a.png",
-    "start_frame": 13628,
-    "end_frame": 13730,
+    "start_frame": 27256,
+    "end_frame": 27460,
     "cue": null,
     "cue_frame": null
   },
@@ -1563,10 +1585,10 @@
       "NNENE"
     ],
     "imagem": "A07-02b.png",
-    "start_frame": 13730,
-    "end_frame": 13875,
+    "start_frame": 27460,
+    "end_frame": 27750,
     "cue": "five steps from the start",
-    "cue_frame": 13730
+    "cue_frame": 27460
   },
   {
     "quadro": "A07-02c",
@@ -1577,10 +1599,10 @@
     "ancora_en_aproximada": "other one after that, we'd",
     "ilustracao": null,
     "imagem": "A07-02c.png",
-    "start_frame": 13875,
-    "end_frame": 14105,
+    "start_frame": 27750,
+    "end_frame": 28210,
     "cue": "we can t be at both",
-    "cue_frame": 13875
+    "cue_frame": 27750
   },
   {
     "quadro": "A07-03a",
@@ -1596,8 +1618,8 @@
       "0"
     ],
     "imagem": "A07-03a.png",
-    "start_frame": 14105,
-    "end_frame": 14239,
+    "start_frame": 28210,
+    "end_frame": 28478,
     "cue": null,
     "cue_frame": null
   },
@@ -1612,13 +1634,13 @@
       "math",
       "charcoal",
       "Subtract both groups from 252",
-      "252 \u2212 100 \u2212 100"
+      "252 − 100 − 100"
     ],
     "imagem": "A07-03b.png",
-    "start_frame": 14239,
-    "end_frame": 14317,
+    "start_frame": 28478,
+    "end_frame": 28634,
     "cue": "there aren t any double counts",
-    "cue_frame": 14239
+    "cue_frame": 28478
   },
   {
     "quadro": "A07-03c",
@@ -1629,10 +1651,10 @@
     "ancora_en_aproximada": "in the earlier spot we",
     "ilustracao": null,
     "imagem": "A07-03c.png",
-    "start_frame": 14317,
-    "end_frame": 14566,
+    "start_frame": 28634,
+    "end_frame": 29132,
     "cue": "fifty two",
-    "cue_frame": 14317
+    "cue_frame": 28634
   },
   {
     "quadro": "A07-03d",
@@ -1644,10 +1666,10 @@
     "ilustracao": null,
     "imagem": "A07-03c.png",
     "comparison": true,
-    "start_frame": 14566,
-    "end_frame": 14680,
+    "start_frame": 29132,
+    "end_frame": 29360,
     "cue": "we changed one corner",
-    "cue_frame": 14566
+    "cue_frame": 29132
   },
   {
     "quadro": "A08-01a",
@@ -1663,8 +1685,8 @@
       "safe"
     ],
     "imagem": "A08-01a.png",
-    "start_frame": 14680,
-    "end_frame": 14972,
+    "start_frame": 29360,
+    "end_frame": 29944,
     "cue": null,
     "cue_frame": null
   },
@@ -1682,10 +1704,10 @@
       "?"
     ],
     "imagem": "A08-01b.png",
-    "start_frame": 14972,
-    "end_frame": 15127,
+    "start_frame": 29944,
+    "end_frame": 30254,
     "cue": "the ways in",
-    "cue_frame": 14972
+    "cue_frame": 29944
   },
   {
     "quadro": "A08-01c",
@@ -1696,10 +1718,10 @@
     "ancora_en_aproximada": "ways out. With two roadblocks,",
     "ilustracao": null,
     "imagem": "A08-01c.png",
-    "start_frame": 15127,
-    "end_frame": 15168,
+    "start_frame": 30254,
+    "end_frame": 30336,
     "cue": "any of the same routes",
-    "cue_frame": 15127
+    "cue_frame": 30254
   },
   {
     "quadro": "A08-02a",
@@ -1715,8 +1737,8 @@
       "fixed"
     ],
     "imagem": "A08-02a.png",
-    "start_frame": 15168,
-    "end_frame": 15276,
+    "start_frame": 30336,
+    "end_frame": 30552,
     "cue": null,
     "cue_frame": null
   },
@@ -1729,9 +1751,9 @@
     "ancora_en_aproximada": "Where would you put the",
     "ilustracao": null,
     "imagem": "A08-02b.png",
-    "start_frame": 15276,
-    "end_frame": 15399,
+    "start_frame": 30552,
+    "end_frame": 30798,
     "cue": "where would you put",
-    "cue_frame": 15276
+    "cue_frame": 30552
   }
 ]

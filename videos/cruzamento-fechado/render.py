@@ -13,7 +13,7 @@ PROJECT = HERE
 FFMPEG = "ffmpeg"
 CADENCE = runpy.run_path(str(PROJECT/'gerar-quadros-cadencia.py'))
 BASE = CADENCE['BASE']
-FPS = 30
+FPS = 60
 W,H = 1920,1080
 SCALE = W/1600
 PARTS = 20
@@ -69,9 +69,13 @@ class Motion:
                 f.text((1272,y-4),str(number),68,f.blue,True)
             f.text((800,791),'Same 10 blocks to get home',45,f.sub,anchor='mt')
             self.image=f.im.resize((W,H),Image.Resampling.LANCZOS)
+        if row.get('regenerate_art'):
+            self.image=CADENCE['intermediate'](*row['ilustracao']).resize((W,H),Image.Resampling.LANCZOS)
         self.back=self.image.copy()
         self.reveals=[]
         self.point=None
+        cue=row.get('point_cue_frame')
+        self.point_start=(cue-row['start_frame'])/FPS if cue is not None else None
         self.swap=None
         self.comparison=bool(row.get('comparison'))
         spec=row['ilustracao']
@@ -120,6 +124,8 @@ class Motion:
             self.point=pt((1170,730))
         elif scene=='A08':
             self.point=pt((763,386))
+        if self.point_start is not None and row['quadro']=='A05b-02a':
+            self.point=pt((800,338))
         if self.reveals and self.reveals[0][0] in ('card','block'):
             d=ImageDraw.Draw(self.back)
             for _,(a,b) in self.reveals:
@@ -170,8 +176,9 @@ class Motion:
                 for y in (345,555):
                     (x1,y1),(x2,y2)=pt((522,y)),pt((1232,y+53))
                     d.rectangle((x1+round((x2-x1)*p),y1,x2,y2),fill='#1c1d22')
-        if self.point and count>=110:
-            elapsed=sec-min(3.5,count/FPS*.54)
+        if self.point and count>=FPS*110/30:
+            start=self.point_start if self.point_start is not None else min(3.5,count/FPS*.54)
+            elapsed=sec-start
             if 0<elapsed<.8:
                 image=image.copy()
                 x,y=self.point
@@ -192,7 +199,7 @@ class Motion:
 
 def load_parts():
     rows = json.loads((HERE / "montagem.json").read_text())
-    assert len(rows) == 101 and rows[0]["start_frame"] == 0
+    assert len(rows) >= PARTS and rows[0]["start_frame"] == 0
     assert all(0 < row["end_frame"] - row["start_frame"] <= 10 * FPS for row in rows)
     assert all(left["end_frame"] == right["start_frame"] for left, right in zip(rows, rows[1:]))
     total = rows[-1]["end_frame"]
@@ -210,7 +217,7 @@ def encode(rows, output):
     cmd = [FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "pipe:0",
            "-an", "-c:v", "libx264", "-threads", "3", "-preset", "veryfast",
-           "-crf", "17", "-pix_fmt", "yuv420p", "-g", "90",
+           "-crf", "17", "-pix_fmt", "yuv420p", "-g", str(3 * FPS),
            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
            "-vf", "scale=out_color_matrix=bt709", str(output)]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as process:

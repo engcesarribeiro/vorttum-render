@@ -47,7 +47,7 @@ jobs:
             sudo apt-get install -y --no-install-recommends ffmpeg
           fi
           ffmpeg -version | head -1
-      - name: Renderizar em 1080p30
+      - name: Renderizar em 1080p60
         env:
           PART: ${{ matrix.part }}
           VORTTUM_ASSETS: ${{ github.workspace }}/_skills/aula-animada/template/remotion/public/vorttum

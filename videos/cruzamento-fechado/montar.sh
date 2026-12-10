@@ -17,7 +17,7 @@ for path in sorted(Path("partes").glob("parte-*.mp4")):
     ])
     frame_count = int(json.loads(result)["streams"][0]["nb_frames"])
     print(f"file '{path}'")
-    print(f"duration {frame_count / 30:.9f}")
+    print(f"duration {frame_count / 60:.9f}")
 PYTHON
 
 target=cruzamento-final_celular.mp4
@@ -34,10 +34,11 @@ video, audio = json.load(open("verificacao.json"))["streams"]
 timeline = json.load(open("montagem.json"))
 expected = timeline[-1]["end_frame"]
 assert video["codec_name"] == "h264"
-assert (video["width"], video["height"], video["r_frame_rate"]) == (1920, 1080, "30/1")
+assert (video["width"], video["height"], video["r_frame_rate"]) == (1920, 1080, "60/1")
+assert video["avg_frame_rate"] == "60/1"
 assert int(video["nb_frames"]) == expected, (video["nb_frames"], expected)
 assert audio["codec_name"] == "aac" and audio["sample_rate"] == "44100"
-assert abs(float(video["duration"]) - float(audio["duration"])) < 1 / 30
+assert abs(float(video["duration"]) - float(audio["duration"])) < 1 / 60
 assert float(video["start_time"]) == float(audio["start_time"]) == 0
 print(f"{expected} frames; duration {video['duration']} s; {len(timeline)} visual beats")
 PY
