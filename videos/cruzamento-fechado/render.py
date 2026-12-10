@@ -58,9 +58,11 @@ class Motion:
     def __init__(self,row):
         with ZipFile(PROJECT/'quadros.zip') as frames, frames.open(row['imagem']) as source, Image.open(source) as im:
             self.image=im.convert('RGB').resize((W,H),Image.Resampling.LANCZOS)
+        self.show_difference=bool(row.get('show_difference'))
         if row.get('comparison'):
             f=BASE['Frame']('charcoal')
-            f.text((800,104),'One corner changes 55 routes',73,bold=True,anchor='mt')
+            title='One corner changes 55 routes' if self.show_difference else 'Compare the routes still open'
+            f.text((800,104),title,73,bold=True,anchor='mt')
             for i,(name,number) in enumerate((('A + B',107),('A + C',52))):
                 y=345+210*i
                 f.text((217,y-7),name,63,bold=True)
@@ -77,6 +79,10 @@ class Motion:
         cue=row.get('point_cue_frame')
         self.point_start=(cue-row['start_frame'])/FPS if cue is not None else None
         self.swap=None
+        self.swap_start=(row['swap_cue_frame']-row['start_frame'])/FPS if 'swap_cue_frame' in row else .22
+        self.card_focus_frame=row.get('card_focus_frame')
+        if self.card_focus_frame is not None:
+            self.card_focus_frame-=row['start_frame']
         self.comparison=bool(row.get('comparison'))
         spec=row['ilustracao']
         scene,number=row['cena'],row['fala']
@@ -137,7 +143,7 @@ class Motion:
         blend=smooth(sec/1.28)
         if self.swap:
             part_a,part_b,final_art=self.swap
-            p=smooth((sec-.22)/1.03)
+            p=smooth((sec-self.swap_start)/1.03)
             dx=part_b[0][0]-part_a[0][0]
             shift_a=p if not final_art else 1-p
             shift_b=p if not final_art else 1-p
@@ -168,7 +174,12 @@ class Motion:
             image=Image.composite(self.image,self.back,mask)
         else:
             image=self.image
-        if self.comparison:
+        if self.card_focus_frame is not None and n>=self.card_focus_frame:
+            image=image.copy()
+            draw=ImageDraw.Draw(image)
+            for _, (a,b) in self.reveals[:3]:
+                draw.rounded_rectangle((*a,*b),radius=14,outline='#102e55',width=8)
+        if self.comparison and not self.show_difference:
             p=smooth(sec/.85)
             if p<1:
                 image=image.copy()

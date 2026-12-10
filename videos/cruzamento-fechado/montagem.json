@@ -354,9 +354,10 @@
     ],
     "imagem": "A03-02a.png",
     "start_frame": 5336,
-    "end_frame": 5794,
+    "end_frame": 5489,
     "cue": null,
-    "cue_frame": null
+    "cue_frame": null,
+    "swap_cue_frame": 5352
   },
   {
     "quadro": "A03-02b",
@@ -372,10 +373,10 @@
       "swap"
     ],
     "imagem": "A03-02b.png",
-    "start_frame": 5794,
+    "start_frame": 5489,
     "end_frame": 6088,
-    "cue": "in a different order",
-    "cue_frame": 5794
+    "cue": "turn north",
+    "cue_frame": 5489
   },
   {
     "quadro": "A03-02c",
@@ -976,7 +977,7 @@
     "end_frame": 16515,
     "cue": null,
     "cue_frame": null,
-    "point_cue_frame": 16421
+    "point_cue_frame": 16420
   },
   {
     "quadro": "A05b-02b",
@@ -986,16 +987,37 @@
     "fim_estimado": 398.497,
     "ancora_en_aproximada": "goes through the intersection and",
     "ilustracao": [
-      "steps",
-      "bauhaus",
-      "Ten ways in. One fixed step east.",
-      "E"
+      "junction",
+      "blueprint",
+      "Every lost route first reaches this point",
+      "east"
     ],
     "imagem": "A05b-02b.png",
     "start_frame": 16515,
-    "end_frame": 17082,
+    "end_frame": 16873,
     "cue": "every route that this roadblock cuts off",
-    "cue_frame": 16515
+    "cue_frame": 16515,
+    "regenerate_art": true
+  },
+  {
+    "quadro": "A05b-02b-chegadas",
+    "cena": "A05b",
+    "fala": 2,
+    "inicio_estimado": 389.983,
+    "fim_estimado": 398.497,
+    "ancora_en_aproximada": "goes through the intersection and",
+    "ilustracao": [
+      "math",
+      "blueprint",
+      "Ways to reach the junction",
+      "10 ways in"
+    ],
+    "imagem": "A05b-02b.png",
+    "start_frame": 16873,
+    "end_frame": 17082,
+    "cue": "ten ways in",
+    "cue_frame": 16873,
+    "regenerate_art": true
   },
   {
     "quadro": "A05b-02c",
@@ -1004,12 +1026,18 @@
     "inicio_estimado": 398.497,
     "fim_estimado": 407.01,
     "ancora_en_aproximada": "first. We already know there",
-    "ilustracao": null,
+    "ilustracao": [
+      "steps",
+      "bauhaus",
+      "One fixed step east",
+      "E"
+    ],
     "imagem": "A05b-02c.png",
     "start_frame": 17082,
     "end_frame": 17186,
     "cue": "single fixed step east",
-    "cue_frame": 17082
+    "cue_frame": 17082,
+    "regenerate_art": true
   },
   {
     "quadro": "A05b-03a",
@@ -1235,9 +1263,10 @@
     ],
     "imagem": "A06-02a.png",
     "start_frame": 21318,
-    "end_frame": 21612,
+    "end_frame": 21745,
     "cue": null,
-    "cue_frame": null
+    "cue_frame": null,
+    "card_focus_frame": 21612
   },
   {
     "quadro": "A06-02b",
@@ -1253,10 +1282,10 @@
       "7 × 6 × 5 ÷ 6"
     ],
     "imagem": "A06-02b.png",
-    "start_frame": 21612,
+    "start_frame": 21745,
     "end_frame": 21967,
-    "cue": "choosing those three",
-    "cue_frame": 21612
+    "cue": "seven times six times five",
+    "cue_frame": 21745
   },
   {
     "quadro": "A06-02b-divisao",
@@ -1482,9 +1511,29 @@
     ],
     "imagem": "A06-06b.png",
     "start_frame": 25114,
-    "end_frame": 25686,
+    "end_frame": 25550,
     "cue": "sixty routes",
     "cue_frame": 25114
+  },
+  {
+    "quadro": "A06-06b-bloqueados",
+    "cena": "A06",
+    "fala": 6,
+    "inicio_estimado": 586.248,
+    "fim_estimado": 594.072,
+    "ancora_en_aproximada": "that looked blocked, we take",
+    "ilustracao": [
+      "math",
+      "hand",
+      "145 routes blocked",
+      "205 − 60 = 145"
+    ],
+    "imagem": "A06-06b.png",
+    "start_frame": 25550,
+    "end_frame": 25686,
+    "cue": "one hundred and forty-five blocked",
+    "cue_frame": 25550,
+    "regenerate_art": true
   },
   {
     "quadro": "A06-06c",
@@ -1638,7 +1687,7 @@
     ],
     "imagem": "A07-03b.png",
     "start_frame": 28478,
-    "end_frame": 28634,
+    "end_frame": 28842,
     "cue": "there aren t any double counts",
     "cue_frame": 28478
   },
@@ -1649,12 +1698,18 @@
     "inicio_estimado": 670.816,
     "fim_estimado": 679.321,
     "ancora_en_aproximada": "in the earlier spot we",
-    "ilustracao": null,
+    "ilustracao": [
+      "math",
+      "charcoal",
+      "52 routes stay open",
+      "252 − 200 = 52"
+    ],
     "imagem": "A07-03c.png",
-    "start_frame": 28634,
-    "end_frame": 29132,
-    "cue": "fifty two",
-    "cue_frame": 28634
+    "start_frame": 28842,
+    "end_frame": 29034,
+    "cue": "that leaves fifty-two",
+    "cue_frame": 28842,
+    "regenerate_art": true
   },
   {
     "quadro": "A07-03d",
@@ -1666,10 +1721,26 @@
     "ilustracao": null,
     "imagem": "A07-03c.png",
     "comparison": true,
-    "start_frame": 29132,
+    "start_frame": 29034,
+    "end_frame": 29237,
+    "cue": "one hundred and seven left",
+    "cue_frame": 29034
+  },
+  {
+    "quadro": "A07-03e",
+    "cena": "A07",
+    "fala": 3,
+    "inicio_estimado": 670.816,
+    "fim_estimado": 679.321,
+    "ancora_en_aproximada": "in the earlier spot we",
+    "ilustracao": null,
+    "imagem": "A07-03c.png",
+    "comparison": true,
+    "start_frame": 29237,
     "end_frame": 29360,
-    "cue": "we changed one corner",
-    "cue_frame": 29132
+    "cue": "fifty-five more options",
+    "cue_frame": 29237,
+    "show_difference": true
   },
   {
     "quadro": "A08-01a",
@@ -1686,9 +1757,29 @@
     ],
     "imagem": "A08-01a.png",
     "start_frame": 29360,
-    "end_frame": 29944,
+    "end_frame": 29949,
     "cue": null,
     "cue_frame": null
+  },
+  {
+    "quadro": "A08-01a-contagem",
+    "cena": "A08",
+    "fala": 1,
+    "inicio_estimado": 679.321,
+    "fim_estimado": 687.007,
+    "ancora_en_aproximada": "Come back to that blue",
+    "ilustracao": [
+      "branches",
+      "blueprint",
+      "One closure: pair arrivals and departures",
+      "10|10"
+    ],
+    "imagem": "A08-01a.png",
+    "start_frame": 29949,
+    "end_frame": 30073,
+    "cue": "ways in and ways out",
+    "cue_frame": 29949,
+    "regenerate_art": true
   },
   {
     "quadro": "A08-01b",
@@ -1704,10 +1795,10 @@
       "?"
     ],
     "imagem": "A08-01b.png",
-    "start_frame": 29944,
+    "start_frame": 30073,
     "end_frame": 30254,
-    "cue": "the ways in",
-    "cue_frame": 29944
+    "cue": "with two roadblocks",
+    "cue_frame": 30073
   },
   {
     "quadro": "A08-01c",
