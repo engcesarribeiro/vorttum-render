@@ -217,11 +217,27 @@ def encode(rows, output):
         for row in rows:
             motion = Motion(row)
             count = row["end_frame"] - row["start_frame"]
+            marker = None
+            if row["quadro"] in {"A04-01a", "A04-01b"}:
+                with Image.open(HERE / "marcador-cruzamento.png") as overlay:
+                    bounds = overlay.getbbox()
+                    factor = W / overlay.width
+                    position = tuple(round(value * factor) for value in bounds[:2])
+                    cropped = overlay.crop(bounds)
+                    marker = cropped.resize(
+                        tuple(round(value * factor) for value in cropped.size),
+                        Image.Resampling.LANCZOS,
+                    )
             cached_image, pixels = None, b""
             for index in range(count):
                 image = motion.render(index, count)
                 if image is not cached_image:
-                    pixels = image.tobytes()
+                    if marker:
+                        marked = image.copy()
+                        marked.paste(marker, position, marker)
+                        pixels = marked.tobytes()
+                    else:
+                        pixels = image.tobytes()
                     cached_image = image
                 process.stdin.write(pixels)
             print(row["quadro"], count, flush=True)
