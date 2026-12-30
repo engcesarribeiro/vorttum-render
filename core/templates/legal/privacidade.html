@@ -1,0 +1,79 @@
+{% extends "legal/base.html" %}{% block titulo %}Política de privacidade{% endblock %}{% block corpo %}
+<h1>Política de privacidade</h1>
+<p>Esta política explica quais dados pessoais o Vortte Concursos usa, para quê, com quem divide e como você controla tudo isso, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).</p>
+
+<h2>1. Quem cuida dos seus dados</h2>
+<ul><li><b>Controlador:</b> {{ c.nome }} ({{ c.documento }}), {{ c.endereco }}.</li>
+{% if c.encarregado %}<li><b>Encarregado pelo tratamento de dados pessoais (art. 41 da LGPD):</b> {{ c.encarregado }}, dono da empresa.</li>{% endif %}
+<li><b>Canal para assuntos de dados pessoais:</b> <a href="mailto:{{ c.email }}">{{ c.email }}</a>. É por ele que você fala com o encarregado.</li></ul>
+
+<h2>2. Dados que guardamos</h2>
+<table class="legalTabela"><thead><tr><th>Dado</th><th>Para quê</th><th>Base na LGPD</th></tr></thead><tbody>
+<tr><td data-rotulo="Dado">Nome, sobrenome, e-mail e usuário</td><td data-rotulo="Para quê">Criar e identificar a conta, liberar o acesso, falar com você sobre a conta</td><td data-rotulo="Base na LGPD">Execução de contrato (art. 7º, V)</td></tr>
+<tr><td data-rotulo="Dado">Idade declarada no aceite (18 anos ou mais, ou de 12 a 17 anos com autorização do responsável) e, no segundo caso, o nome e o e-mail do responsável</td><td data-rotulo="Para quê">Cumprir a regra de idade dos Termos de uso e saber quem responde pelo menor, que pode pedir acesso ou exclusão dos dados dele</td><td data-rotulo="Base na LGPD">Execução de contrato e melhor interesse do adolescente (art. 14)</td></tr>
+<tr><td data-rotulo="Dado">Senha</td><td data-rotulo="Para quê">Entrar na conta. Guardada só em formato embaralhado (hash), ninguém consegue ler</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">WhatsApp e cidade (opcionais)</td><td data-rotulo="Para quê">Suporte e avisos sobre a conta, se você preencher</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Foto de perfil (opcional)</td><td data-rotulo="Para quê">Mostrar no seu perfil. Só você vê</td><td data-rotulo="Base na LGPD">Consentimento (art. 7º, I): você envia e remove quando quiser</td></tr>
+<tr><td data-rotulo="Dado">Preparação: concurso e cargo (escolhidos na lista de editais ou escritos por você), horas de estudo por semana e data da prova (as duas opcionais)</td><td data-rotulo="Para quê">Montar o seu mapa de estudo pelo edital e calcular as previsões: em quantas semanas você fecha o conteúdo e quantos ciclos por semana precisa até a prova</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Estudo no Método: concurso ou área escolhida, diagnóstica, folhas, revisões e testes feitos, respostas, acertos, tempos, tipos de erro, situação de cada assunto (nó) e ciclos de pomodoros feitos</td><td data-rotulo="Para quê">Montar a sua fila de estudo, aplicar as regras de revisão e de falha, mostrar seu desempenho e calcular as previsões</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Respostas, acertos, tempos, treinos pedidos e o seu Banco de Dúvidas</td><td data-rotulo="Para quê">Corrigir, mostrar seu desempenho e montar o seu Banco de Dúvidas</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Mensagens da conversa com a IA sobre as questões (listas, treinos e Método)</td><td data-rotulo="Para quê">Responder suas dúvidas sobre a questão e guardar o histórico da conversa para você voltar a ele. A equipe autorizada do Vortte também pode ler as conversas, para dar suporte e conferir a qualidade das respostas da IA</td><td data-rotulo="Base na LGPD">Execução de contrato e legítimo interesse (art. 7º, IX)</td></tr>
+<tr><td data-rotulo="Dado">Explicação guiada da 3ª tentativa no Banco de Dúvidas</td><td data-rotulo="Para quê">Gerada pela IA na hora em que você abre a 3ª tentativa, a partir das alternativas que você marcou, e guardada para você ler de novo</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Pedido de edital: o concurso e o cargo que você escreve quando eles não estão na lista</td><td data-rotulo="Para quê">A IA procura o edital na internet, o Vortte só aceita edital de site oficial, a equipe confere e o seu mapa passa a seguir esse edital. Cada conta abre no máximo 3 pedidos novos por dia</td><td data-rotulo="Base na LGPD">Execução de contrato</td></tr>
+<tr><td data-rotulo="Dado">Reporte de erro numa questão, com o comentário que você escrever (opcional)</td><td data-rotulo="Para quê">Tirar a questão de circulação e corrigir</td><td data-rotulo="Base na LGPD">Legítimo interesse</td></tr>
+<tr><td data-rotulo="Dado">Data de cadastro, último acesso e aceite destes documentos</td><td data-rotulo="Para quê">Segurança da conta e prova do aceite</td><td data-rotulo="Base na LGPD">Legítimo interesse e cumprimento de obrigação legal (art. 7º, II)</td></tr>
+<tr><td data-rotulo="Dado">Registros de acesso (endereço IP, data e hora), contadores de tentativas de login, de troca de senha, de cadastro e de pedidos de edital (usuário e e-mail só em formato embaralhado) e o gasto do dia com a IA por conta</td><td data-rotulo="Para quê">Segurança, impedir quem tenta adivinhar senhas, dividir o uso da IA de forma justa entre os alunos e cumprir o Marco Civil da Internet</td><td data-rotulo="Base na LGPD">Obrigação legal e legítimo interesse</td></tr>
+</tbody></table>
+<p>Não usamos dados sensíveis (saúde, religião, origem racial e afins) e não pedimos CPF dentro do Vortte. Hoje o Vortte não recebe pagamento: a conta é criada pela equipe ou por um link de cadastro. Quando houver venda, esta política vai dizer qual plataforma cuida do pagamento.</p>
+
+<h2>3. Com quem os dados são divididos</h2>
+<ul><li><b>DigitalOcean:</b> servidor onde o Vortte roda e o banco de dados fica guardado.</li>
+<li><b>OpenRouter e o provedor do modelo de IA que ele escolhe para cada chamada:</b> recebem só o necessário para cada uso:
+<ul><li>para montar treinos e folhas do Método: o assunto, a folha e o nível pedidos e, quando você trava num assunto, a contagem dos seus erros por tipo;</li>
+<li>na conversa com a IA ("Tirar dúvida com a IA"): a questão, a alternativa que você marcou e as mensagens que você escreve;</li>
+<li>na explicação guiada da 3ª tentativa: a questão e as alternativas que você marcou;</li>
+<li>no pedido de edital: o concurso e o cargo que você escreveu. A IA procura o edital na internet com o buscador do OpenRouter, que também recebe esse texto. O Vortte só aceita o edital se o endereço final for de site oficial (banca ou órgão público).</li></ul>
+Seu nome, e-mail, WhatsApp, cidade, foto e os outros dados da conta não vão para a IA.</li>
+<li><b>Equipe do Vortte:</b> quem cuida de suporte vê os dados da conta e do estudo, só para atender você e cuidar do serviço. Quem só revisa questões não vê seus dados de contato.</li>
+<li><b>Brevo:</b> envia os e-mails da conta (acesso, troca de senha e avisos). Recebe o seu e-mail e o texto da mensagem.</li>
+<li><b>Google (Google Drive):</b> guarda a cópia de segurança diária do banco de dados. A cópia é criptografada no servidor do Vortte antes de sair, com uma senha que o Google não tem, então o Google não consegue ler o conteúdo.</li>
+<li><b>Autoridades:</b> só quando a lei ou uma ordem judicial exigir.</li></ul>
+<p>Não vendemos nem alugamos seus dados para ninguém.</p>
+
+<h2>4. Dados fora do Brasil</h2>
+<p>A DigitalOcean, o OpenRouter, o provedor do modelo de IA, a Brevo e o Google (cópia de segurança criptografada) podem guardar ou processar dados em servidores fora do Brasil, como nos Estados Unidos, na União Europeia ou em outro país onde fique o provedor do modelo de IA escolhido pelo OpenRouter. Essa transferência acontece para executar o contrato com você (art. 33, IX da LGPD), com empresas que adotam proteções de segurança de mercado. O servidor do Vortte fica na região NYC1 da DigitalOcean, em Nova York, Estados Unidos.</p>
+
+<h2>5. Por quanto tempo</h2>
+<ul><li>Enquanto a conta existir, os dados ficam guardados para o serviço funcionar.</li>
+<li>Quando você exclui a conta, os dados pessoais saem do banco na hora. O reporte de erro que você fez fica, sem o seu comentário e sem ligação com você, para a questão seguir corrigida. O pedido de edital que só você fez é apagado; se a equipe já tinha posto o edital na base, ele fica como edital oficial, sem ligação com você. Cópias de segurança do banco são apagadas sozinhas em rodízio; até lá, ficam guardadas sem uso, criptografadas. Fica só um registro mínimo da exclusão, que não mostra seu nome nem seu e-mail (o número da conta, o e-mail embaralhado de um jeito que não dá para desfazer e a data), pelo mesmo prazo das cópias de segurança, só para apagar a conta de novo se uma cópia for restaurada.</li>
+<li>Cópias de segurança: a cópia diária do banco fica até 13 meses (as 30 últimas e a primeira de cada mês por 12 meses, mais 30 dias na lixeira do Google Drive antes de sumir de vez). As cópias que o servidor faz antes de cada atualização ficam até ser trocadas pelas 20 seguintes. Se for preciso restaurar uma cópia, as contas excluídas depois dela são apagadas de novo.</li>
+<li>Registros de acesso: 6 meses, como pede o Marco Civil da Internet (art. 15).</li>
+<li>Contadores de tentativas (login, troca de senha, cadastro e pedidos de edital) e o gasto do dia com a IA por conta: valem só para o dia e são apagados sozinhos depois.</li>
+<li>Comprovante do aceite destes documentos pode ficar o tempo exigido por lei para defesa em processos.</li></ul>
+
+<h2>6. Seus direitos</h2>
+<p>A LGPD (art. 18) garante que você pode:</p>
+<ul><li><b>Saber e acessar</b> o que guardamos: na aba Perfil, toque em "Baixar meus dados" e receba um arquivo com tudo.</li>
+<li><b>Corrigir</b> dados errados: edite na aba Perfil.</li>
+<li><b>Levar seus dados</b> para outro serviço: o mesmo arquivo do "Baixar meus dados" serve para isso.</li>
+<li><b>Excluir</b> a conta e os dados: aba Perfil, "Excluir minha conta".</li>
+<li><b>Retirar o consentimento</b> da foto: remova a foto no Perfil.</li>
+<li><b>Saber com quem dividimos</b>, pedir revisão de decisão automática, se opor a um uso ou reclamar: escreva para <a href="mailto:{{ c.email }}">{{ c.email }}</a>.</li></ul>
+<p>Pedidos por e-mail são respondidos em até 15 dias. Você também pode reclamar na Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.</p>
+
+<h2>7. Segurança</h2>
+<ul><li>Conexão sempre criptografada (HTTPS).</li>
+<li>Senhas guardadas só em hash; nem a equipe do Vortte consegue ver.</li>
+<li>Cada aluno só vê os próprios dados; a foto de perfil não é pública. Na equipe, cada pessoa só vê o que a função dela pede.</li>
+<li>Acesso ao servidor restrito, com cópia de segurança do banco antes de cada atualização.</li></ul>
+<p>Se acontecer um incidente de segurança que possa trazer risco ou dano relevante, você e a ANPD serão avisados, como manda o art. 48 da LGPD.</p>
+
+<h2>8. Cookies e armazenamento no aparelho</h2>
+<p>O Vortte usa só o que é necessário para funcionar: um cookie de sessão (para manter você conectado; vale 90 dias e se renova quando você usa o app), um cookie de proteção contra formulários falsos (CSRF) e o armazenamento do navegador. Nele ficam o andamento de uma lista, treino ou folha do Método enquanto você resolve, o que você deixou digitado e ainda não enviou (treino em montagem, dúvida para a IA, reporte de erro e dados do Perfil, nunca a senha) e a sua escolha de tema da tela (claro, escuro ou automático). Neste aparelho, tudo isso é apagado quando você sai da conta ou exclui a conta; o que não foi enviado some também ao fechar a aba. Nos outros aparelhos em que você entrou, o que ficou guardado continua no navegador até você sair da conta por ele, alguém entrar no Vortte por ele com outra conta ou os dados do navegador serem limpos. Não usamos cookies de publicidade, pixel nem ferramentas de rastreamento.</p>
+
+<h2>9. Menores de idade</h2>
+<p>O Vortte é feito para maiores de 18 anos. No aceite destes documentos, cada pessoa diz a idade dela. Quem tem de 12 a 17 anos só usa com autorização e acompanhamento do responsável legal e informa o nome e o e-mail dele. Menores de 12 anos não podem usar. O Vortte não confere a idade declarada e não manda aviso ao responsável; o responsável pode pedir acesso, correção ou exclusão dos dados pelo e-mail {{ c.email }}.</p>
+
+<h2>10. Mudanças nesta política</h2>
+<p>Quando esta política mudar de forma relevante, a nova versão aparece no próximo acesso e o Vortte pede o seu aceite antes de continuar.</p>
+{% endblock %}

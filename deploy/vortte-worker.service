@@ -1,0 +1,22 @@
+[Unit]
+Description=Vortte Concursos - gerador de treinos, folhas do Método e explicações (IA)
+After=network-online.target kit-vortte-concursos.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/apps/vortte-concursos/current
+EnvironmentFile=/etc/kit/env/vortte-concursos.env
+# --vigiar: quando o kit troca a versão no ar, o worker sai e o systemd abre de novo com o código novo (achado N16)
+ExecStart=/opt/apps/vortte-concursos/venv/bin/python -u manage.py worker --vigiar /opt/apps/vortte-concursos/current
+Restart=always
+RestartSec=5
+# Proteções do systemd (achado N22): sem ganhar privilégio, /usr, /boot e /etc só leitura, sem acesso a /home e /root
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

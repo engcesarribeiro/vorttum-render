@@ -1,0 +1,281 @@
+{
+  "plano": "Faça o simulado de 10 questões, cinco de cada disciplina. Para superar 80%, busque pelo menos 9 acertos. Ao terminar, revise os erros e anote quais decisões mudariam sua resposta.",
+  "listas": [
+    {
+      "titulo": "Banco do Brasil · Simulado autoral",
+      "teoria": "Para comparar custos, escreva cada opção em função da mesma quantidade. Em contagem, subtraia do total os casos proibidos. Em porcentagens sucessivas, multiplique os fatores de variação.\n\nA juros simples, J = capital × taxa × prazo. Use a mesma unidade de tempo. No SAC, a amortização é fixa. No Price, a prestação é fixa. Em ambos, calcule os juros sobre o saldo antes do pagamento. Para trazer um valor futuro para hoje, divida por (1 + taxa) elevado ao número de períodos.",
+      "questoes": [
+        {
+          "conteudo": "Proporções e %",
+          "nivel": 2.0,
+          "nivel_solicitado": 2.0,
+          "mecanismos": [
+            "Inversão"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "enunciado": "Depois de um desconto de 12%, um plano anual custa R$ 528. Qual era o preço em reais?",
+          "opcoes": [
+            "560",
+            "580",
+            "600",
+            "610",
+            "620"
+          ],
+          "correta": 2,
+          "resolucao": "O novo preço corresponde a 88% do preço anterior. Dividindo 528 por 0,88, encontramos R$ 600."
+        },
+        {
+          "conteudo": "Funções",
+          "nivel": 3.0,
+          "nivel_solicitado": 3.0,
+          "mecanismos": [
+            "Modelagem"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "enunciado": "Um serviço cobra R$ 42 por mês mais R$ 0,18 por transferência. Outro cobra R$ 66 e R$ 0,10 por transferência. A partir de quantas transferências inteiras o segundo é estritamente mais barato?",
+          "opcoes": [
+            "299",
+            "300",
+            "301",
+            "302",
+            "303"
+          ],
+          "correta": 2,
+          "resolucao": "Resolva \\(66 + 0{,}10x < 42 + 0{,}18x\\). Isso exige \\(x > 300\\). Para 300 há empate. O primeiro inteiro que serve é 301."
+        },
+        {
+          "conteudo": "Sistemas lineares",
+          "nivel": 3.5,
+          "nivel_solicitado": 3.5,
+          "mecanismos": [
+            "Mudança de foco"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "enunciado": "Uma gráfica cobra R$ 137 por três cartazes e cinco folhetos e R$ 87 por dois cartazes e três folhetos. Os preços por unidade são fixos. Quanto custam quatro cartazes e oito folhetos em reais?",
+          "opcoes": [
+            "187",
+            "196",
+            "200",
+            "214",
+            "224"
+          ],
+          "correta": 2,
+          "resolucao": "A diferença dos pedidos representa um cartaz e dois folhetos. Multiplique essa diferença por quatro. O resultado é \\(4 \\times (137 - 87) = 200\\).",
+          "figura": {
+            "tipo": "sistema",
+            "titulo": "Preços de cartaz (x) e folheto (y)",
+            "linhas": [
+              "3x + 5y = 137",
+              "2x + 3y = 87"
+            ]
+          }
+        },
+        {
+          "conteudo": "Combinatória",
+          "nivel": 3.5,
+          "nivel_solicitado": 3.5,
+          "mecanismos": [
+            "Complemento"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "enunciado": "Uma agência tem cinco funcionários do atendimento e três do caixa. Quantas comissões de três pessoas incluem pelo menos uma de cada setor?",
+          "opcoes": [
+            "15",
+            "21",
+            "30",
+            "45",
+            "56"
+          ],
+          "correta": 3,
+          "resolucao": "Há 56 trios possíveis. Exclua os 10 trios apenas do atendimento e o único trio apenas do caixa. Restam 45."
+        },
+        {
+          "conteudo": "Conjuntos",
+          "nivel": 4.0,
+          "nivel_solicitado": 4.0,
+          "mecanismos": [
+            "Integração"
+          ],
+          "dimensoes": [
+            "Interdependência"
+          ],
+          "enunciado": "Em 120 contas, 72 usam o recurso A, 58 usam B e 40 usam C. Exatamente 10 usam os três e 15 não usam nenhum. Quantas usam exatamente dois?",
+          "opcoes": [
+            "35",
+            "40",
+            "45",
+            "50",
+            "55"
+          ],
+          "correta": 2,
+          "resolucao": "Somando os usos temos 170, com 105 contas ativas. As 10 contas triplas geram 20 registros extras. As duplas explicam os outros \\(170 - 105 - 20 = 45\\).",
+          "figura": {
+            "tipo": "tabela",
+            "titulo": "Uso de recursos",
+            "linhas": [
+              [
+                "Recurso",
+                "Contas"
+              ],
+              [
+                "A",
+                72
+              ],
+              [
+                "B",
+                58
+              ],
+              [
+                "C",
+                40
+              ],
+              [
+                "Os três",
+                10
+              ],
+              [
+                "Nenhum",
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "conteudo": "Juros e encargos lineares",
+          "nivel": 2.5,
+          "nivel_solicitado": 2.5,
+          "mecanismos": [
+            "Inversão"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "enunciado": "Após 75 dias, um investimento a juros simples de 1,6% ao mês de 30 dias rendeu R$ 320. Qual o principal em reais?",
+          "opcoes": [
+            "6400",
+            "7200",
+            "7500",
+            "8000",
+            "8400"
+          ],
+          "correta": 3,
+          "resolucao": "São 2,5 meses, com rendimento de 4% do principal. Divida 320 por 0,04 e obtenha 8000."
+        },
+        {
+          "conteudo": "Taxas e fatores",
+          "nivel": 3.0,
+          "nivel_solicitado": 3.0,
+          "mecanismos": [
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "enunciado": "Em dois trimestres consecutivos, uma carteira perdeu 10% e depois ganhou 21%. Qual foi o ganho acumulado?",
+          "opcoes": [
+            "7,9%",
+            "8,9%",
+            "9,9%",
+            "10%",
+            "11%"
+          ],
+          "correta": 1,
+          "resolucao": "O fator de crescimento é \\(0{,}90 \\times 1{,}21 = 1{,}089\\). O ganho foi de 8,9%."
+        },
+        {
+          "conteudo": "SAC",
+          "nivel": 3.5,
+          "nivel_solicitado": 3.5,
+          "mecanismos": [
+            "Inversão"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "enunciado": "Em um contrato SAC de R$ 36 mil, com 12 parcelas mensais e sem tarifas, os juros da nona parcela são R$ 180. Qual a taxa mensal?",
+          "opcoes": [
+            "1%",
+            "1,2%",
+            "1,5%",
+            "1,8%",
+            "2%"
+          ],
+          "correta": 2,
+          "resolucao": "A amortização é 3000. Antes da nona parcela restam \\(36000 - 8 \\times 3000 = 12000\\). A taxa é \\(180/12000 = 1{,}5\\%\\)."
+        },
+        {
+          "conteudo": "Price",
+          "nivel": 3.0,
+          "nivel_solicitado": 3.0,
+          "mecanismos": [
+            "Encadeamento"
+          ],
+          "dimensoes": [
+            "Modelagem"
+          ],
+          "enunciado": "Em um financiamento Price sem tarifas, a primeira parcela de R$ 1.260 inclui juros de R$ 360. A taxa é 2% ao mês. Quanto será amortizado, em reais, na segunda parcela?",
+          "opcoes": [
+            "882",
+            "900",
+            "906",
+            "912",
+            "918"
+          ],
+          "correta": 4,
+          "resolucao": "A primeira amortização é de 900. Os juros seguintes caem 2% de 900, ou 18. A prestação permanece constante, então a amortização cresce para 918."
+        },
+        {
+          "conteudo": "Fluxos de caixa",
+          "nivel": 4.0,
+          "nivel_solicitado": 4.0,
+          "mecanismos": [
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "enunciado": "Uma compra de R$ 4.300 será paga com entrada hoje e duas parcelas de R$ 2.205, uma após um mês e outra após dois meses. Com taxa composta de 5% ao mês, qual a entrada em reais?",
+          "opcoes": [
+            "100",
+            "150",
+            "200",
+            "250",
+            "300"
+          ],
+          "correta": 2,
+          "resolucao": "As duas parcelas valem 2100 e 2000 hoje. Subtraia do preço à vista para encontrar a entrada de R$ 200.",
+          "figura": {
+            "tipo": "tabela",
+            "titulo": "Calendário de pagamentos",
+            "linhas": [
+              [
+                "Data",
+                "Valor"
+              ],
+              [
+                "Hoje",
+                "Entrada"
+              ],
+              [
+                "Mês 1",
+                "R$ 2.205"
+              ],
+              [
+                "Mês 2",
+                "R$ 2.205"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

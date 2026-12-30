@@ -1,0 +1,8 @@
+{% autoescape off %}Oi, {{ nome }}.
+
+Pediram para trocar o e-mail da sua conta no Vortte Concursos para {{ novo }}. A troca só vale depois que esse endereço confirmar pelo link que mandamos para ele.
+
+Não foi você? Entre na sua conta e troque a senha, ou escreva para {{ contato }}.
+
+Vortte Concursos
+{% endautoescape %}

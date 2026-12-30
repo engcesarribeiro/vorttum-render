@@ -1,0 +1,6118 @@
+{
+ "versao": "2026-12-17",
+ "regua": "core/dificuldade.py",
+ "questoes": {
+  "4b7020b7-cf49-5623-8ad2-25838c67382e": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Encadeamento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico."
+  },
+  "02ddce55-0693-5dc0-96f1-1e6c8f5cd3a8": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Mudança de foco",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Aritmética e propriedades dos números, fica acima de 61% das questões do acervo."
+  },
+  "07cbd6f2-91c2-5489-a919-2817b6c2e7df": {
+   "nivel": 5.1,
+   "mecanismos": [
+    "Mudança de foco",
+    "Integração",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 5,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 5,1: 5 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura, exige estratégia pouco evidente. Em Aritmética e propriedades dos números, fica acima de 94% das questões do acervo."
+  },
+  "3d0b47b3-d16e-57a9-a4df-911686b72f22": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Mudança de foco",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Aritmética e propriedades dos números, fica acima de 28% das questões do acervo."
+  },
+  "3e866c55-d6b7-5dfe-a5e7-14b5321271c7": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Restrição",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, exige estratégia pouco evidente. Em Aritmética e propriedades dos números, fica acima de 67% das questões do acervo."
+  },
+  "3ee81ce2-1e8f-5d0e-a87a-bf322f897fc5": {
+   "nivel": 1.5,
+   "mecanismos": [
+    "Aplicação direta",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,5: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito básico. Em Aritmética e propriedades dos números, está entre as mais simples do acervo."
+  },
+  "4751a12f-36ca-5a30-837d-388e42513d75": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Mudança de foco",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico, exige estratégia pouco evidente. Em Aritmética e propriedades dos números, fica acima de 39% das questões do acervo."
+  },
+  "4a72335f-af1f-5e53-9920-d03c8f970a35": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Restrição",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 4 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Aritmética e propriedades dos números, fica acima de 83% das questões do acervo."
+  },
+  "5154ca40-ff27-5cfd-be95-93eec16de65b": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Restrição",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Aritmética e propriedades dos números, fica acima de 67% das questões do acervo."
+  },
+  "8e999a44-6e11-5e64-8fc6-6bc54ce6171f": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Restrição",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Aritmética e propriedades dos números, fica acima de 50% das questões do acervo."
+  },
+  "9036ded5-fce5-54cf-a723-cbb4df356895": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Aplicação direta",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Aritmética e propriedades dos números, fica acima de 11% das questões do acervo."
+  },
+  "93b12da0-05a1-5a16-8c4b-ea1e4bc74fde": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Aritmética e propriedades dos números, fica acima de 11% das questões do acervo."
+  },
+  "ab1bedd9-af14-535b-8577-cce088fea75a": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Conversão",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Aritmética e propriedades dos números, fica acima de 44% das questões do acervo."
+  },
+  "d4b40f34-9b41-5f97-9dc5-503bc1b69ba9": {
+   "nivel": 1.5,
+   "mecanismos": [
+    "Análise de casos",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,5: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito básico. Em Aritmética e propriedades dos números, está entre as mais simples do acervo."
+  },
+  "e85b167f-f7e0-5520-9f5b-206bb01876ec": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Encadeamento",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Aritmética e propriedades dos números, fica acima de 22% das questões do acervo."
+  },
+  "eb39d106-d1dc-5765-b2aa-eb025de91370": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,4: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito básico, exige estratégia pouco evidente. Em Aritmética e propriedades dos números, fica acima de 89% das questões do acervo."
+  },
+  "f2114a0a-dac2-50a0-9aac-8ed37cc5f883": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Restrição",
+    "Complemento"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Aritmética e propriedades dos números, fica acima de 67% das questões do acervo."
+  },
+  "f3d5f193-5d90-5102-a534-af755f8d6345": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Restrição",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Aritmética e propriedades dos números, fica acima de 28% das questões do acervo."
+  },
+  "f4b5c56e-5c09-57f1-900c-5cb71502f6f3": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Modelagem",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito básico. Em Aritmética e propriedades dos números, fica acima de 56% das questões do acervo."
+  },
+  "8c9a600b-133e-5fd6-8f26-4537e0d2d867": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Avaliação de investimentos, fica acima de 25% das questões do acervo."
+  },
+  "c725cdc3-5810-5908-97ef-163e57c3b6f7": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Equivalência",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Avaliação de investimentos, está entre as mais simples do acervo."
+  },
+  "f5a61f5d-389f-5e2b-bf4c-667ee47d9b16": {
+   "nivel": 3.3,
+   "mecanismos": [
+    "Modelagem",
+    "Equivalência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Avaliação de investimentos, fica acima de 75% das questões do acervo."
+  },
+  "fd4027ee-cda0-57af-8b42-b9c2dacf79da": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Equivalência",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Avaliação de investimentos, fica acima de 50% das questões do acervo."
+  },
+  "02a09565-51f4-55b8-84d0-b727d3b64471": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Complemento",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 59% das questões do acervo."
+  },
+  "0a122249-3c72-521b-8cf2-834b0c617f45": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Restrição",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Combinatória, fica acima de 76% das questões do acervo."
+  },
+  "151f4622-f543-5726-a9a8-ab2c0529f162": {
+   "nivel": 3.5,
+   "mecanismos": [
+    "Encadeamento",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,5: 4 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 88% das questões do acervo."
+  },
+  "3005757c-9ca7-5a6b-8610-2dfbce1eecfe": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Complemento",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Combinatória, fica acima de 18% das questões do acervo."
+  },
+  "39fa54e3-9b70-5c71-bcd3-1014b61b1938": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Limiar",
+    "Complemento"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 65% das questões do acervo."
+  },
+  "3c77862a-5bed-5494-916f-3c368badf2ec": {
+   "nivel": 5.2,
+   "mecanismos": [
+    "Restrição",
+    "Mudança de foco",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Restrições",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 5,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 5,2: 5 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, dois conceitos combinados, tem armadilha de leitura, exige estratégia pouco evidente. Em Combinatória, fica acima de 94% das questões do acervo."
+  },
+  "3e620c72-97a2-583a-b423-abf61ab3128a": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Aplicação direta",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 18% das questões do acervo."
+  },
+  "61f879da-c6f8-5639-b79e-999ce6b0b419": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Seleção de método",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 18% das questões do acervo."
+  },
+  "6d2fe6d7-0708-51e5-9eac-f2806c42c1ae": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Restrição",
+    "Seleção de método"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 18% das questões do acervo."
+  },
+  "8a5895b7-159b-51b6-abe2-13bce7d4076e": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Restrição",
+    "Complemento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 76% das questões do acervo."
+  },
+  "8b2974eb-6e0e-5c3f-a0d6-f3ee7fef778e": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Restrição",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 71% das questões do acervo."
+  },
+  "98310581-6275-5d95-922e-3121baf07d60": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Restrição",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 47% das questões do acervo."
+  },
+  "a102075a-6998-5002-b723-af7a55d6aa5f": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Encadeamento",
+    "Seleção de método"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 47% das questões do acervo."
+  },
+  "ac49cf64-3ae6-5395-838a-d5c8b84201b1": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Seleção de método",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 6% das questões do acervo."
+  },
+  "c25e0e3d-c8f7-565f-8a7f-d04d99ad8ebe": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Seleção de método",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Combinatória, fica acima de 12% das questões do acervo."
+  },
+  "d98ea0de-a147-5f77-9294-dbcb04402558": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Restrição",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 18% das questões do acervo."
+  },
+  "e8620b17-c2fc-5493-96c5-61726c9c8bd1": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Aplicação direta",
+    "Seleção de método"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Combinatória, está entre as mais simples do acervo."
+  },
+  "29557380-422c-50ca-b05c-969efc49da1e": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Complemento",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Conjuntos, fica acima de 12% das questões do acervo."
+  },
+  "4dec62e3-a67d-51fa-a86f-d8157170c51b": {
+   "nivel": 3.5,
+   "mecanismos": [
+    "Integração",
+    "Complemento"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,5: 4 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Conjuntos, fica acima de 75% das questões do acervo."
+  },
+  "7df730d6-2275-5f97-9675-cc7d05e5caf0": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Complemento",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Conjuntos, fica acima de 12% das questões do acervo."
+  },
+  "a9646fc1-390c-57e2-ae5f-3f1699c832bd": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Consistência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Conjuntos, fica acima de 50% das questões do acervo."
+  },
+  "b08ef3b5-6be1-5e8f-aab7-7d92be965a18": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Complemento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Conjuntos, fica acima de 38% das questões do acervo."
+  },
+  "c4c8f709-bbe3-5ecc-b8ff-e8a9641fe232": {
+   "nivel": 3.8,
+   "mecanismos": [
+    "Integração",
+    "Complemento",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,8: 4 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Conjuntos, fica acima de 88% das questões do acervo."
+  },
+  "dbff3e08-5a85-5284-9057-e09d8912785d": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Complemento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Conjuntos, está entre as mais simples do acervo."
+  },
+  "e9fed3a2-d073-5e2a-9dce-d072857a6d20": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Integração",
+    "Complemento",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Conjuntos, fica acima de 62% das questões do acervo."
+  },
+  "4554f6ac-2544-5721-b7ec-b3a54d87bb55": {
+   "nivel": 4.9,
+   "mecanismos": [
+    "Modelagem",
+    "Equivalência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 2,
+    "calculo": 2,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 4,9: 4 etapas no caminho mais curto, monta equação ou sistema, potências, raízes ou muitas casas, dois conceitos combinados, exige estratégia pouco evidente. Em Descontos, fica acima de 86% das questões do acervo."
+  },
+  "76c09f52-c8ba-5956-bb86-ec2e21246b32": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Descontos, fica acima de 14% das questões do acervo."
+  },
+  "94549322-70b3-5262-b08e-be7125a4b182": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Descontos, fica acima de 29% das questões do acervo."
+  },
+  "9c2d4a1a-45b8-5356-b2be-75b5e999878b": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Inversão",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Descontos, fica acima de 43% das questões do acervo."
+  },
+  "bd8ee23e-d103-513d-84ab-4f4a7dfd6a15": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Encadeamento",
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Descontos, fica acima de 71% das questões do acervo."
+  },
+  "e687f7b9-c34e-53e1-8b0e-a47aebd8e7d9": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Descontos, está entre as mais simples do acervo."
+  },
+  "ed1a4ffc-071d-5a88-8191-673e30407a61": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Mudança de foco",
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Descontos, fica acima de 57% das questões do acervo."
+  },
+  "005bea1c-f4cd-5cd1-85c4-e70279d5b79f": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Conversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 21% das questões do acervo."
+  },
+  "02aa6ff8-a53a-5952-a8c4-caa9c57c8789": {
+   "nivel": 1.1,
+   "mecanismos": [
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,1: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito básico. Em Estatística descritiva, está entre as mais simples do acervo."
+  },
+  "1cff86f2-42b1-56b5-b3e9-a4f2fd41c65a": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Restrição",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 42% das questões do acervo."
+  },
+  "25964751-d021-5d70-b470-d6abe49ec712": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 33% das questões do acervo."
+  },
+  "3081d4ec-5121-5bf6-927b-7827daa39c28": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 12% das questões do acervo."
+  },
+  "30d24bdc-5a56-57de-8307-3980c9eb40c5": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 4% das questões do acervo."
+  },
+  "31fac3e2-f49c-579c-ba93-a1420b40766f": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Integração",
+    "Conversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 4 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Estatística descritiva, fica acima de 92% das questões do acervo."
+  },
+  "331e1e7d-80a3-5bbf-ac66-d8ffa32bc6b5": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Mudança de escala",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 12% das questões do acervo."
+  },
+  "3445a639-6d89-537d-b238-cd5eff4261f7": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 33% das questões do acervo."
+  },
+  "37dca5f0-3a13-56d2-8afc-05d3b8c813c6": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Encadeamento",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 21% das questões do acervo."
+  },
+  "608c4afc-993e-5d4f-b1ce-c5b15a97c83d": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Integração",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 62% das questões do acervo."
+  },
+  "70dc08e1-5a3f-5aea-904e-f8eb280aef93": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Integração",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito básico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 29% das questões do acervo."
+  },
+  "787040d4-2754-5693-8303-685fc00209dd": {
+   "nivel": 4.2,
+   "mecanismos": [
+    "Modelagem",
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 4,2: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, dois conceitos combinados, exige estratégia pouco evidente. Em Estatística descritiva, fica acima de 96% das questões do acervo."
+  },
+  "8afed740-97ec-516b-8e0b-c720e1252919": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Mudança de foco",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 75% das questões do acervo."
+  },
+  "a29bcb69-1deb-55f0-8adc-dd6f406dca64": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Limiar",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 83% das questões do acervo."
+  },
+  "a46af77d-719a-5cc8-964a-89601b571031": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 42% das questões do acervo."
+  },
+  "aa7ac181-d389-5566-a33e-11c0db50df0c": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Inversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 71% das questões do acervo."
+  },
+  "b15d9c0e-87a2-536f-b859-ddb72e83aefc": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Inversão",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 54% das questões do acervo."
+  },
+  "b16ad2e3-12a9-548e-9579-b2703add4820": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Limiar",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 42% das questões do acervo."
+  },
+  "c1b34acb-1c05-5e74-9f46-cf73ccc801b5": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Estatística descritiva, fica acima de 62% das questões do acervo."
+  },
+  "d81bc597-c7aa-599e-b35f-0c21165e9769": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Limiar",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Estatística descritiva, fica acima de 75% das questões do acervo."
+  },
+  "d8f227f9-2c9a-5a09-aebe-75e4cb9477b3": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Encadeamento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 2,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 3 etapas no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, dois conceitos combinados. Em Estatística descritiva, fica acima de 88% das questões do acervo."
+  },
+  "e8fabbe7-113f-5ed6-8b32-bc3b338e4740": {
+   "nivel": 2.3,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,3: 2 etapas no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Estatística descritiva, fica acima de 58% das questões do acervo."
+  },
+  "ef796858-e06f-5e69-9db0-edde937bef6e": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 4% das questões do acervo."
+  },
+  "029c2736-bcea-5149-8e7f-2ab76ed52e5c": {
+   "nivel": 4.0,
+   "mecanismos": [
+    "Equivalência",
+    "Integração",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Interdependência",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 4,0: 4 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 92% das questões do acervo."
+  },
+  "12267cf8-dfe7-5217-a8ec-a7f49cb8c140": {
+   "nivel": 4.3,
+   "mecanismos": [
+    "Integração",
+    "Equivalência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 2,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 4,3: 4 etapas no caminho mais curto, monta equação ou sistema, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 96% das questões do acervo."
+  },
+  "1637dfe0-583b-5385-bce4-c224688cbe8a": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "2249f12d-bde8-5777-801e-19b1146162ec": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Recorrência",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 60% das questões do acervo."
+  },
+  "2767a9cc-b458-5f3f-9b7b-365bdf90da3d": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Modelagem",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, monta equação ou sistema, potências, raízes ou muitas casas, conceito específico. Em Fluxos de caixa, fica acima de 84% das questões do acervo."
+  },
+  "4384e7dd-1797-5241-983b-78631ab88e7d": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 44% das questões do acervo."
+  },
+  "44bc4fcd-b6b4-5fc2-9223-466260f996d8": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Encadeamento",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "456aef15-1191-5b53-9c03-6251324b88ac": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "48ad4390-2a82-56d8-a9bf-7fdaf312842f": {
+   "nivel": 3.7,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,7: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 88% das questões do acervo."
+  },
+  "53dde92d-60e7-5a9c-9756-5e55493acbbe": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Recorrência",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 60% das questões do acervo."
+  },
+  "56f92340-5e75-5557-9040-6e871024b84d": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 44% das questões do acervo."
+  },
+  "8591ff6b-e1fd-5114-8da7-334bc5e08a49": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, está entre as mais simples do acervo."
+  },
+  "926e8da0-e297-5e91-b541-8fc27dce1321": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Equivalência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,4: 4 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 80% das questões do acervo."
+  },
+  "94efedc1-f640-5ee7-8d7e-4280ff50029f": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Equivalência",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 68% das questões do acervo."
+  },
+  "96524296-fa8f-511b-917b-fea39f6ce066": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 44% das questões do acervo."
+  },
+  "97183618-5c01-52d4-8bd7-3cdbded79b99": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Equivalência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 44% das questões do acervo."
+  },
+  "a0beea42-5421-5e4a-8843-ba33d5722093": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Equivalência",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 68% das questões do acervo."
+  },
+  "b024f52a-a448-5fe6-8d84-344799cad5e6": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Equivalência",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 1 etapa no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 8% das questões do acervo."
+  },
+  "b2a87a04-e1fd-5d8e-b22c-d574333f1264": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "b3e6f5ca-047a-5e0b-af45-ecf3106de83e": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Fluxos de caixa, fica acima de 4% das questões do acervo."
+  },
+  "cc249a2d-c0a0-5af0-a9bc-9356297f41e9": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "d3a3579a-017d-5a2a-8fc0-210d7f05d263": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Recorrência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 68% das questões do acervo."
+  },
+  "e0bd87db-43ea-5cfb-98ef-aa08e9355c2c": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Recorrência",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "f5efd51d-2939-5825-9f72-716ef9480ebe": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "fc5d7f22-bfbd-5378-815a-85b1516f6113": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 12% das questões do acervo."
+  },
+  "1d719085-c9b7-53e9-bf7b-5e0eb2cb20fa": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Consistência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Funções, está entre as mais simples do acervo."
+  },
+  "340a8ed3-4f3c-58dd-ab20-46fe0fed25d7": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,4: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, dois conceitos combinados. Em Funções, fica acima de 83% das questões do acervo."
+  },
+  "3d1aa17f-04b1-50a2-b309-b60ada04eb24": {
+   "nivel": 4.0,
+   "mecanismos": [
+    "Conversão",
+    "Inversão",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 4,0: 4 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, dois conceitos combinados. Em Funções, fica acima de 92% das questões do acervo."
+  },
+  "47c6e3d0-03c1-5960-90e0-04f8da6f8663": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados. Em Funções, fica acima de 33% das questões do acervo."
+  },
+  "48b9cbb1-24ed-5ea3-b96e-5f42fd2353d5": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Modelagem",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Funções, fica acima de 25% das questões do acervo."
+  },
+  "5627c39b-6f7b-511b-ba93-93a2a167f433": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados. Em Funções, fica acima de 50% das questões do acervo."
+  },
+  "65c10380-ea77-5cd3-830f-04a6a3159c0f": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Mudança de escala",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Funções, fica acima de 8% das questões do acervo."
+  },
+  "6fda51fe-1d73-55a1-8646-d11c0961fa8c": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,1: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados, exige estratégia pouco evidente. Em Funções, fica acima de 58% das questões do acervo."
+  },
+  "8e05a60e-6f8e-5a32-8c56-0c4f0212a41e": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Limiar",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Funções, fica acima de 67% das questões do acervo."
+  },
+  "a7700bd6-14ab-544e-9b05-5a447e2f1927": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Mudança de foco",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Funções, fica acima de 42% das questões do acervo."
+  },
+  "ca509b4e-bcf4-52f3-a780-2361df87f41d": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Limiar",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Funções, fica acima de 8% das questões do acervo."
+  },
+  "f70f9e07-281e-5745-bb16-9ef3a220a226": {
+   "nivel": 3.3,
+   "mecanismos": [
+    "Modelagem",
+    "Limiar",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Funções, fica acima de 75% das questões do acervo."
+  },
+  "9f058533-310a-5202-8163-5390084c155e": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico."
+  },
+  "1db52e18-d6ee-5433-bbde-351ea723f4ba": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Recorrência",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Juros compostos, fica acima de 44% das questões do acervo."
+  },
+  "1ff4161f-0404-58eb-8210-6a1e94261e94": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, dois conceitos combinados. Em Juros compostos, fica acima de 61% das questões do acervo."
+  },
+  "24b4041c-dfa4-56ea-bedb-e3b6406970ce": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Modelagem",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Juros compostos, fica acima de 44% das questões do acervo."
+  },
+  "350bbf3c-a9da-52ca-a3ae-034668d01ea0": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Aplicação direta",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 1 etapa no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Juros compostos, fica acima de 11% das questões do acervo."
+  },
+  "6731071a-f668-5c03-8829-a2fface16616": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 28% das questões do acervo."
+  },
+  "6f5b91cc-0062-559c-a3f2-1fb305414f0b": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Encadeamento",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 2 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico. Em Juros compostos, fica acima de 22% das questões do acervo."
+  },
+  "8453dd73-691f-59a0-bece-2c8e11d3a242": {
+   "nivel": 3.5,
+   "mecanismos": [
+    "Integração",
+    "Mudança de foco",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,5: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 72% das questões do acervo."
+  },
+  "8cd4ebeb-f2e0-578d-b3ee-f6925bc11388": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Juros compostos, está entre as mais simples do acervo."
+  },
+  "943187b5-c5a3-5c02-b733-198862472550": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Juros compostos, está entre as mais simples do acervo."
+  },
+  "99b97fa0-3de8-523a-bd92-3b5d54b088a0": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Modelagem",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 2 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 56% das questões do acervo."
+  },
+  "a519ec8a-c471-52cf-bd7a-29efd252cba9": {
+   "nivel": 3.5,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,5: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 72% das questões do acervo."
+  },
+  "afeff13f-a98d-5ed0-9ed1-3622d6452845": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Encadeamento",
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Juros compostos, fica acima de 67% das questões do acervo."
+  },
+  "b1f44591-352b-5cd0-8b1c-e1c391ba3edc": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Conversão",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados. Em Juros compostos, fica acima de 17% das questões do acervo."
+  },
+  "b29a8109-7e5b-5236-b890-e1344f0cb964": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Equivalência",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 28% das questões do acervo."
+  },
+  "bd882ce8-636d-5eef-bc17-15c8b7c7ec2d": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Conversão",
+    "Integração",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Juros compostos, fica acima de 89% das questões do acervo."
+  },
+  "c8bec4d8-0df9-5833-b007-ce4d66acec89": {
+   "nivel": 4.4,
+   "mecanismos": [
+    "Limiar",
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 4,4: 4 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Juros compostos, fica acima de 94% das questões do acervo."
+  },
+  "cbc4b59c-36d9-5993-9101-c7cb835742b0": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Juros compostos, fica acima de 28% das questões do acervo."
+  },
+  "e97fc910-4cd4-5572-b7e7-03acba6d5cfa": {
+   "nivel": 3.5,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,5: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Juros compostos, fica acima de 72% das questões do acervo."
+  },
+  "080f1c52-5f40-5536-b8b3-e0a910359f5a": {
+   "nivel": 1.5,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,5: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Juros e encargos lineares, fica acima de 8% das questões do acervo."
+  },
+  "31a280c8-6c94-5749-945f-b7b8be89b232": {
+   "nivel": 1.5,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,5: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito básico. Em Juros e encargos lineares, fica acima de 8% das questões do acervo."
+  },
+  "45d79ac4-7f89-5406-bac8-7964944679fd": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Juros e encargos lineares, fica acima de 33% das questões do acervo."
+  },
+  "68a65b50-cb35-5a43-bdb6-c1829bf5f997": {
+   "nivel": 1.5,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,5: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Juros e encargos lineares, fica acima de 8% das questões do acervo."
+  },
+  "6b683b26-9297-592e-a9a1-d0d6faca5678": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Juros e encargos lineares, fica acima de 50% das questões do acervo."
+  },
+  "7711f8e8-709a-5cb2-8458-2c1798ae0bc1": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Juros e encargos lineares, fica acima de 33% das questões do acervo."
+  },
+  "a1386169-1881-5093-b6ca-5ab2aeffcfa4": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Integração",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Juros e encargos lineares, fica acima de 58% das questões do acervo."
+  },
+  "a7d121fb-68ed-5626-86e9-bd4e36d494f7": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Conversão",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito básico, tem armadilha de leitura. Em Juros e encargos lineares, está entre as mais simples do acervo."
+  },
+  "bb8f3629-1c0d-5cd3-aa5d-baeb2e52eff9": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Encadeamento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Juros e encargos lineares, fica acima de 58% das questões do acervo."
+  },
+  "d5ba1370-7c9f-54f0-a201-901c5d737620": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Encadeamento",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Juros e encargos lineares, fica acima de 83% das questões do acervo."
+  },
+  "dfd3c570-8439-5ed0-b0f8-43888df48448": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Juros e encargos lineares, fica acima de 75% das questões do acervo."
+  },
+  "f24ce0d1-eb9d-54a8-b4c5-163942669e4f": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Encadeamento",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Juros e encargos lineares, fica acima de 83% das questões do acervo."
+  },
+  "05609ee3-a1ea-57a0-b8e8-c08461cf8d24": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Lógica, fica acima de 27% das questões do acervo."
+  },
+  "11b27e87-ba79-58b2-94aa-eb3536cf75b6": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Equivalência",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Lógica, fica acima de 45% das questões do acervo."
+  },
+  "1b93b6c9-9b3c-5f9c-8546-89c08cf9520d": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Consistência",
+    "Análise de casos",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura, exige estratégia pouco evidente. Em Lógica, fica acima de 91% das questões do acervo."
+  },
+  "66d87e2f-cbbe-5fbc-b22a-5004428f88c9": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Lógica, está entre as mais simples do acervo."
+  },
+  "68dffc4d-dabb-541a-8b12-7652a2bb9f02": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Análise de casos",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Lógica, fica acima de 82% das questões do acervo."
+  },
+  "7d46e35d-9cf4-50d3-9c4d-73a4bf4da13e": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Lógica, está entre as mais simples do acervo."
+  },
+  "811138f8-972d-5181-9743-3fb6568bab82": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Restrição",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Lógica, fica acima de 73% das questões do acervo."
+  },
+  "99aae443-77e4-5471-b2e4-8bb60379d1a2": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Aplicação direta",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Lógica, está entre as mais simples do acervo."
+  },
+  "c9f85cde-52c2-5ced-8b4c-bcab6488bd66": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Limiar",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Lógica, fica acima de 55% das questões do acervo."
+  },
+  "dfacb5a8-e09c-5d31-adb8-7b708c89c58d": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Integração",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Lógica, fica acima de 36% das questões do acervo."
+  },
+  "ff861812-ce41-55d2-b337-ebd2277c03ca": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados. Em Lógica, fica acima de 64% das questões do acervo."
+  },
+  "a08176cc-49cf-5138-b8a0-c5475c2dbb03": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura."
+  },
+  "32952428-c370-54d5-bad1-88976c57ce27": {
+   "nivel": 3.8,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de foco",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,8: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, exige estratégia pouco evidente. Em Price, fica acima de 88% das questões do acervo."
+  },
+  "448a2eec-50d2-5a66-9f7c-ff0bd411cb3e": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Price, está entre as mais simples do acervo."
+  },
+  "60459e81-619e-52eb-9a12-fdf26c4a3e17": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Mudança de foco",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Price, fica acima de 12% das questões do acervo."
+  },
+  "780438b0-76d5-5c73-a9a6-92d3fa728b77": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Encadeamento",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Price, fica acima de 50% das questões do acervo."
+  },
+  "b7de1f4c-7d66-5f3b-afa4-2f3828d9ed3a": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Price, fica acima de 38% das questões do acervo."
+  },
+  "c8c8fac9-e5e3-547d-83c2-c57abdaf9ae4": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Equivalência",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico. Em Price, fica acima de 75% das questões do acervo."
+  },
+  "ec330e7c-f60d-581d-afaa-23d88921f308": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Price, fica acima de 25% das questões do acervo."
+  },
+  "f1b6defe-4b47-5968-b49b-01748ea01f98": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Integração",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 2 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Price, fica acima de 62% das questões do acervo."
+  },
+  "0bb66d48-9ec4-5a21-b393-73307b755f6c": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Restrição",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Probabilidade, fica acima de 22% das questões do acervo."
+  },
+  "26f957ff-4dd4-51e0-ba5c-618133b479d7": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Integração",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 17% das questões do acervo."
+  },
+  "42583dcb-c025-5340-b505-ea5b6ec6d0ea": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Restrição",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 22% das questões do acervo."
+  },
+  "459e13a3-999d-567a-9406-d2b5b917d205": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Restrição",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "47c8904c-fd59-5f9b-983d-3f88e201fcc0": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Restrição",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Probabilidade, fica acima de 9% das questões do acervo."
+  },
+  "4c3a5bd1-532f-579f-8d8d-ceb0b5c48bec": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Seleção de método",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Probabilidade, fica acima de 13% das questões do acervo."
+  },
+  "56ba475d-3663-5d27-b5f5-1c53777e30ae": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Análise de casos",
+    "Complemento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "65053845-73e6-5c74-bc6f-789d26c66d53": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Restrição",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 35% das questões do acervo."
+  },
+  "6d9a699a-eb83-5057-891b-c0adbcafc2c6": {
+   "nivel": 4.3,
+   "mecanismos": [
+    "Mudança de foco",
+    "Equivalência",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 4,3: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, dois conceitos combinados, tem armadilha de leitura, exige estratégia pouco evidente. Em Probabilidade, fica acima de 91% das questões do acervo."
+  },
+  "748d9afd-0e6d-5a53-ad34-30755576eee7": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Complemento",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 35% das questões do acervo."
+  },
+  "7d733b7a-742a-5761-a736-2b2d604dd5ac": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Análise de casos",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "8e750920-e093-538a-a120-ba6f01482048": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Análise de casos",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Probabilidade, fica acima de 78% das questões do acervo."
+  },
+  "944da7dd-b959-5c81-a6f2-678ddcf6b0b1": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Complemento",
+    "Seleção de método"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 35% das questões do acervo."
+  },
+  "96d67d51-ed47-522e-975e-fcd56c2d1a20": {
+   "nivel": 3.8,
+   "mecanismos": [
+    "Análise de casos",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,8: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, dois conceitos combinados, tem armadilha de leitura. Em Probabilidade, fica acima de 87% das questões do acervo."
+  },
+  "9f7e23ae-e3e3-593b-9620-422d4d83bcfc": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Complemento",
+    "Mudança de foco",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Probabilidade, fica acima de 48% das questões do acervo."
+  },
+  "9f81e7cb-7da4-5e5a-9d9e-06b4ab903650": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Restrição",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 22% das questões do acervo."
+  },
+  "ac766da1-7099-5e01-9a62-6ad8eefbba72": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Modelagem",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "b638d667-384d-5de1-86b4-2d6aa917ae81": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Modelagem",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "cdafc0a6-9a93-500f-b201-5b9b07c999d4": {
+   "nivel": 4.5,
+   "mecanismos": [
+    "Modelagem",
+    "Análise de casos",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Estratégia",
+    "Álgebra",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 4,5: 4 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito específico, tem armadilha de leitura, exige estratégia pouco evidente. Em Probabilidade, fica acima de 96% das questões do acervo."
+  },
+  "d91d9c6f-d256-5e9a-8dcc-19d9f4990bc8": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Limiar",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 4% das questões do acervo."
+  },
+  "e2828a05-dc4b-50be-aea0-ce57a27df52e": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Inversão",
+    "Modelagem",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 78% das questões do acervo."
+  },
+  "f4969132-539b-5200-9406-f48fcb6c1fba": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Complemento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Probabilidade, está entre as mais simples do acervo."
+  },
+  "ff7b8dfb-8af9-5c00-9f6b-28233a732a1d": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Análise de casos",
+    "Restrição"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Probabilidade, fica acima de 52% das questões do acervo."
+  },
+  "002cce02-2407-5ac7-b278-acaf20c8de51": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 28% das questões do acervo."
+  },
+  "02aa7050-b8c4-5327-bc72-b8834ca39e53": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "0b4f57a6-d91f-5612-92df-2d4bc9166de0": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 60% das questões do acervo."
+  },
+  "14406ce2-dffe-5381-9d2b-8d24a1c56c3b": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 64% das questões do acervo."
+  },
+  "18b82fd4-f626-5eb2-bb8d-664e13183c53": {
+   "nivel": 3.7,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,7: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 96% das questões do acervo."
+  },
+  "19e94f04-f2c9-5f60-babc-ada3dcdc97f7": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "1a422f0b-826e-50a8-bf17-9dc166a7d688": {
+   "nivel": 3.3,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Proporções e %, fica acima de 92% das questões do acervo."
+  },
+  "1e75c28f-2c7e-56dc-bdd7-25ec7f7c5f87": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Proporções e %, fica acima de 6% das questões do acervo."
+  },
+  "21ab7fd1-b9a4-5072-a835-1d747294f2b5": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Limiar",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 42% das questões do acervo."
+  },
+  "26a3004e-95d1-5d5b-a770-d289f363e2bb": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Mudança de foco",
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 42% das questões do acervo."
+  },
+  "2f2a5ee3-0a58-511e-ad6d-9260ff7f9c9b": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 64% das questões do acervo."
+  },
+  "319053cb-f220-5177-bcfe-4777047b2309": {
+   "nivel": 1.1,
+   "mecanismos": [
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,1: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito básico. Em Proporções e %, está entre as mais simples do acervo."
+  },
+  "384ac077-46cd-569f-99d4-2f99ab82879c": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Encadeamento",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 47% das questões do acervo."
+  },
+  "3c27e27a-de8e-5d6d-bec8-64b229835b69": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Modelagem",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 47% das questões do acervo."
+  },
+  "3ddd4d65-a9db-52e4-a718-0acfc3a0117f": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 77% das questões do acervo."
+  },
+  "3fed63e2-42a8-5cf4-b332-360234e09e71": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "45fab513-80fa-51a3-997b-32a114f7e6e9": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito específico. Em Proporções e %, fica acima de 81% das questões do acervo."
+  },
+  "4d4bd360-1aa4-5739-8a1e-5a634f39aa1e": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Integração",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 77% das questões do acervo."
+  },
+  "4e07f508-c568-5552-bbc5-ba6b079875a2": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Encadeamento",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 42% das questões do acervo."
+  },
+  "4e118ca9-8fae-5f5a-aed4-deec07fa43b2": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "4f587b7d-42f4-5335-ae25-8d5d1561c6a6": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Inversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 8% das questões do acervo."
+  },
+  "4f845357-095d-5bd2-bf3a-9eeb211869f9": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Integração",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 28% das questões do acervo."
+  },
+  "520df3a7-e80d-50f5-aea4-ecdcf3e163cf": {
+   "nivel": 3.1,
+   "mecanismos": [
+    "Modelagem",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,1: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito específico. Em Proporções e %, fica acima de 81% das questões do acervo."
+  },
+  "5bd0b59a-6ac7-52d2-874a-082c76e37c3f": {
+   "nivel": 3.7,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,7: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 96% das questões do acervo."
+  },
+  "65db6c00-b6cb-5c8a-8d50-91987567310a": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 85% das questões do acervo."
+  },
+  "6d95e0f1-4bae-5d66-ac60-ac01686f1b05": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 53% das questões do acervo."
+  },
+  "72c515a8-80f7-50fd-9845-e263cdb5941c": {
+   "nivel": 1.3,
+   "mecanismos": [
+    "Complemento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,3: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 2% das questões do acervo."
+  },
+  "792ab3f3-b2b2-5cec-870c-d1d599937d30": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 85% das questões do acervo."
+  },
+  "7ccdfefe-4c48-5ea4-b097-78ce7e0b363c": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Inversão",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 28% das questões do acervo."
+  },
+  "86268b4c-378e-5104-8322-8fc87a9457db": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "870afd8f-3d0e-5b09-aaac-e65c1ad77066": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Conversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 36% das questões do acervo."
+  },
+  "8cd7c2ef-3747-50fc-b87d-011ac653fb9b": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 36% das questões do acervo."
+  },
+  "8ce5a169-3894-5673-9907-061773edaae3": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 34% das questões do acervo."
+  },
+  "8cf85bc3-f280-53e9-9902-ecb1bb12080f": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Integração",
+    "Inversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Interdependência",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Proporções e %, fica acima de 94% das questões do acervo."
+  },
+  "9016dfcb-aa2e-54cc-8613-d4ca652f5bea": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Proporções e %, fica acima de 68% das questões do acervo."
+  },
+  "99dfd18f-c67f-5091-9c79-f878e0f329cd": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Proporções e %, fica acima de 68% das questões do acervo."
+  },
+  "9cef9882-73fa-5e7c-ab39-5acc085ace3e": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Conversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "a009e283-aefb-50ff-9f19-f6f5072e46f1": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 36% das questões do acervo."
+  },
+  "a29bdc42-d72c-5a3a-b1b9-1aad6860fca6": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Mudança de foco",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "a9ba91ec-f84c-5766-acf3-d8006ebba540": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Mudança de foco",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 53% das questões do acervo."
+  },
+  "ad1788fd-d68f-5293-bf30-1e9d0e7fa297": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Conversão",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 53% das questões do acervo."
+  },
+  "b4c081a4-709d-5ab5-b13a-0ba0b14a2408": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "c4f3a0d6-a8fd-5552-893e-517f242467f7": {
+   "nivel": 1.3,
+   "mecanismos": [
+    "Complemento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,3: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 2% das questões do acervo."
+  },
+  "cbcfae3b-2fdf-5658-86a3-b18981e31be0": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Modelagem"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "cd480670-b5d3-52af-9e91-b971644c4919": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Integração",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 68% das questões do acervo."
+  },
+  "d5e23a1c-1539-5b5b-9c74-f887c5f02bfc": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Integração",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 60% das questões do acervo."
+  },
+  "e26ec13b-4aaa-5ff9-b7db-8cd996731aa0": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Proporções e %, fica acima de 68% das questões do acervo."
+  },
+  "ebfd106d-154f-5483-a526-6cb255e1a493": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Integração",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, conceito básico. Em Proporções e %, fica acima de 68% das questões do acervo."
+  },
+  "ecf786e1-1fa7-5fdc-abef-bb632c86c471": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de escala"
+   ],
+   "dimensoes": [
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 47% das questões do acervo."
+  },
+  "fb6db19e-9519-55ef-9fb6-90f974de96fd": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Inversão",
+    "Modelagem",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 85% das questões do acervo."
+  },
+  "ff71c96d-cc5e-576b-94dd-f673280260b5": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Restrição",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Restrições",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Proporções e %, fica acima de 85% das questões do acervo."
+  },
+  "ff7b6ce3-a283-5e4e-9716-1d73d17fab52": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Integração",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 9% das questões do acervo."
+  },
+  "ffde17fd-0a3c-5d86-a089-d3f97546da7a": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Modelagem",
+    "Limiar"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 53% das questões do acervo."
+  },
+  "157c2fc4-be8f-5f40-a701-fc04f0ecc97e": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Conversão",
+    "Análise de casos"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Regressão e covariância, fica acima de 75% das questões do acervo."
+  },
+  "28e1ec3c-2d81-561a-bb02-ace738ac4712": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Regressão e covariância, está entre as mais simples do acervo."
+  },
+  "53bb1b2a-bbdd-531f-a254-958d1c496d40": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Equivalência",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados. Em Regressão e covariância, fica acima de 25% das questões do acervo."
+  },
+  "95f6589b-116c-500c-ab44-4016bddb5a2d": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Equivalência",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Regressão e covariância, fica acima de 50% das questões do acervo."
+  },
+  "0cbd2683-b441-5cd1-ae27-90c86ef24a83": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em SAC, está entre as mais simples do acervo."
+  },
+  "0ed00361-644a-51b0-b07a-4473fc48491f": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 7% das questões do acervo."
+  },
+  "75455eb8-a144-5566-bda7-c34c21c374c0": {
+   "nivel": 3.7,
+   "mecanismos": [
+    "Limiar",
+    "Modelagem",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,7: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 86% das questões do acervo."
+  },
+  "7c89bd07-7b7a-59ea-a01b-d70c4d7f822b": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Encadeamento",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em SAC, fica acima de 36% das questões do acervo."
+  },
+  "824cabe0-6c81-51d7-be65-f4bf1bd33cef": {
+   "nivel": 3.3,
+   "mecanismos": [
+    "Modelagem",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 71% das questões do acervo."
+  },
+  "88ff0a73-678f-5d7a-8684-4090fbe2e9e0": {
+   "nivel": 3.6,
+   "mecanismos": [
+    "Conversão",
+    "Encadeamento",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em SAC, fica acima de 79% das questões do acervo."
+  },
+  "a9185d48-8ba0-5188-a61e-1b3ab68c23bf": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Encadeamento",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 43% das questões do acervo."
+  },
+  "aee83684-2dad-59e1-b464-c25304908216": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Inversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 50% das questões do acervo."
+  },
+  "b3ab1c41-1871-5e5a-bace-20c6ec203ca1": {
+   "nivel": 3.7,
+   "mecanismos": [
+    "Integração",
+    "Encadeamento",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,7: 4 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 86% das questões do acervo."
+  },
+  "c4ddf129-fafc-5991-a06b-a3b3b326b214": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 7% das questões do acervo."
+  },
+  "e17c7987-3b3b-5c0a-9b0b-d026f23f4b84": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Integração",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 64% das questões do acervo."
+  },
+  "ee5dc6e3-6427-56f7-8c7b-737b0a1ae5af": {
+   "nivel": 3.0,
+   "mecanismos": [
+    "Inversão",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 50% das questões do acervo."
+  },
+  "f526ddbe-b811-583a-a023-964eb1381dfd": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 7% das questões do acervo."
+  },
+  "fc10b4ed-0b28-5cbe-8dcf-a4011456cdbf": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Encadeamento",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Datas e prazos",
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em SAC, fica acima de 7% das questões do acervo."
+  },
+  "004bae34-5114-5df8-88b7-bbb2635ae032": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,4: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, dois conceitos combinados. Em Sequências, fica acima de 92% das questões do acervo."
+  },
+  "1a2e3601-7bf4-57df-8b7a-253cabcb8b7f": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Limiar",
+    "Periodicidade"
+   ],
+   "dimensoes": [
+    "Restrições"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Sequências, fica acima de 25% das questões do acervo."
+  },
+  "27959c8f-6640-5f5b-b3c1-f6c269088575": {
+   "nivel": 1.8,
+   "mecanismos": [
+    "Recorrência",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,8: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Sequências, está entre as mais simples do acervo."
+  },
+  "3ff927c5-e024-55ee-beb6-08f799056469": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Recorrência",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Sequências, fica acima de 8% das questões do acervo."
+  },
+  "738bae93-00ba-5545-95ed-180c527bb506": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Sequências, fica acima de 58% das questões do acervo."
+  },
+  "780a81b9-16da-536b-b7e4-dd3373dc1087": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Periodicidade",
+    "Recorrência"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, exige estratégia pouco evidente. Em Sequências, fica acima de 75% das questões do acervo."
+  },
+  "815bd776-2ee0-582a-b0ad-dd2579378eaf": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Recorrência",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Sequências, fica acima de 58% das questões do acervo."
+  },
+  "b1171b66-cdd3-57ee-806f-f40f044314ee": {
+   "nivel": 3.2,
+   "mecanismos": [
+    "Recorrência",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Sequências, fica acima de 75% das questões do acervo."
+  },
+  "b4980b55-6794-5a73-8130-ce9a6dd66dec": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Recorrência",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Sequências, fica acima de 25% das questões do acervo."
+  },
+  "cdec1acf-197a-599d-9847-70bd0d71ebb4": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Periodicidade",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Representação"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Sequências, fica acima de 50% das questões do acervo."
+  },
+  "d9963bdd-56c0-5c5a-bcd5-10975f50cd6b": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Modelagem",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Sequências, fica acima de 17% das questões do acervo."
+  },
+  "f3c1219f-98ae-5e6f-a4d2-574120d9fd8d": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Recorrência",
+    "Periodicidade"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Sequências, fica acima de 25% das questões do acervo."
+  },
+  "0eb80490-a1b4-5dca-b20e-390b4f104665": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 2 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito básico. Em Sistemas lineares, fica acima de 50% das questões do acervo."
+  },
+  "11779ccc-b289-5ec3-ae6d-52a7f8f2b85b": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Sistemas lineares, está entre as mais simples do acervo."
+  },
+  "23b65686-00ba-546f-9df3-c04b56778fa0": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Sistemas lineares, fica acima de 69% das questões do acervo."
+  },
+  "3a987ef2-4ad3-5724-bcd2-ad5bfc47c337": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Sistemas lineares, fica acima de 19% das questões do acervo."
+  },
+  "69a0b84e-1c62-5507-9a7d-5861e88701db": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,4: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Sistemas lineares, fica acima de 88% das questões do acervo."
+  },
+  "6c9210a6-b52a-50b0-b821-dca849736adc": {
+   "nivel": 2.3,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,3: 2 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito básico. Em Sistemas lineares, fica acima de 31% das questões do acervo."
+  },
+  "8882333d-f368-54a6-aed2-62c8dd8c69e5": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Modelagem",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, tem armadilha de leitura. Em Sistemas lineares, fica acima de 19% das questões do acervo."
+  },
+  "a18c39d5-3cd1-5816-875e-038c0b0e85c1": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Sistemas lineares, está entre as mais simples do acervo."
+  },
+  "a7f3194f-60a1-5fe5-8163-323baed10ee0": {
+   "nivel": 2.8,
+   "mecanismos": [
+    "Mudança de foco",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, exige estratégia pouco evidente. Em Sistemas lineares, fica acima de 75% das questões do acervo."
+  },
+  "b5c43f51-ab09-5ed6-b7c6-8722dd325218": {
+   "nivel": 2.9,
+   "mecanismos": [
+    "Modelagem",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Sistemas lineares, fica acima de 81% das questões do acervo."
+  },
+  "b6cddf6e-751f-5d38-ac61-7c3e12ef69e8": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Modelagem",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Sistemas lineares, fica acima de 50% das questões do acervo."
+  },
+  "bdc11ba7-7b5a-54ec-b17f-30cdd7df970d": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Modelagem",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,6: 2 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito básico, tem armadilha de leitura. Em Sistemas lineares, fica acima de 50% das questões do acervo."
+  },
+  "c1836da0-68cd-570f-993b-19e209246822": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Mudança de foco",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Representação",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico, exige estratégia pouco evidente. Em Sistemas lineares, fica acima de 44% das questões do acervo."
+  },
+  "ce994be3-dd7b-507a-8121-cbdae7b7d696": {
+   "nivel": 2.1,
+   "mecanismos": [
+    "Modelagem"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 2,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,1: 1 etapa no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito básico. Em Sistemas lineares, fica acima de 12% das questões do acervo."
+  },
+  "e030e69a-f5fc-54f1-a278-b75a0b380dc9": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Modelagem",
+    "Encadeamento"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Sistemas lineares, fica acima de 38% das questões do acervo."
+  },
+  "eb20bebf-5876-551d-afef-3148df88c3d3": {
+   "nivel": 3.4,
+   "mecanismos": [
+    "Modelagem",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Álgebra",
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 2,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 3,4: 3 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito básico, exige estratégia pouco evidente. Em Sistemas lineares, fica acima de 88% das questões do acervo."
+  },
+  "056410b1-fc4b-50f2-81fb-4ae1cbaeed67": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "090be9d3-d977-565b-83b9-5b67c5793124": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Conversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Taxas e fatores, fica acima de 12% das questões do acervo."
+  },
+  "091eb9c9-dc25-5c48-b496-3dd4e5c1819b": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Conversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 1 etapa no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Taxas e fatores, fica acima de 28% das questões do acervo."
+  },
+  "177901b5-d50f-51da-b3f8-1f2e895d6efc": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "18d48f9c-482a-5cac-88f1-3f87fd3a1a6c": {
+   "nivel": 1.9,
+   "mecanismos": [
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,9: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 28% das questões do acervo."
+  },
+  "2cf5733d-7cef-527c-841a-6d02d63e6756": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Inversão",
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Taxas e fatores, fica acima de 84% das questões do acervo."
+  },
+  "309d4056-91f1-52e3-b929-bb86bf81f37c": {
+   "nivel": 2.2,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Taxas e fatores, fica acima de 40% das questões do acervo."
+  },
+  "331b8cc2-cb21-5e75-b563-b1b4591e438d": {
+   "nivel": 3.8,
+   "mecanismos": [
+    "Inversão",
+    "Conversão",
+    "Integração"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Datas e prazos"
+   ],
+   "criterios": {
+    "etapas": 3,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 3,8: 3 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, dois conceitos combinados, tem armadilha de leitura. Em Taxas e fatores, fica acima de 92% das questões do acervo."
+  },
+  "371ae2aa-82b6-569c-9734-ecb33363ce7d": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "516d920f-217e-534a-9cea-139d3e503fde": {
+   "nivel": 2.3,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 2,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,3: 2 etapas no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Taxas e fatores, fica acima de 44% das questões do acervo."
+  },
+  "5c696f90-5d1f-5c1a-ac3b-8ab6dbaba945": {
+   "nivel": 1.7,
+   "mecanismos": [
+    "Inversão",
+    "Mudança de foco"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 24% das questões do acervo."
+  },
+  "5eba9a01-bf89-5cf4-aafb-2428ce3e471c": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "7cb449a9-d5d6-5174-acfa-aa161b04de2d": {
+   "nivel": 2.0,
+   "mecanismos": [
+    "Inversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,0: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 36% das questões do acervo."
+  },
+  "86111b48-a1aa-568f-a870-dd34c6ac2943": {
+   "nivel": 2.6,
+   "mecanismos": [
+    "Equivalência",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 1
+   },
+   "justificativa": "Nível 2,6: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, exige estratégia pouco evidente. Em Taxas e fatores, fica acima de 80% das questões do acervo."
+  },
+  "a1f90d39-30bc-54aa-894e-65ebbfb14a0e": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Conversão",
+    "Aplicação direta"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Taxas e fatores, está entre as mais simples do acervo."
+  },
+  "ad98141c-575f-551f-ab19-597a66a850d1": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Consistência"
+   ],
+   "dimensoes": [
+    "Estratégia"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Taxas e fatores, está entre as mais simples do acervo."
+  },
+  "b68a3014-3936-5445-b102-f8f9182f6c28": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "bc693662-c7b7-5e5d-9621-37c117ac6d07": {
+   "nivel": 2.7,
+   "mecanismos": [
+    "Equivalência",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,7: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Taxas e fatores, fica acima de 84% das questões do acervo."
+  },
+  "c2a5d208-9c78-5d56-b6a3-ceac4cc609c1": {
+   "nivel": 2.5,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Álgebra"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 1,
+    "calculo": 0,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados. Em Taxas e fatores, fica acima de 76% das questões do acervo."
+  },
+  "d57c9e12-c472-5a90-8fe8-be1361e621a4": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Inversão",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  },
+  "db9e2025-f274-5bc0-b759-8a85cbe1d7f4": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 1,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Taxas e fatores, fica acima de 12% das questões do acervo."
+  },
+  "dd711c94-4b59-5d4f-806b-194aa0321ef2": {
+   "nivel": 4.2,
+   "mecanismos": [
+    "Integração",
+    "Conversão",
+    "Equivalência"
+   ],
+   "dimensoes": [
+    "Cálculo",
+    "Interdependência"
+   ],
+   "criterios": {
+    "etapas": 4,
+    "modelagem": 1,
+    "calculo": 2,
+    "conceito": 2,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 4,2: 4 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, dois conceitos combinados, tem armadilha de leitura. Em Taxas e fatores, fica acima de 96% das questões do acervo."
+  },
+  "de77c6c7-b92a-59c6-9410-fb8a0ceb9fa5": {
+   "nivel": 1.4,
+   "mecanismos": [
+    "Aplicação direta",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 0,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito básico, tem armadilha de leitura. Em Taxas e fatores, está entre as mais simples do acervo."
+  },
+  "e10702bb-f8a3-5153-a6de-1989375438a7": {
+   "nivel": 1.6,
+   "mecanismos": [
+    "Aplicação direta",
+    "Conversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 1,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 0,
+    "armadilha": 1,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 12% das questões do acervo."
+  },
+  "ed45fc08-fd35-5eb3-9e54-423f1fa4c8f9": {
+   "nivel": 2.4,
+   "mecanismos": [
+    "Conversão",
+    "Inversão"
+   ],
+   "dimensoes": [
+    "Cálculo"
+   ],
+   "criterios": {
+    "etapas": 2,
+    "modelagem": 0,
+    "calculo": 1,
+    "conceito": 2,
+    "armadilha": 0,
+    "estrategia": 0
+   },
+   "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 48% das questões do acervo."
+  }
+ }
+}

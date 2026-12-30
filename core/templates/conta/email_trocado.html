@@ -1,0 +1,1 @@
+{% extends "conta/base.html" %}{% block titulo %}E-mail da conta{% endblock %}{% block conteudo %}{% if ok %}<h1>E-mail confirmado</h1><p>Sua conta agora usa o e-mail <b>{{ email }}</b>.</p>{% else %}<h1>Não deu para trocar o e-mail</h1><p>{{ erro }}</p>{% endif %}<p><a class="cta" href="/">Abrir o app</a></p>{% endblock %}

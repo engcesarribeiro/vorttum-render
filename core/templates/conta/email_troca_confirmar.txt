@@ -1,0 +1,11 @@
+{% autoescape off %}Olá.
+
+Para trocar o e-mail da sua conta no Vortte Concursos para este endereço, confirme neste link:
+{{ link }}
+
+O link vale por 24 horas.
+
+Não foi você? Pode ignorar este e-mail: sem o link, nada muda.
+
+Vortte Concursos
+{% endautoescape %}

@@ -1,0 +1,2481 @@
+[
+  {
+    "instituicao": "Banrisul",
+    "cargo": "Escriturário",
+    "banca": "Cesgranrio",
+    "edital": "01/2022",
+    "data": "2023-01-22",
+    "codigo": "G1",
+    "fonte": "Ache Concursos",
+    "situacao": "publicado",
+    "prova": "https://www.acheconcursos.com.br/imagens/post/58335/prova-escriturario-1.pdf",
+    "gabarito": "https://www.acheconcursos.com.br/imagens/post/58335/gabarito-banrisul-2023.pdf",
+    "versao": 1,
+    "hash_prova": "",
+    "hash_gabarito": "",
+    "consultado": "2026-12-17",
+    "itens": [
+      {
+        "id": "0f10070d-dec3-509e-841b-c47a5f98693b",
+        "numero": 16,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Combinatória",
+        "tarefa": "Cada grupo se permuta dentro do seu bloco: \\(3! \\times 4! = 6 \\times 24 = 144\\).",
+        "nivel": 2.2,
+        "mecanismo": "Restrição",
+        "dimensao": "Estratégia",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "12",
+          "24",
+          "144",
+          "2.520",
+          "5.040"
+        ],
+        "resolucao": "Cada grupo se permuta dentro do seu bloco: \\(3! \\times 4! = 6 \\times 24 = 144\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Sete clientes vão para uma fila única. Os três com 65 anos ou mais ocupam as três primeiras posições, em qualquer ordem entre si, e os outros quatro ocupam as quatro últimas, também em qualquer ordem. Quantas filas diferentes podem ser formadas?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Restrição",
+            "Seleção de método"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Combinatória, fica acima de 17% das questões do acervo."
+        }
+      },
+      {
+        "id": "c81c0c75-7d80-5245-af48-13e82f8fce1d",
+        "numero": 17,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Proporções e %",
+        "tarefa": "Na primeira, \\(1.200 \\times 5/10 = 600\\). Na segunda, \\(1.200 \\times 7/12 = 700\\). A diferença é 100.",
+        "nivel": 2.4,
+        "mecanismo": "Integração",
+        "dimensao": "Cálculo",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "100",
+          "140",
+          "200",
+          "240",
+          "600"
+        ],
+        "resolucao": "Na primeira, \\(1.200 \\times 5/10 = 600\\). Na segunda, \\(1.200 \\times 7/12 = 700\\). A diferença é 100.",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Duas agências recebem 1.200 panfletos cada, de três perfis: conservador, moderado e agressivo. Na primeira, a divisão é proporcional a 2, 3 e 5; na segunda, a 1, 4 e 7. Quantos panfletos de perfil agressivo a segunda recebeu a mais que a primeira?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 0,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Encadeamento"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,4: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito básico. Em Proporções e %, fica acima de 46% das questões do acervo."
+        }
+      },
+      {
+        "id": "1493b065-34f7-5cd5-8bf7-a4fe8aca3868",
+        "numero": 18,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "Se \\(\\log_{10} A' = \\log_{10} A + 2 = \\log_{10}(100A)\\), então \\(A' = 100A\\).",
+        "nivel": 2.9,
+        "mecanismo": "Conversão",
+        "dimensao": "Álgebra",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "O A atual somado a 2 unidades",
+          "O A atual somado a 100 unidades",
+          "O dobro do A atual",
+          "10 vezes o A atual",
+          "100 vezes o A atual"
+        ],
+        "resolucao": "Se \\(\\log_{10} A' = \\log_{10} A + 2 = \\log_{10}(100A)\\), então \\(A' = 100A\\).",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Um índice é definido por \\(L = \\log_{10} A\\), com A sempre positivo. A meta é que L aumente 2 unidades em cinco anos. Como deve ficar A ao fim do prazo?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 2,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,9: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Funções, fica acima de 53% das questões do acervo."
+        }
+      },
+      {
+        "id": "28ef9004-0828-560c-885e-406391f00870",
+        "numero": 19,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Proporções e %",
+        "tarefa": "Cada funcionário atende \\(80/(2 \\times 5) = 8\\) clientes por hora, ou 64 em oito horas. São precisos \\(500/64 \\approx 7{,}8\\) funcionários, isto é, 8.",
+        "nivel": 3.0,
+        "mecanismo": "Modelagem",
+        "dimensao": "Interdependência",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "5",
+          "7",
+          "8",
+          "10",
+          "20"
+        ],
+        "resolucao": "Cada funcionário atende \\(80/(2 \\times 5) = 8\\) clientes por hora, ou 64 em oito horas. São precisos \\(500/64 \\approx 7{,}8\\) funcionários, isto é, 8.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Em média, dois funcionários atendem 80 clientes em cinco horas. Qual o menor número de funcionários para atender 500 clientes em no máximo oito horas?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 0,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Modelagem",
+            "Limiar"
+          ],
+          "dimensoes": [
+            "Interdependência",
+            "Restrições"
+          ],
+          "justificativa": "Nível 3,0: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico, tem armadilha de leitura. Em Proporções e %, fica acima de 78% das questões do acervo."
+        }
+      },
+      {
+        "id": "9b0e9ea4-49b8-5fa8-a523-e86551ec8feb",
+        "numero": 20,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Conjuntos",
+        "tarefa": "Só A vale \\(700 - 250 - \\text{só B}\\). Como só B é no mínimo 100, o máximo de só A é \\(700 - 250 - 100 = 350\\).",
+        "nivel": 2.5,
+        "mecanismo": "Limiar",
+        "dimensao": "Restrições",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "350",
+          "600",
+          "650",
+          "800",
+          "900"
+        ],
+        "resolucao": "Só A vale \\(700 - 250 - \\text{só B}\\). Como só B é no mínimo 100, o máximo de só A é \\(700 - 250 - 100 = 350\\).",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Dos 1.000 clientes de um banco, 700 investem em pelo menos um dos fundos A e B, e 250 investem nos dois. Pelo menos 100 investem apenas no fundo B. Qual o número máximo de clientes que investem apenas no fundo A?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Limiar",
+            "Complemento"
+          ],
+          "dimensoes": [
+            "Restrições"
+          ],
+          "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Conjuntos, fica acima de 42% das questões do acervo."
+        }
+      },
+      {
+        "id": "3a13c109-a0f0-5663-8419-45301966fc21",
+        "numero": 26,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Juros compostos",
+        "tarefa": "Em meio mês, o composto cobra \\(70.000 \\times 0{,}0198 = 1.386\\) e o simples cobra \\(70.000 \\times 0{,}042 \\times 0{,}5 = 1.470\\). Abaixo de um período o composto é mais barato. Economia de R$ 84,00.",
+        "nivel": 3.6,
+        "mecanismo": "Conversão",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 12,00",
+          "R$ 21,20",
+          "R$ 84,00",
+          "R$ 121,20",
+          "R$ 198,00"
+        ],
+        "resolucao": "Em meio mês, o composto cobra \\(70.000 \\times 0{,}0198 = 1.386\\) e o simples cobra \\(70.000 \\times 0{,}042 \\times 0{,}5 = 1.470\\). Abaixo de um período o composto é mais barato. Economia de R$ 84,00.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Um cliente pode tomar R$ 70.000,00 por até dois meses, com mês de 30 dias: a 4% ao mês em juros compostos ou a 4,2% ao mês em juros simples. Ele vai quitar após 15 dias. Use \\(1{,}04^{0{,}5} \\approx 1{,}0198\\). Quanto economiza escolhendo a opção mais barata?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 2,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Análise de casos"
+          ],
+          "dimensoes": [
+            "Cálculo",
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 3,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Juros compostos, fica acima de 86% das questões do acervo."
+        }
+      },
+      {
+        "id": "ad4e35ad-4fd3-57fa-8b5e-9c049041866a",
+        "numero": 27,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Juros e encargos lineares",
+        "tarefa": "A primeira paga \\(30.000 \\times (1 + 0{,}02 + 0{,}015) = 31.050\\). A segunda, \\(15.000 \\times (1 + 0{,}02 + 0{,}03) = 15.750\\). Total de R$ 46.800,00.",
+        "nivel": 2.6,
+        "mecanismo": "Integração",
+        "dimensao": "Cálculo",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 45.675,00",
+          "R$ 45.825,00",
+          "R$ 45.900,00",
+          "R$ 46.500,00",
+          "R$ 46.800,00"
+        ],
+        "resolucao": "A primeira paga \\(30.000 \\times (1 + 0{,}02 + 0{,}015) = 31.050\\). A segunda, \\(15.000 \\times (1 + 0{,}02 + 0{,}03) = 15.750\\). Total de R$ 46.800,00.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Duas duplicatas venceram no mesmo dia: uma de R$ 30.000,00 está com 10 dias de atraso e outra de R$ 15.000,00, com 20 dias. Até 30 dias após o vencimento, cobram-se juros simples de 4,5% ao mês (mês de 30 dias) e multa de 2% sobre o valor de face. Quanto se paga pelas duas?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 0,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Encadeamento"
+          ],
+          "dimensoes": [
+            "Cálculo",
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 2,6: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Juros e encargos lineares, fica acima de 54% das questões do acervo."
+        }
+      },
+      {
+        "id": "6ac1d556-43a2-5449-9e53-3156123c2da1",
+        "numero": 28,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Juros compostos",
+        "tarefa": "É preciso \\(1{,}12^{n} > 3\\), ou seja, \\(n > 0{,}477/0{,}049 \\approx 9{,}7\\). O menor inteiro é 10.",
+        "nivel": 3.2,
+        "mecanismo": "Limiar",
+        "dimensao": "Álgebra",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "8",
+          "10",
+          "12",
+          "14",
+          "17"
+        ],
+        "resolucao": "É preciso \\(1{,}12^{n} > 3\\), ou seja, \\(n > 0{,}477/0{,}049 \\approx 9{,}7\\). O menor inteiro é 10.",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "R$ 200.000,00 são aplicados em janeiro de 2023 a 12% ao ano, juros compostos, sem novos aportes. Usando \\(\\log 1{,}12 = 0{,}049\\) e \\(\\log 3 = 0{,}477\\), qual o menor número de anos para o montante passar de R$ 600.000,00?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Limiar",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Álgebra",
+            "Restrições"
+          ],
+          "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, dois conceitos combinados. Em Juros compostos, fica acima de 64% das questões do acervo."
+        }
+      },
+      {
+        "id": "4f43d648-d75a-5bbc-9855-47df8dc51c47",
+        "numero": 29,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Fluxos de caixa",
+        "tarefa": "A última vale hoje \\(1.331.000/1{,}1^{3} = 1.000.000\\). Sobram 1.680.000 para as duas parcelas: \\(P(1/1{,}1 + 1/1{,}21) = 1.680.000\\), logo \\(P = 1.680.000 \\times 1{,}21/2{,}1 = 968.000\\), cerca de R$ 970.000,00.",
+        "nivel": 3.3,
+        "mecanismo": "Equivalência",
+        "dimensao": "Datas e prazos",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 900.000,00",
+          "R$ 950.000,00",
+          "R$ 970.000,00",
+          "R$ 980.000,00",
+          "R$ 990.000,00"
+        ],
+        "resolucao": "A última vale hoje \\(1.331.000/1{,}1^{3} = 1.000.000\\). Sobram 1.680.000 para as duas parcelas: \\(P(1/1{,}1 + 1/1{,}21) = 1.680.000\\), logo \\(P = 1.680.000 \\times 1{,}21/2{,}1 = 968.000\\), cerca de R$ 970.000,00.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Um equipamento de R$ 3.680.000,00 é pago em quatro parcelas a 10% ao ano, juros compostos: R$ 1.000.000,00 à vista, duas parcelas iguais após um e dois anos e R$ 1.331.000,00 após três anos. Qual o valor aproximado de cada parcela intermediária?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 2,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Modelagem"
+          ],
+          "dimensoes": [
+            "Datas e prazos",
+            "Cálculo"
+          ],
+          "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 76% das questões do acervo."
+        }
+      },
+      {
+        "id": "60171196-cc29-51ce-b6d1-0514a645264d",
+        "numero": 30,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Price",
+        "tarefa": "O saldo é \\(500 \\times 1{,}34 = 670\\) mil. Financiam-se 90%, ou 603 mil. A prestação é \\(603 \\times 0{,}03 \\times 2{,}03/(2{,}03 - 1) \\approx 35{,}6\\) mil.",
+        "nivel": 3.9,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Cálculo",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "35,6",
+          "37,8",
+          "39,6",
+          "40,8",
+          "42,8"
+        ],
+        "resolucao": "O saldo é \\(500 \\times 1{,}34 = 670\\) mil. Financiam-se 90%, ou 603 mil. A prestação é \\(603 \\times 0{,}03 \\times 2{,}03/(2{,}03 - 1) \\approx 35{,}6\\) mil.",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Uma dívida de R$ 500.000,00 cresce 5% ao mês, juros compostos, por seis meses sem pagamento. Na renegociação, o banco dá 10% de desconto sobre o saldo e financia o restante em 24 prestações mensais iguais a 3% ao mês, a primeira um mês depois. Use \\(1{,}05^{6} = 1{,}34\\) e \\(1{,}03^{24} = 2{,}03\\). Qual a prestação aproximada, em milhares de reais?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 4,
+            "modelagem": 1,
+            "calculo": 2,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Integração"
+          ],
+          "dimensoes": [
+            "Cálculo",
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 3,9: 4 etapas no caminho mais curto, traduz o texto em conta, potências, raízes ou muitas casas, dois conceitos combinados. Em Price, fica acima de 89% das questões do acervo."
+        }
+      },
+      {
+        "id": "a114ee69-a874-52ed-898e-ec4909110ee5",
+        "numero": 31,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "Descontada a entrada, financiam-se \\(80.000 - 50.000 = 30.000\\), que viram 54.000 em um mês. Taxa de \\(54.000/30.000 - 1 = 80\\%\\).",
+        "nivel": 2.5,
+        "mecanismo": "Inversão",
+        "dimensao": "Datas e prazos",
+        "resposta": "D",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "24%",
+          "40%",
+          "60%",
+          "80%",
+          "124%"
+        ],
+        "resolucao": "Descontada a entrada, financiam-se \\(80.000 - 50.000 = 30.000\\), que viram 54.000 em um mês. Taxa de \\(54.000/30.000 - 1 = 80\\%\\).",
+        "parecer": "analisada",
+        "obtida": "D",
+        "enunciado": "Um serviço de R$ 100.000,00 sai por R$ 80.000,00 à vista ou por R$ 50.000,00 na assinatura e R$ 54.000,00 um mês depois. Qual a taxa mensal embutida no parcelamento?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Inversão",
+            "Mudança de foco"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 72% das questões do acervo."
+        }
+      },
+      {
+        "id": "7d9e9e7f-07cf-570c-89c8-bff03ef59d7c",
+        "numero": 32,
+        "pagina": 8,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Fluxos de caixa",
+        "tarefa": "O montante da série é \\(1.500 \\times (1{,}01^{120} - 1)/0{,}01 = 1.500 \\times 230 = 345.000\\).",
+        "nivel": 2.5,
+        "mecanismo": "Equivalência",
+        "dimensao": "Datas e prazos",
+        "resposta": "D",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 180.000,00",
+          "R$ 240.000,00",
+          "R$ 285.000,00",
+          "R$ 345.000,00",
+          "R$ 594.000,00"
+        ],
+        "resolucao": "O montante da série é \\(1.500 \\times (1{,}01^{120} - 1)/0{,}01 = 1.500 \\times 230 = 345.000\\).",
+        "parecer": "analisada",
+        "obtida": "D",
+        "enunciado": "Fazem-se 120 depósitos mensais de R$ 1.500,00, de janeiro de 2023 a dezembro de 2032, com rendimento de 1% ao mês, juros compostos. Use \\(1{,}01^{120} = 3{,}3\\). Qual o saldo aproximado logo após o último depósito?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Datas e prazos",
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,5: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Fluxos de caixa, fica acima de 10% das questões do acervo."
+        }
+      },
+      {
+        "id": "acd534aa-8a7c-5743-9e0e-d4bd89cbbd63",
+        "numero": 33,
+        "pagina": 8,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Fluxos de caixa",
+        "tarefa": "O primeiro empréstimo cresce quatro meses: \\(300 \\times 1{,}1698 = 350{,}94\\). O segundo cresce dois: \\(200 \\times 1{,}0816 = 216{,}32\\). Total de cerca de 567 mil.",
+        "nivel": 2.8,
+        "mecanismo": "Equivalência",
+        "dimensao": "Datas e prazos",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "497",
+          "528",
+          "567",
+          "614",
+          "684"
+        ],
+        "resolucao": "O primeiro empréstimo cresce quatro meses: \\(300 \\times 1{,}1698 = 350{,}94\\). O segundo cresce dois: \\(200 \\times 1{,}0816 = 216{,}32\\). Total de cerca de 567 mil.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Toma-se R$ 300.000,00 em janeiro de 2022 e outros R$ 200.000,00 em março, a 4% ao mês, juros compostos. Tudo é quitado em maio. Use \\(1{,}04^{2} = 1{,}0816\\) e \\(1{,}04^{4} = 1{,}1698\\). Qual o valor pago, aproximadamente, em milhares de reais?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Integração"
+          ],
+          "dimensoes": [
+            "Datas e prazos",
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 41% das questões do acervo."
+        }
+      },
+      {
+        "id": "43db2812-18bc-5c1d-9701-bcc7b263c5e9",
+        "numero": 34,
+        "pagina": 8,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "SAC",
+        "tarefa": "A amortização é \\(240.000/120 = 2.000\\). Após 12 parcelas o saldo é \\(240.000 - 12 \\times 2.000 = 216.000\\). A taxa não interfere no saldo.",
+        "nivel": 2.1,
+        "mecanismo": "Mudança de foco",
+        "dimensao": "Datas e prazos",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 215.000,00",
+          "R$ 216.000,00",
+          "R$ 228.000,00",
+          "R$ 238.000,00",
+          "R$ 239.000,00"
+        ],
+        "resolucao": "A amortização é \\(240.000/120 = 2.000\\). Após 12 parcelas o saldo é \\(240.000 - 12 \\times 2.000 = 216.000\\). A taxa não interfere no saldo.",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "R$ 240.000,00 são financiados pelo SAC em 120 parcelas mensais a 0,8% ao mês, a primeira um mês depois. Qual o saldo devedor logo após a 12ª prestação?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Mudança de foco",
+            "Encadeamento"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em SAC, fica acima de 31% das questões do acervo."
+        }
+      },
+      {
+        "id": "d285f671-8a43-5d63-a806-8a96c54096de",
+        "numero": 35,
+        "pagina": 8,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "O bruto é \\(100.000 \\times 1{,}2 \\times 0{,}95 = 114.000\\). O imposto é 15% de 14.000, ou 2.100. O ganho líquido é 11.900, ou 11,9%.",
+        "nivel": 3.2,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Cálculo",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "11,9%",
+          "12,8%",
+          "13,6%",
+          "14,0%",
+          "15,0%"
+        ],
+        "resolucao": "O bruto é \\(100.000 \\times 1{,}2 \\times 0{,}95 = 114.000\\). O imposto é 15% de 14.000, ou 2.100. O ganho líquido é 11.900, ou 11,9%.",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "R$ 100.000,00 são aplicados no início de 2021 e resgatados no fim de 2022. O valor sobe 20% em 2021 e cai 5% em 2022, sobre o acumulado. Há imposto de 15% sobre os juros. Qual a rentabilidade líquida no período?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Integração"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 3,2: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 91% das questões do acervo."
+        }
+      }
+    ]
+  },
+  {
+    "instituicao": "Banese",
+    "cargo": "Técnico Bancário I",
+    "banca": "Cebraspe",
+    "edital": "1/2021",
+    "data": "2021-09-12",
+    "codigo": "Nível médio",
+    "fonte": "Cebraspe",
+    "situacao": "definitivo",
+    "prova": "https://cdn.cebraspe.org.br/concursos/BANESE_21/arquivos/MATRIZ_CARGO_2.PDF",
+    "gabarito": "https://cdn.cebraspe.org.br/concursos/banese_21/arquivos/BANESE_JUSTIFICATIVAS_ALTERAO_DE_GABARITO.PDF",
+    "versao": 1,
+    "hash_prova": "",
+    "hash_gabarito": "",
+    "consultado": "2026-12-17",
+    "itens": [
+      {
+        "id": "f3da940c-4587-5ab1-b1eb-e6d30177e6fe",
+        "numero": 83,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Amortização",
+        "tarefa": "No SAC o saldo cai mais rápido desde o início. Como os juros incidem sobre o saldo, somam menos que no Price.",
+        "nivel": 1.6,
+        "mecanismo": "Consistência",
+        "dimensao": "Estratégia",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "No SAC o saldo cai mais rápido desde o início. Como os juros incidem sobre o saldo, somam menos que no Price.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Para o mesmo valor, prazo e taxa de juros, o SAC gera um total de juros menor que o sistema Price.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Consistência",
+            "Análise de casos"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados."
+        }
+      },
+      {
+        "id": "bb2392d6-9cff-5731-839f-e49b5a9ca95c",
+        "numero": 84,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Amortização",
+        "tarefa": "No começo, a parcela do SAC soma a amortização constante aos juros sobre quase todo o saldo. A prestação fixa do Price fica abaixo disso nas primeiras parcelas.",
+        "nivel": 1.6,
+        "mecanismo": "Consistência",
+        "dimensao": "Estratégia",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "No começo, a parcela do SAC soma a amortização constante aos juros sobre quase todo o saldo. A prestação fixa do Price fica abaixo disso nas primeiras parcelas.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Para o mesmo empréstimo, as primeiras prestações do sistema Price são menores que as primeiras prestações do SAC.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Consistência",
+            "Análise de casos"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados."
+        }
+      },
+      {
+        "id": "5c5e3e1d-1a3c-5c03-90da-8bda4198a11c",
+        "numero": 89,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "D é crescente. O maior valor no período é \\(D(12) = 20/9 \\approx 2{,}22\\), abaixo de 2,5.",
+        "nivel": 2.0,
+        "mecanismo": "Limiar",
+        "dimensao": "Álgebra",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "D é crescente. O maior valor no período é \\(D(12) = 20/9 \\approx 2{,}22\\), abaixo de 2,5.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Uma empresa projeta, em milhões de reais, a despesa \\(D(t) = (t+8)/9\\) e a receita \\(R(t) = (t^{2} + 11t + 10)/100\\), com \\(t\\) em meses de 1 a 24. Nos 12 primeiros meses, a despesa fica sempre abaixo de 2,5 milhões.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Limiar",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Funções, fica acima de 18% das questões do acervo."
+        }
+      },
+      {
+        "id": "5dbcdfd4-e459-518a-af38-d2c9443e4ecd",
+        "numero": 90,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "No 11º mês, \\(D(11) = 19/9 \\approx 2{,}11\\) e \\(R(11) = 252/100 = 2{,}52\\). A receita já supera a despesa, então a afirmação falha.",
+        "nivel": 2.9,
+        "mecanismo": "Análise de casos",
+        "dimensao": "Álgebra",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "No 11º mês, \\(D(11) = 19/9 \\approx 2{,}11\\) e \\(R(11) = 252/100 = 2{,}52\\). A receita já supera a despesa, então a afirmação falha.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Com \\(D(t) = (t+8)/9\\) e \\(R(t) = (t^{2} + 11t + 10)/100\\), em milhões de reais e \\(t\\) em meses, a despesa é sempre maior que a receita entre o 6º e o 11º mês.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Análise de casos",
+            "Limiar"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Funções, fica acima de 53% das questões do acervo."
+        }
+      },
+      {
+        "id": "d8380cf6-b73f-5542-8073-d21f29b6b474",
+        "numero": 91,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "\\(D(15) = 23/9\\). Com 40% a mais, \\(1{,}4 \\times 23/9 \\approx 3{,}58\\). A receita é \\(R(15) = 400/100 = 4\\), maior.",
+        "nivel": 2.0,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "\\(D(15) = 23/9\\). Com 40% a mais, \\(1{,}4 \\times 23/9 \\approx 3{,}58\\). A receita é \\(R(15) = 400/100 = 4\\), maior.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Com \\(D(t) = (t+8)/9\\) e \\(R(t) = (t^{2} + 11t + 10)/100\\), em milhões de reais e \\(t\\) em meses, mesmo com a despesa do 15º mês aumentada em 40%, ela continua abaixo da receita desse mês.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Limiar"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Funções, fica acima de 18% das questões do acervo."
+        }
+      },
+      {
+        "id": "ad979172-b0f2-5b9a-bccd-ac776517a076",
+        "numero": 92,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "No início, \\(D(1)=1\\) e \\(R(1)=0{,}22\\): as curvas não partem do mesmo ponto. \\(D(t)=R(t)\\) dá \\(9t^{2}-t-710=0\\), com uma única raiz no período, \\(t\\approx 8{,}9\\), e o gráfico mostra o cruzamento perto de \\(t=16\\). Além disso, R é uma parábola e não pode ter o patamar desenhado. A representação está errada.",
+        "nivel": 2.9,
+        "mecanismo": "Consistência",
+        "dimensao": "Representação",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "No início, \\(D(1)=1\\) e \\(R(1)=0{,}22\\): as curvas não partem do mesmo ponto. \\(D(t)=R(t)\\) dá \\(9t^{2}-t-710=0\\), com uma única raiz no período, \\(t\\approx 8{,}9\\), e o gráfico mostra o cruzamento perto de \\(t=16\\). Além disso, R é uma parábola e não pode ter o patamar desenhado. A representação está errada.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Com \\(D(t) = (t+8)/9\\) e \\(R(t) = (t^{2} + 11t + 10)/100\\), em milhões de reais e \\(t\\) em meses de 1 a 24, a figura apresenta corretamente uma representação gráfica das funções \\(D(t)\\) e \\(R(t)\\).",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Consistência",
+            "Encadeamento"
+          ],
+          "dimensoes": [
+            "Representação",
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Funções, fica acima de 53% das questões do acervo."
+        }
+      },
+      {
+        "id": "86d3b862-fab4-557a-8248-2d8fdf06549b",
+        "numero": 93,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "\\(1{,}013^{12} \\approx 1{,}168\\), cerca de 16,8% ao ano.",
+        "nivel": 1.9,
+        "mecanismo": "Conversão",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "\\(1{,}013^{12} \\approx 1{,}168\\), cerca de 16,8% ao ano.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "A taxa de 1,3% ao mês, em juros compostos, equivale a mais de 16% ao ano.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 2,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,9: 1 etapa no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Taxas e fatores, fica acima de 25% das questões do acervo."
+        }
+      },
+      {
+        "id": "c6f2ea01-be95-5b08-8208-3c81cd902c4b",
+        "numero": 94,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Juros compostos",
+        "tarefa": "\\(10.000 \\times 1{,}24^{2} = 15.376\\), acima de 15.000.",
+        "nivel": 2.0,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Cálculo",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "\\(10.000 \\times 1{,}24^{2} = 15.376\\), acima de 15.000.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "R$ 10.000,00 aplicados por 24 meses a 1,8% ao mês, em juros compostos e sem movimentações, resultam em menos de R$ 15.000,00. Use \\(1{,}018^{12} \\approx 1{,}24\\).",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Limiar"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,0: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Juros compostos, fica acima de 18% das questões do acervo."
+        }
+      },
+      {
+        "id": "9493ce0d-ec58-5aa2-aa06-b74e80a3ea1e",
+        "numero": 95,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "A taxa real é \\(1{,}08/1{,}04 - 1 \\approx 3{,}85\\%\\), acima de 3,8%.",
+        "nivel": 2.4,
+        "mecanismo": "Inversão",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "A taxa real é \\(1{,}08/1{,}04 - 1 \\approx 3{,}85\\%\\), acima de 3,8%.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Uma aplicação rende 1,3% ao mês, em juros compostos, por seis meses, e a inflação no período é de 4%. Use \\(1{,}013^{6} \\approx 1{,}08\\). A taxa real do período supera 3,8%.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Inversão",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Taxas e fatores, fica acima de 47% das questões do acervo."
+        }
+      },
+      {
+        "id": "312519b4-88e9-5280-af71-571ea8181efd",
+        "numero": 96,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Conjuntos",
+        "tarefa": "Pela união, \\(350 = 200 + 150 + 100 - 50 - 40 - x\\), então \\(x = 10\\) provaram I e III. Só I: \\(200 - 50 - 10 = 140\\).",
+        "nivel": 2.7,
+        "mecanismo": "Integração",
+        "dimensao": "Interdependência",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Pela união, \\(350 = 200 + 150 + 100 - 50 - 40 - x\\), então \\(x = 10\\) provaram I e III. Só I: \\(200 - 50 - 10 = 140\\).",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Em uma pesquisa, 350 turistas provaram pelo menos um de três pratos: 200 provaram o I, 150 o II e 100 o III; 50 provaram I e II, 40 provaram II e III e ninguém provou os três. Exatamente 150 provaram somente o prato I.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Complemento"
+          ],
+          "dimensoes": [
+            "Interdependência",
+            "Representação"
+          ],
+          "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Conjuntos, fica acima de 58% das questões do acervo."
+        }
+      },
+      {
+        "id": "6132bf87-0069-54f1-99b1-c6d9591de603",
+        "numero": 97,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Conjuntos",
+        "tarefa": "Pela união, \\(350 = 200 + 150 + 100 - 50 - 40 - x\\), logo \\(x = 10\\).",
+        "nivel": 2.2,
+        "mecanismo": "Integração",
+        "dimensao": "Álgebra",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Pela união, \\(350 = 200 + 150 + 100 - 50 - 40 - x\\), logo \\(x = 10\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Em uma pesquisa, 350 turistas provaram pelo menos um de três pratos: 200 provaram o I, 150 o II e 100 o III; 50 provaram I e II, 40 provaram II e III e ninguém provou os três. Exatamente 10 provaram os pratos I e III.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Inversão"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Conjuntos, fica acima de 25% das questões do acervo."
+        }
+      },
+      {
+        "id": "95a9ca40-b10c-583b-a160-f4c199c7fa6a",
+        "numero": 98,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Conjuntos",
+        "tarefa": "Primeiro, \\(350 = 360 - x\\) dá 10 em I e III. Só III: \\(100 - 40 - 10 = 50\\).",
+        "nivel": 2.7,
+        "mecanismo": "Integração",
+        "dimensao": "Interdependência",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Primeiro, \\(350 = 360 - x\\) dá 10 em I e III. Só III: \\(100 - 40 - 10 = 50\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Em uma pesquisa, 350 turistas provaram pelo menos um de três pratos: 200 provaram o I, 150 o II e 100 o III; 50 provaram I e II, 40 provaram II e III e ninguém provou os três. Exatamente 50 provaram somente o prato III.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Complemento"
+          ],
+          "dimensoes": [
+            "Interdependência",
+            "Representação"
+          ],
+          "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Conjuntos, fica acima de 58% das questões do acervo."
+        }
+      },
+      {
+        "id": "187c90ec-f1a8-5487-a2be-4415d2309689",
+        "numero": 99,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Ordenando: 6, 11, 28, 32, 33, 49, 51. A mediana é o quarto valor, 32.",
+        "nivel": 1.7,
+        "mecanismo": "Restrição",
+        "dimensao": "Representação",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Ordenando: 6, 11, 28, 32, 33, 49, 51. A mediana é o quarto valor, 32.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Para os dados 11, 6, 28, 51, 49, 32 e 33, a mediana é 51.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Restrição",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Representação"
+          ],
+          "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 24% das questões do acervo."
+        }
+      },
+      {
+        "id": "b0d4f27e-99a8-52ce-bd8d-d60b7b6aba40",
+        "numero": 100,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "A média é 30. A soma dos quadrados dos desvios é 1.756. Dividindo por 6, a variância é cerca de 292,7.",
+        "nivel": 2.8,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "A média é 30. A soma dos quadrados dos desvios é 1.756. Dividindo por 6, a variância é cerca de 292,7.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Para os dados 11, 6, 28, 51, 49, 32 e 33, a variância amostral é inferior a 300.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 0,
+            "calculo": 2,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Integração"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,8: 3 etapas no caminho mais curto, sem modelagem, potências, raízes ou muitas casas, conceito específico. Em Estatística descritiva, fica acima de 73% das questões do acervo."
+        }
+      },
+      {
+        "id": "8f0e6a64-cc4a-5498-a47f-f44e8751cbf0",
+        "numero": 101,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Ordenados, 33 é o quinto de sete valores, acima da mediana 32. O primeiro quartil fica entre 11 e 28.",
+        "nivel": 1.4,
+        "mecanismo": "Limiar",
+        "dimensao": "Representação",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Ordenados, 33 é o quinto de sete valores, acima da mediana 32. O primeiro quartil fica entre 11 e 28.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Para os dados 11, 6, 28, 51, 49, 32 e 33, o primeiro quartil é igual ou superior a 33.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Limiar",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Representação"
+          ],
+          "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 3% das questões do acervo."
+        }
+      },
+      {
+        "id": "f6d7ff4c-711f-58e5-9e86-80363f634155",
+        "numero": 102,
+        "pagina": 6,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Regressão e covariância",
+        "tarefa": "A variância é o quadrado do desvio padrão: \\(2^{2} = 4\\).",
+        "nivel": 1.4,
+        "mecanismo": "Aplicação direta",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "A variância é o quadrado do desvio padrão: \\(2^{2} = 4\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "As variáveis X e Y têm médias 5 e 10, desvios padrão 2 e 2 e covariância 3. A variância de X é 4.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Aplicação direta",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Regressão e covariância, está entre as mais simples do acervo."
+        }
+      },
+      {
+        "id": "9668ee4e-31dd-503e-ad81-71088b7c99dd",
+        "numero": 103,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Regressão e covariância",
+        "tarefa": "A inclinação é \\(3/4 = 0{,}75\\) e o intercepto é \\(10 - 0{,}75 \\times 5 = 6{,}25\\).",
+        "nivel": 2.4,
+        "mecanismo": "Integração",
+        "dimensao": "Álgebra",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "A inclinação é \\(3/4 = 0{,}75\\) e o intercepto é \\(10 - 0{,}75 \\times 5 = 6{,}25\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "As variáveis X e Y têm médias 5 e 10, desvios padrão 2 e 2 e covariância 3. A reta de regressão de Y sobre X é \\(\\hat{Y} = 0{,}75X + 6{,}25\\).",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 2,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados. Em Regressão e covariância, fica acima de 43% das questões do acervo."
+        }
+      },
+      {
+        "id": "07ad2d43-7d85-517d-b387-eb80fb5b5f99",
+        "numero": 104,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Regressão e covariância",
+        "tarefa": "\\(R^{2} = 3^{2}/(4 \\times 4) = 0{,}5625\\), abaixo de 0,60. O valor é o mesmo nos dois sentidos da regressão.",
+        "nivel": 2.7,
+        "mecanismo": "Equivalência",
+        "dimensao": "Cálculo",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "\\(R^{2} = 3^{2}/(4 \\times 4) = 0{,}5625\\), abaixo de 0,60. O valor é o mesmo nos dois sentidos da regressão.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "As variáveis X e Y têm médias 5 e 10, desvios padrão 2 e 2 e covariância 3. O coeficiente de determinação da regressão de X sobre Y é pelo menos 0,60.",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 2,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Limiar"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,7: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, dois conceitos combinados, tem armadilha de leitura. Em Regressão e covariância, fica acima de 71% das questões do acervo."
+        }
+      },
+      {
+        "id": "cc406242-d7b6-5e06-ab55-78b05fa53f66",
+        "numero": 105,
+        "pagina": 7,
+        "pontos": null,
+        "bloco": "Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Probabilidade",
+        "tarefa": "Independência dá \\(P(A \\cap B) = 0{,}8 \\times 0{,}2 = 0{,}16\\). Probabilidade nula seria o caso de eventos excludentes.",
+        "nivel": 1.7,
+        "mecanismo": "Consistência",
+        "dimensao": "Estratégia",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "CE",
+        "opcoes": [
+          "Certo",
+          "Errado"
+        ],
+        "resolucao": "Independência dá \\(P(A \\cap B) = 0{,}8 \\times 0{,}2 = 0{,}16\\). Probabilidade nula seria o caso de eventos excludentes.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Os eventos A e B são independentes, com \\(P(A) = 0{,}8\\) e \\(P(B) = 0{,}2\\). Então \\(P(A \\cap B) = 0\\).",
+        "fonte_extra": "https://blog.grancursosonline.com.br/gabarito-banese/",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Consistência",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Estratégia"
+          ],
+          "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Probabilidade, fica acima de 4% das questões do acervo."
+        }
+      }
+    ]
+  },
+  {
+    "instituicao": "Banco da Amazônia",
+    "cargo": "Técnico Bancário",
+    "banca": "Cesgranrio",
+    "edital": "02/2021",
+    "data": "2022-03-13",
+    "codigo": "G1",
+    "fonte": "Direção Concursos",
+    "situacao": "preliminar",
+    "prova": "https://cdn.direcaoconcursos.com.br/uploads/2023/02/cesgranrio-2022-banco-da-amazonia-tecnico-bancario-prova.pdf",
+    "gabarito": "https://dhg1h5j42swfq.cloudfront.net/2022/03/14112010/gabarito-preliminar-basa.pdf",
+    "versao": 1,
+    "hash_prova": "",
+    "hash_gabarito": "",
+    "consultado": "2026-12-17",
+    "itens": [
+      {
+        "id": "9d02b677-ddd3-5f0f-9765-fc3ecc7472d3",
+        "numero": 6,
+        "pagina": 3,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Proporções e %",
+        "tarefa": "A diferença é de 7,4 bilhões, e \\(7{,}4/278 \\approx 2{,}7\\%\\).",
+        "nivel": 2.1,
+        "mecanismo": "Mudança de foco",
+        "dimensao": "Cálculo",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "Menos de 2%",
+          "Entre 2% e 8%",
+          "Entre 8% e 14%",
+          "Entre 14% e 20%",
+          "Mais de 20%"
+        ],
+        "resolucao": "A diferença é de 7,4 bilhões, e \\(7{,}4/278 \\approx 2{,}7\\%\\).",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "Em outubro de 2021, a poupança teve R$ 278 bilhões em depósitos e R$ 285,4 bilhões em saques. Tomando os depósitos como base, em quanto os saques superaram os depósitos?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 0,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Mudança de foco",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 32% das questões do acervo."
+        }
+      },
+      {
+        "id": "309d79e3-a403-53a6-b6bc-e26a91d99426",
+        "numero": 7,
+        "pagina": 3,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Proporções e %",
+        "tarefa": "\\(58.685{,}62/4.111{,}28 \\approx 14{,}3\\) Ethereums. As demais falham: cerca de 106 Binance Coins, 58.686 Tethers, 297 Solanas e 32.603 Cardanos.",
+        "nivel": 2.1,
+        "mecanismo": "Análise de casos",
+        "dimensao": "Cálculo",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "Mais de 10 Ethereums",
+          "Menos de 100 Binance Coins",
+          "Aproximadamente 58 Tethers",
+          "Mais de 400 Solanas",
+          "Menos de 30.000 Cardanos"
+        ],
+        "resolucao": "\\(58.685{,}62/4.111{,}28 \\approx 14{,}3\\) Ethereums. As demais falham: cerca de 106 Binance Coins, 58.686 Tethers, 297 Solanas e 32.603 Cardanos.",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Em 18/11/2021, as cotações em dólar eram: Bitcoin 58.685,62; Ethereum 4.111,28; Binance Coin 553,42; Tether 1,00; Solana 197,32; Cardano 1,80. Um Bitcoin equivalia a:",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 0,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Análise de casos",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito básico. Em Proporções e %, fica acima de 32% das questões do acervo."
+        }
+      },
+      {
+        "id": "8818eb43-30a4-5f9e-8724-7eb26fdd4c03",
+        "numero": 8,
+        "pagina": 3,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática Financeira",
+        "tema": "Fluxos de caixa",
+        "tarefa": "Com a primeira no ato, \\(P(1 + 1/1{,}04 + 1/1{,}04^{2} + 1/1{,}04^{3}) = 3.500\\). Os fatores somam cerca de 3,775, logo \\(P \\approx 927{,}13\\).",
+        "nivel": 3.5,
+        "mecanismo": "Equivalência",
+        "dimensao": "Datas e prazos",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 875,00",
+          "R$ 910,00",
+          "R$ 927,13",
+          "R$ 964,22",
+          "R$ 1.023,63"
+        ],
+        "resolucao": "Com a primeira no ato, \\(P(1 + 1/1{,}04 + 1/1{,}04^{2} + 1/1{,}04^{3}) = 3.500\\). Os fatores somam cerca de 3,775, logo \\(P \\approx 927{,}13\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Um produto custa R$ 3.500,00 à vista ou quatro prestações mensais iguais, a primeira no ato da compra, a 4% ao mês, juros compostos. Qual o valor aproximado de cada prestação?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 2,
+            "calculo": 2,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Modelagem"
+          ],
+          "dimensoes": [
+            "Datas e prazos",
+            "Cálculo"
+          ],
+          "justificativa": "Nível 3,5: 2 etapas no caminho mais curto, monta equação ou sistema, potências, raízes ou muitas casas, conceito específico, tem armadilha de leitura. Em Fluxos de caixa, fica acima de 83% das questões do acervo."
+        }
+      },
+      {
+        "id": "90aab805-f8a2-5aaa-b3c5-c268991e4401",
+        "numero": 9,
+        "pagina": 3,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "Em juros simples a taxa é proporcional ao prazo: \\(6\\%/4 = 1{,}5\\%\\) ao trimestre.",
+        "nivel": 1.7,
+        "mecanismo": "Conversão",
+        "dimensao": "Cálculo",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "0,0147 a.t.",
+          "0,15 a.t.",
+          "0,50% a.t.",
+          "1,47% a.t.",
+          "1,50% a.t."
+        ],
+        "resolucao": "Em juros simples a taxa é proporcional ao prazo: \\(6\\%/4 = 1{,}5\\%\\) ao trimestre.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Qual a taxa trimestral equivalente a 6% ao ano em juros simples?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,7: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico, tem armadilha de leitura. Em Taxas e fatores, fica acima de 19% das questões do acervo."
+        }
+      },
+      {
+        "id": "2e7e1d50-32cd-5b27-8850-ca8cc258c53e",
+        "numero": 10,
+        "pagina": 3,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Primeiro, \\(x + y = 22\\). Pelos pontos médios, \\(24 + 64 + 20x + 24y + 56 = 30 \\times 20{,}4 = 612\\), então \\(20x + 24y = 468\\). Daí \\(y = 7\\), \\(x = 15\\) e \\(x - y = 8\\).",
+        "nivel": 3.3,
+        "mecanismo": "Modelagem",
+        "dimensao": "Álgebra",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "6",
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "resolucao": "Primeiro, \\(x + y = 22\\). Pelos pontos médios, \\(24 + 64 + 20x + 24y + 56 = 30 \\times 20{,}4 = 612\\), então \\(20x + 24y = 468\\). Daí \\(y = 7\\), \\(x = 15\\) e \\(x - y = 8\\).",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "Uma amostra de 30 cigarros tem teor de alcatrão, em mg, distribuído nas classes [10;14) com 2, [14;18) com 4, [18;22) com \\(x\\), [22;26) com \\(y\\) e [26;30] com 2. A média, pelos pontos médios, é 20,4 mg. Quanto vale \\(x - y\\)?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 2,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Modelagem",
+            "Inversão"
+          ],
+          "dimensoes": [
+            "Álgebra",
+            "Representação"
+          ],
+          "justificativa": "Nível 3,3: 3 etapas no caminho mais curto, monta equação ou sistema, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 91% das questões do acervo."
+        }
+      }
+    ]
+  },
+  {
+    "instituicao": "Banco da Amazônia",
+    "cargo": "Técnico Bancário",
+    "banca": "Cesgranrio",
+    "edital": "01/2024",
+    "data": "2024-10-20",
+    "codigo": "Prova A · G1",
+    "fonte": "Qconcursos",
+    "situacao": "definitivo",
+    "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/121419/cesgranrio-2024-banco-da-amazonia-tecnico-bancario-prova.pdf",
+    "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/121419/cesgranrio-2024-banco-da-amazonia-tecnico-bancario-gabarito.pdf",
+    "versao": 1,
+    "hash_prova": "",
+    "hash_gabarito": "",
+    "consultado": "2026-12-17",
+    "itens": [
+      {
+        "id": "4e93f113-d293-5569-acc1-79bfbce97609",
+        "numero": 31,
+        "pagina": 8,
+        "pontos": 1,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "SAC",
+        "tarefa": "A amortização é 3.000. Antes da 4ª parcela restam 21.000, com juros de 840. A parcela é 3.840.",
+        "nivel": 2.2,
+        "mecanismo": "Encadeamento",
+        "dimensao": "Datas e prazos",
+        "resposta": "D",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 4.200,00",
+          "R$ 4.080,00",
+          "R$ 3.960,00",
+          "R$ 3.840,00",
+          "R$ 3.720,00"
+        ],
+        "resolucao": "A amortização é 3.000. Antes da 4ª parcela restam 21.000, com juros de 840. A parcela é 3.840.",
+        "parecer": "analisada",
+        "obtida": "D",
+        "enunciado": "Um empréstimo de R$ 30.000,00 é pago pelo SAC em 10 parcelas mensais a 4% ao mês, a primeira um mês depois. Qual o valor da 4ª parcela?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Encadeamento",
+            "Recorrência"
+          ],
+          "dimensoes": [
+            "Datas e prazos"
+          ],
+          "justificativa": "Nível 2,2: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em SAC, fica acima de 38% das questões do acervo."
+        }
+      },
+      {
+        "id": "4621eec6-00c3-5d7b-a10c-1dc23aa5ecbb",
+        "numero": 32,
+        "pagina": 8,
+        "pontos": 1,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "\\(P = 2.303{,}38/1{,}06^{2} = 2.303{,}38/1{,}1236 = 2.050\\).",
+        "nivel": 2.0,
+        "mecanismo": "Inversão",
+        "dimensao": "Cálculo",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 2.303,26",
+          "R$ 2.050,00",
+          "R$ 2.035,27",
+          "R$ 2.026,97",
+          "R$ 2.005,00"
+        ],
+        "resolucao": "\\(P = 2.303{,}38/1{,}06^{2} = 2.303{,}38/1{,}1236 = 2.050\\).",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "Um preço P recebe dois aumentos sucessivos de 6% e chega a R$ 2.303,38. Quanto vale P?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Inversão",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,0: 1 etapa no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico. Em Taxas e fatores, fica acima de 34% das questões do acervo."
+        }
+      },
+      {
+        "id": "4ab8b33c-ae3c-57dc-a03d-61a37831ed73",
+        "numero": 33,
+        "pagina": 8,
+        "pontos": 1,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Juros compostos",
+        "tarefa": "\\(1{,}1^{4} = 1{,}4641\\) e \\(11.000 \\times 1{,}4641 = 16.105{,}10\\).",
+        "nivel": 1.3,
+        "mecanismo": "Aplicação direta",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "R$ 11.446,64",
+          "R$ 14.641,00",
+          "R$ 16.105,10",
+          "R$ 44.000,00",
+          "R$ 48.400,00"
+        ],
+        "resolucao": "\\(1{,}1^{4} = 1{,}4641\\) e \\(11.000 \\times 1{,}4641 = 16.105{,}10\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "O montante de uma aplicação é \\(M(n) = 11.000 \\times 1{,}1^{n}\\), com \\(n\\) em meses. Qual o montante após 4 meses?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 0,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,3: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito básico. Em Juros compostos, está entre as mais simples do acervo."
+        }
+      },
+      {
+        "id": "0a1a7b39-b6e2-50a6-9de5-3ba0e77f4943",
+        "numero": 34,
+        "pagina": 8,
+        "pontos": 1,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática",
+        "tema": "Sequências",
+        "tarefa": "Com razão \\(2a_{1}\\), \\(a_{n} = a_{1} + (n-1) \\times 2a_{1} = a_{1}(2n - 1)\\). Para \\(a_{1} = 2\\), \\(a_{n} = 4n - 2\\).",
+        "nivel": 2.6,
+        "mecanismo": "Modelagem",
+        "dimensao": "Álgebra",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "\\(4n - 2\\)",
+          "\\(2 + 4n\\)",
+          "\\(2n\\)",
+          "\\(2 \\times 4^{n+1}\\)",
+          "\\(2 \\times 4^{n-1}\\)"
+        ],
+        "resolucao": "Com razão \\(2a_{1}\\), \\(a_{n} = a_{1} + (n-1) \\times 2a_{1} = a_{1}(2n - 1)\\). Para \\(a_{1} = 2\\), \\(a_{n} = 4n - 2\\).",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Numa progressão aritmética, a razão é o dobro do primeiro termo. Qual pode ser o termo geral?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 2,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Modelagem",
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Álgebra"
+          ],
+          "justificativa": "Nível 2,6: 2 etapas no caminho mais curto, monta equação ou sistema, cálculo mental, conceito específico. Em Sequências, fica acima de 46% das questões do acervo."
+        }
+      },
+      {
+        "id": "632e95ea-53fb-56fd-89ae-26bb52f647d0",
+        "numero": 35,
+        "pagina": 9,
+        "pontos": 1,
+        "bloco": "Matemática Financeira",
+        "disciplina": "Matemática Financeira",
+        "tema": "Proporções e %",
+        "tarefa": "\\(Q = 0{,}8 \\times 2P = 1{,}6P\\). O desconto é \\(1 - 1/1{,}6 = 37{,}5\\%\\).",
+        "nivel": 2.8,
+        "mecanismo": "Inversão",
+        "dimensao": "Cálculo",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "37,5%",
+          "40,0%",
+          "60,0%",
+          "62,5%",
+          "80,0%"
+        ],
+        "resolucao": "\\(Q = 0{,}8 \\times 2P = 1{,}6P\\). O desconto é \\(1 - 1/1{,}6 = 37{,}5\\%\\).",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Um produto lançado ao preço P tem desconto de 20% e depois aumento de 100%, cada um sobre o preço vigente, chegando a Q. Que desconto sobre Q faz o preço voltar a P?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Inversão",
+            "Equivalência"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,8: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 63% das questões do acervo."
+        }
+      },
+      {
+        "id": "dd0e85ad-ffe8-5fc3-8999-ec9ebf69a392",
+        "numero": 36,
+        "pagina": 10,
+        "pontos": 1,
+        "bloco": "Noções de Probabilidade e Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "\\(0 \\times 0{,}2 + 1 \\times 0{,}5 + 2 \\times 0{,}3 = 1{,}1\\).",
+        "nivel": 1.8,
+        "mecanismo": "Integração",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "0,11",
+          "1,00",
+          "1,10",
+          "1,30",
+          "1,50"
+        ],
+        "resolucao": "\\(0 \\times 0{,}2 + 1 \\times 0{,}5 + 2 \\times 0{,}3 = 1{,}1\\).",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Num banco com dois serviços, 20% dos clientes não contratam nenhum, 50% contratam apenas um e 30% contratam os dois. Qual a média de serviços por cliente?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,8: 1 etapa no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 27% das questões do acervo."
+        }
+      },
+      {
+        "id": "537538d5-437e-5d1e-ad7c-554ff16c4a1c",
+        "numero": 37,
+        "pagina": 10,
+        "pontos": 1,
+        "bloco": "Noções de Probabilidade e Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Ordenados: 14, 18, 24, 28, 34, 42, 67, 71, 76. A mediana é 34. Sem incluí-la nas metades, \\(Q_{1} = (18+24)/2 = 21\\) e \\(Q_{3} = (67+71)/2 = 69\\). Soma 124.",
+        "nivel": 2.9,
+        "mecanismo": "Restrição",
+        "dimensao": "Representação",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "186",
+          "125",
+          "124",
+          "114",
+          "102"
+        ],
+        "resolucao": "Ordenados: 14, 18, 24, 28, 34, 42, 67, 71, 76. A mediana é 34. Sem incluí-la nas metades, \\(Q_{1} = (18+24)/2 = 21\\) e \\(Q_{3} = (67+71)/2 = 69\\). Soma 124.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Para os valores 67, 34, 76, 14, 24, 18, 28, 42 e 71, quanto vale a soma dos três quartis?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 2,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Restrição",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Representação"
+          ],
+          "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, sem modelagem, cálculo mental, dois conceitos combinados, tem armadilha de leitura. Em Estatística descritiva, fica acima de 82% das questões do acervo."
+        }
+      },
+      {
+        "id": "efd2247f-3cf3-5ff4-be75-faf56b18802a",
+        "numero": 38,
+        "pagina": 10,
+        "pontos": 1,
+        "bloco": "Noções de Probabilidade e Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Repetindo o 5: 2, 3, 5, 5, 7, 11. A mediana é \\((5+5)/2 = 5\\) e a moda é 5.",
+        "nivel": 2.2,
+        "mecanismo": "Análise de casos",
+        "dimensao": "Restrições",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "2",
+          "3",
+          "5",
+          "7",
+          "11"
+        ],
+        "resolucao": "Repetindo o 5: 2, 3, 5, 5, 7, 11. A mediana é \\((5+5)/2 = 5\\) e a moda é 5.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Aos dados 2, 7, 11, 5 e 3 acrescenta-se um sexto valor para que a moda e a mediana fiquem iguais. Qual é esse valor?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Análise de casos",
+            "Restrição"
+          ],
+          "dimensoes": [
+            "Restrições"
+          ],
+          "justificativa": "Nível 2,2: 2 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 55% das questões do acervo."
+        }
+      },
+      {
+        "id": "5eed8eb1-954f-5313-adf8-f37cf1243d9a",
+        "numero": 39,
+        "pagina": 10,
+        "pontos": 1,
+        "bloco": "Noções de Probabilidade e Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Total de jovens: \\(4+5+10+1=20\\). Percentuais: 16 anos \\(4/20=20\\%\\), 17 anos \\(5/20=25\\%\\), 18 anos \\(10/20=50\\%\\) e 19 anos \\(1/20=5\\%\\). Só o gráfico A tem essas fatias com as cores certas.",
+        "nivel": 2.4,
+        "mecanismo": "Conversão",
+        "dimensao": "Representação",
+        "resposta": "A",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "16 anos 20%, 17 anos 25%, 18 anos 50%, 19 anos 5%",
+          "Quatro fatias de 25%",
+          "Rótulos 16 anos 25%, 17 anos 20%, 18 anos 5%, 19 anos 50%, sobre fatias do tamanho das de A",
+          "Fatias rotuladas com as contagens 4, 5, 10 e 1",
+          "16 anos 25%, 17 anos 20%, 18 anos 5%, 19 anos 50%"
+        ],
+        "resolucao": "Total de jovens: \\(4+5+10+1=20\\). Percentuais: 16 anos \\(4/20=20\\%\\), 17 anos \\(5/20=25\\%\\), 18 anos \\(10/20=50\\%\\) e 19 anos \\(1/20=5\\%\\). Só o gráfico A tem essas fatias com as cores certas.",
+        "parecer": "analisada",
+        "obtida": "A",
+        "enunciado": "Um grupo de jovens tem idades entre 16 e 19 anos, com a distribuição do gráfico de barras. Qual gráfico de setores mostra, em percentual, as frequências dessas idades?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Representação"
+          ],
+          "justificativa": "Nível 2,4: 2 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Estatística descritiva, fica acima de 64% das questões do acervo."
+        }
+      },
+      {
+        "id": "a1ff7c7a-c3a2-561c-a2d4-02e27e424bf4",
+        "numero": 40,
+        "pagina": 12,
+        "pontos": 1,
+        "bloco": "Noções de Probabilidade e Estatística",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "Some as faixas em sequência: 23, 57, 88, 100 e 108.",
+        "nivel": 1.4,
+        "mecanismo": "Recorrência",
+        "dimensao": "Representação",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "23, 34, 31, 12, 8",
+          "23, 57, 88, 100, 108",
+          "108, 100, 88, 57, 23",
+          "108, 108, 108, 108, 108",
+          "85, 51, 20, 8, 0"
+        ],
+        "resolucao": "Some as faixas em sequência: 23, 57, 88, 100 e 108.",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "Cinco faixas salariais têm 23, 34, 31, 12 e 8 funcionários. Quais os valores da coluna de frequência acumulada?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Recorrência",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Representação"
+          ],
+          "justificativa": "Nível 1,4: 1 etapa no caminho mais curto, sem modelagem, cálculo mental, conceito específico. Em Estatística descritiva, fica acima de 3% das questões do acervo."
+        }
+      }
+    ]
+  },
+  {
+    "instituicao": "Banco da Amazônia",
+    "cargo": "Técnico Bancário",
+    "banca": "Cesgranrio",
+    "edital": "01/2018",
+    "data": "2018-04-29",
+    "codigo": "G1",
+    "fonte": "Direção Concursos",
+    "situacao": "resolução publicada",
+    "prova": "https://cdn.direcaoconcursos.com.br/uploads/2023/02/cesgranrio-2018-banco-da-amazonia-tecnico-bancario-prova.pdf",
+    "gabarito": "https://concursos.estrategia.com/portal/matematica-basa-prova-resolvida-e-gabarito/",
+    "versao": 1,
+    "hash_prova": "",
+    "hash_gabarito": "",
+    "consultado": "2026-12-17",
+    "itens": [
+      {
+        "id": "183f9e9b-9117-5f64-9ee1-a04209861fc8",
+        "numero": 6,
+        "pagina": 4,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Proporções e %",
+        "tarefa": "Em metros: \\(12 \\times 0{,}147 = 1{,}764\\); \\(4 \\times 376{,}5 = 1.506\\); \\(8 \\times 131{,}25 = 1.050\\). O total é 2.557,764, e um terço é 852,588.",
+        "nivel": 2.9,
+        "mecanismo": "Conversão",
+        "dimensao": "Cálculo",
+        "resposta": "C",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "6.385,500",
+          "2.557,764",
+          "852,588",
+          "94,302",
+          "31,434"
+        ],
+        "resolucao": "Em metros: \\(12 \\times 0{,}147 = 1{,}764\\); \\(4 \\times 376{,}5 = 1.506\\); \\(8 \\times 131{,}25 = 1.050\\). O total é 2.557,764, e um terço é 852,588.",
+        "parecer": "analisada",
+        "obtida": "C",
+        "enunciado": "Um fio é a soma de 24 fios menores: 12 de 14,7 cm, 4 de 0,3765 km e 8 de 13,125 dam. Ele é dividido em 3 partes iguais. Quanto mede cada parte, em metros?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 1,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Conversão",
+            "Mudança de escala"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 2,9: 3 etapas no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico, tem armadilha de leitura. Em Proporções e %, fica acima de 68% das questões do acervo."
+        }
+      },
+      {
+        "id": "79d206c6-4011-5925-a975-eaca4e0c50d7",
+        "numero": 8,
+        "pagina": 4,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática Financeira",
+        "tema": "Taxas e fatores",
+        "tarefa": "\\((1+i)^{12} = 1{,}0609^{6}\\), logo \\((1+i)^{2} = 1{,}0609\\) e \\(1 + i = 1{,}03\\). Taxa de 3%.",
+        "nivel": 3.1,
+        "mecanismo": "Equivalência",
+        "dimensao": "Cálculo",
+        "resposta": "E",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "1,045%",
+          "1,450%",
+          "3,045%",
+          "3,450%",
+          "3,000%"
+        ],
+        "resolucao": "\\((1+i)^{12} = 1{,}0609^{6}\\), logo \\((1+i)^{2} = 1{,}0609\\) e \\(1 + i = 1{,}03\\). Taxa de 3%.",
+        "parecer": "analisada",
+        "obtida": "E",
+        "enunciado": "Um capital rende 6,09% ao mês, juros compostos, por 6 meses. Que taxa mensal composta daria o mesmo montante em 12 meses?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 2,
+            "modelagem": 1,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 1
+          },
+          "mecanismos": [
+            "Equivalência",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Cálculo",
+            "Álgebra"
+          ],
+          "justificativa": "Nível 3,1: 2 etapas no caminho mais curto, traduz o texto em conta, contas com decimais ou frações, conceito específico, exige estratégia pouco evidente. Em Taxas e fatores, fica acima de 88% das questões do acervo."
+        }
+      },
+      {
+        "id": "3809629b-5d93-501c-beec-48474fcfab4d",
+        "numero": 9,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Probabilidade e Estatística",
+        "tema": "Estatística descritiva",
+        "tarefa": "\\(0{,}3 \\times 4 + 0{,}7 \\times 6 = 5{,}4\\) anos.",
+        "nivel": 1.6,
+        "mecanismo": "Integração",
+        "dimensao": "Cálculo",
+        "resposta": "D",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [
+          "5 anos",
+          "5,3 anos",
+          "6 anos",
+          "5,4 anos",
+          "5,7 anos"
+        ],
+        "resolucao": "\\(0{,}3 \\times 4 + 0{,}7 \\times 6 = 5{,}4\\) anos.",
+        "parecer": "analisada",
+        "obtida": "D",
+        "enunciado": "Dos clientes de um banco, 30% são homens, com vínculo médio de 4 anos, e 70% são mulheres, com vínculo médio de 6 anos. Qual o vínculo médio de todos os clientes?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 1,
+            "modelagem": 0,
+            "calculo": 1,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Integração",
+            "Aplicação direta"
+          ],
+          "dimensoes": [
+            "Cálculo"
+          ],
+          "justificativa": "Nível 1,6: 1 etapa no caminho mais curto, sem modelagem, contas com decimais ou frações, conceito específico. Em Estatística descritiva, fica acima de 15% das questões do acervo."
+        }
+      },
+      {
+        "id": "36af87ca-22f2-5d62-9b79-977dbe430ffb",
+        "numero": 10,
+        "pagina": 5,
+        "pontos": null,
+        "bloco": "Matemática",
+        "disciplina": "Matemática",
+        "tema": "Funções",
+        "tarefa": "(II) dá \\(x > 2\\). (I) vira \\(x^{2} - 6x + 8 < 0\\), isto é, \\(2 < x < 4\\). Com \\(x > 2\\), falta exigir \\(x < 4\\), que é a alternativa \\(4x - 16 < 0\\).",
+        "nivel": 2.7,
+        "mecanismo": "Restrição",
+        "dimensao": "Álgebra",
+        "resposta": "B",
+        "anulada": false,
+        "formato": "ABCDE",
+        "opcoes": [],
+        "resolucao": "(II) dá \\(x > 2\\). (I) vira \\(x^{2} - 6x + 8 < 0\\), isto é, \\(2 < x < 4\\). Com \\(x > 2\\), falta exigir \\(x < 4\\), que é a alternativa \\(4x - 16 < 0\\).",
+        "parecer": "analisada",
+        "obtida": "B",
+        "enunciado": "Considere as inequações \\(5x - 7 > x^{2} - x + 1\\) (I) e \\(x + 6 > -x + 10\\) (II). Para que toda solução de (II) também seja solução de (I), \\(x\\) precisa satisfazer qual inequação?",
+        "fonte_extra": "",
+        "classificacao": {
+          "criterios": {
+            "etapas": 3,
+            "modelagem": 1,
+            "calculo": 0,
+            "conceito": 1,
+            "armadilha": 0,
+            "estrategia": 0
+          },
+          "mecanismos": [
+            "Restrição",
+            "Conversão"
+          ],
+          "dimensoes": [
+            "Álgebra",
+            "Restrições"
+          ],
+          "justificativa": "Nível 2,7: 3 etapas no caminho mais curto, traduz o texto em conta, cálculo mental, conceito específico. Em Funções, fica acima de 41% das questões do acervo."
+        }
+      }
+    ]
+  }
+]

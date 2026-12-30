@@ -1,0 +1,124 @@
+{
+  "plano": "Comece com cinco questões de porcentagem. Depois da correção, revise os cálculos que errou e refaça a lista sem consultar a teoria. O objetivo é superar 80% em uma nova avaliação.",
+  "listas": [
+    {
+      "titulo": "Porcentagem no dia a dia",
+      "teoria": "Porcentagem é uma fração de 100. Para calcular 15% de 200, multiplique 200 por 0,15. O resultado é 30.\n\nPara um aumento de 15%, multiplique o valor inicial por 1,15. Para uma redução de 15%, use 0,85.\n\nEm mudanças sucessivas a base muda. Um aumento de 10% seguido de queda de 10% transforma 100 em 110 e depois em 99.",
+      "questoes": [
+        {
+          "conteudo": "Parte de um total",
+          "nivel": 1,
+          "mecanismos": [
+            "contextualização"
+          ],
+          "dimensoes": [
+            "modelagem"
+          ],
+          "enunciado": "Uma agência recebeu 240 solicitações de crédito. Se 15% foram encaminhadas para revisão, quantas solicitações serão revisadas?",
+          "opcoes": [
+            "24",
+            "30",
+            "36",
+            "40",
+            "48"
+          ],
+          "correta": 2,
+          "resolucao": "10% de 240 são 24. A metade disso, 12, corresponde a 5%. Somando, 15% de 240 são 36 solicitações.",
+          "nivel_solicitado": 1
+        },
+        {
+          "conteudo": "Variação relativa",
+          "nivel": 2,
+          "mecanismos": [
+            "conversão representacional"
+          ],
+          "dimensoes": [
+            "conversão"
+          ],
+          "figura": {
+            "titulo": "Contas abertas por mês",
+            "barras": {
+              "Março": 160,
+              "Abril": 200
+            }
+          },
+          "enunciado": "Qual foi o crescimento percentual do número de contas abertas de março para abril?",
+          "opcoes": [
+            "15%",
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+          ],
+          "correta": 2,
+          "resolucao": "O aumento foi de 40 contas. A base é março. Dividindo 40 por 160 obtemos 0,25, ou 25%.",
+          "nivel_solicitado": 2
+        },
+        {
+          "conteudo": "Desconto",
+          "nivel": 2,
+          "mecanismos": [
+            "encadeamento"
+          ],
+          "dimensoes": [
+            "modelagem"
+          ],
+          "enunciado": "Uma tarifa anual de R$ 360 recebeu desconto de 12,5%. Quanto o cliente pagou?",
+          "opcoes": [
+            "R$ 305",
+            "R$ 315",
+            "R$ 320",
+            "R$ 325",
+            "R$ 345"
+          ],
+          "correta": 1,
+          "resolucao": "12,5% correspondem a \\(1/8\\). A oitava parte de 360 é 45. Restam \\(360 - 45 = 315\\) reais.",
+          "nivel_solicitado": 2.5
+        },
+        {
+          "conteudo": "Valor inicial",
+          "nivel": 3,
+          "mecanismos": [
+            "inversão"
+          ],
+          "dimensoes": [
+            "modelagem"
+          ],
+          "enunciado": "Após um reajuste de 20%, uma mensalidade passou a custar R$ 144. Qual era seu valor antes do reajuste?",
+          "opcoes": [
+            "R$ 115,20",
+            "R$ 118",
+            "R$ 120",
+            "R$ 124",
+            "R$ 126"
+          ],
+          "correta": 2,
+          "resolucao": "O valor final equivale a 120% do inicial. Dividindo 144 por 1,20, obtemos R$ 120.",
+          "nivel_solicitado": 3
+        },
+        {
+          "conteudo": "Variações sucessivas",
+          "nivel": 3,
+          "mecanismos": [
+            "encadeamento",
+            "interdependência"
+          ],
+          "dimensoes": [
+            "profundidade lógica"
+          ],
+          "enunciado": "O saldo de uma aplicação cresceu 25% e depois caiu 20% sobre o novo valor. Qual foi a variação em relação ao saldo inicial?",
+          "opcoes": [
+            "Queda de 5%",
+            "Queda de 2%",
+            "Aumento de 5%",
+            "Aumento de 2%",
+            "Nenhuma variação"
+          ],
+          "correta": 4,
+          "resolucao": "Os fatores são 1,25 e 0,80. O produto é 1. Por exemplo, R$ 100 passam a R$ 125 e voltam a R$ 100.",
+          "nivel_solicitado": 3.5
+        }
+      ]
+    }
+  ]
+}

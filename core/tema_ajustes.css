@@ -1,0 +1,22 @@
+/* Ajustes à mão do tema escuro: o que a regra automática de core/tema.py não acerta sozinha. */
+
+/* Página um tom abaixo dos cartões (no claro a página é quase branca e os cartões, brancos). */
+html.escuro body,html.escuro body.legal{background-color:#0f151b}
+
+
+/* Selo dentro do painel escuro: o código das telas fixa o texto escuro no próprio selo. */
+html.escuro .tag[style]{color:#e3f3bd !important}
+
+/* Figuras recortadas da prova (PDF): ficam no papel branco, como na prova, para os traços pretos aparecerem. */
+html.escuro .original .abrirFigura{background-color:#fff;border-color:#3d4d5c}
+html.escuro .zoomArea img{background-color:#fff}
+
+/* Figuras desenhadas pelo app (visuais.js): texto do SVG sai preto se ninguém mandar outra cor. */
+html.escuro .visual svg text{fill:currentColor}
+html.escuro .diagram line{stroke:#9fb59f}
+html.escuro .diagram circle{stroke:#e8edf1}
+html.escuro .cans svg text{fill:#18212b}
+
+/* Campos */
+html.escuro input::placeholder,html.escuro textarea::placeholder{color:#7d8a96}
+html.escuro input:-webkit-autofill{-webkit-text-fill-color:#dae2ea;box-shadow:0 0 0 40px #171e23 inset}

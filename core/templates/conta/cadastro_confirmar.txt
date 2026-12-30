@@ -1,0 +1,11 @@
+{% autoescape off %}Olá.
+
+Para criar sua conta no Vortte Concursos, confirme seu e-mail e crie sua senha neste link:
+{{ link }}
+
+O link vale por 24 horas.
+
+Não pediu? Pode ignorar este e-mail. Sem o link, nenhuma conta é criada.
+
+Vortte Concursos
+{% endautoescape %}

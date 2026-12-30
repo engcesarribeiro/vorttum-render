@@ -1,0 +1,178 @@
+{
+ "M013": {
+  "nome": "inversão",
+  "definicao": "Pede a causa a partir do efeito, ou a entrada a partir da saída."
+ },
+ "M014": {
+  "nome": "reconstrução",
+  "definicao": "Pede para remontar um objeto a partir de pedaços dele."
+ },
+ "M015": {
+  "nome": "generalização",
+  "definicao": "Pede que a resposta valha para todo n ou para qualquer valor."
+ },
+ "M017": {
+  "nome": "otimização",
+  "definicao": "Troca \"calcule\" por \"ache o maior ou o menor\"."
+ },
+ "M019": {
+  "nome": "classificação",
+  "definicao": "Pede para enquadrar o objeto em categorias."
+ },
+ "M026": {
+  "nome": "encadeamento",
+  "definicao": "A resposta de uma etapa vira dado da próxima."
+ },
+ "M027": {
+  "nome": "integração",
+  "definicao": "Obriga a juntar conceitos de áreas diferentes."
+ },
+ "M028": {
+  "nome": "ramificação",
+  "definicao": "Força a separar o problema em casos."
+ },
+ "M029": {
+  "nome": "aninhamento",
+  "definicao": "Coloca uma estrutura dentro de outra."
+ },
+ "M030": {
+  "nome": "interdependência",
+  "definicao": "Cria partes que só se resolvem juntas."
+ },
+ "M031": {
+  "nome": "simultaneidade",
+  "definicao": "Põe processos acontecendo ao mesmo tempo."
+ },
+ "M032": {
+  "nome": "recursividade",
+  "definicao": "Define o objeto por meio dele mesmo."
+ },
+ "M036": {
+  "nome": "abstração",
+  "definicao": "Troca números por letras e casos por classes."
+ },
+ "M039": {
+  "nome": "conversão representacional",
+  "definicao": "Obriga a passar de um registro para outro."
+ },
+ "M040": {
+  "nome": "parametrização",
+  "definicao": "Introduz um parâmetro no lugar de um número."
+ },
+ "M041": {
+  "nome": "construção auxiliar",
+  "definicao": "Exige criar um elemento que não está no problema."
+ },
+ "M043": {
+  "nome": "mudança de perspectiva",
+  "definicao": "Obriga a olhar por outro ângulo, como contar o complementar."
+ },
+ "M044": {
+  "nome": "mudança de escala",
+  "definicao": "Muda a escala ou a unidade das grandezas."
+ },
+ "M045": {
+  "nome": "modelagem",
+  "definicao": "Deixa para o aluno montar o modelo."
+ },
+ "M046": {
+  "nome": "restrição",
+  "definicao": "Acrescenta uma condição que a resposta precisa cumprir."
+ },
+ "M047": {
+  "nome": "exceção",
+  "definicao": "Cria um caso especial que foge da regra."
+ },
+ "M048": {
+  "nome": "condicionamento",
+  "definicao": "Introduz um \"dado que\" que muda o espaço de possibilidades."
+ },
+ "M049": {
+  "nome": "mudança de regime",
+  "definicao": "A regra muda a partir de um certo ponto."
+ },
+ "M051": {
+  "nome": "condições de contorno",
+  "definicao": "Fixa limites nas pontas que mudam a resposta."
+ },
+ "M054": {
+  "nome": "limiares",
+  "definicao": "O comportamento muda quando um valor é cruzado."
+ },
+ "M055": {
+  "nome": "não linearização",
+  "definicao": "Troca uma relação proporcional por uma que não é."
+ },
+ "M057": {
+  "nome": "ruptura de padrão",
+  "definicao": "A questão parece de um tipo conhecido, mas não é."
+ },
+ "M061": {
+  "nome": "descoberta de relações",
+  "definicao": "Esconde uma relação que o aluno precisa perceber."
+ },
+ "M062": {
+  "nome": "seleção de método",
+  "definicao": "Vários métodos funcionam; escolher bem encurta muito."
+ },
+ "M067": {
+  "nome": "caminhos improdutivos",
+  "definicao": "O caminho óbvio leva a um beco sem saída ou a contas enormes."
+ },
+ "M069": {
+  "nome": "sofisticação operacional",
+  "definicao": "Deixa cada conta mais difícil."
+ },
+ "M070": {
+  "nome": "precisão",
+  "definicao": "Exige mais rigor numérico."
+ },
+ "M071": {
+  "nome": "ampliação dimensional",
+  "definicao": "Passa de 2D para 3D, ou de duas variáveis para três."
+ },
+ "M072": {
+  "nome": "repetição dependente",
+  "definicao": "Repete uma operação usando o resultado anterior."
+ },
+ "M077": {
+  "nome": "aleatoriedade",
+  "definicao": "Introduz um sorteio ou acaso."
+ },
+ "M078": {
+  "nome": "variabilidade temporal",
+  "definicao": "Faz as grandezas mudarem com o tempo."
+ },
+ "M079": {
+  "nome": "inconfiabilidade",
+  "definicao": "Introduz fontes que podem mentir ou errar."
+ },
+ "M085": {
+  "nome": "análise de cenários",
+  "definicao": "Pede para olhar vários cenários possíveis."
+ },
+ "M089": {
+  "nome": "contraexemplificação",
+  "definicao": "Pede um exemplo que derrube a afirmação."
+ },
+ "M090": {
+  "nome": "discriminação",
+  "definicao": "Coloca alternativas muito parecidas. Fronteira com M106: este deixa as alternativas parecidas na forma (3/4 e 4/3); M106 usa o resultado de erros previsíveis."
+ },
+ "M091": {
+  "nome": "avaliação crítica",
+  "definicao": "Pede para julgar afirmações como certas ou erradas."
+ },
+ "M092": {
+  "nome": "completude",
+  "definicao": "Exige todas as soluções, não só uma."
+ },
+ "M096": {
+  "nome": "robustez",
+  "definicao": "Exige que a resposta valha em todos os casos, inclusive os de borda."
+ },
+ "M097": {
+  "nome": "evocação",
+  "definicao": "Faz a solução depender de lembrar algo de memória."
+ }
+}

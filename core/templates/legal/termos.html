@@ -1,0 +1,47 @@
+{% extends "legal/base.html" %}{% block titulo %}Termos de uso{% endblock %}{% block corpo %}
+<h1>Termos de uso</h1>
+<p>Estes termos valem para quem usa o Vortte Concursos, a plataforma de estudo de matemática para concursos oferecida por <b>{{ c.nome }}</b> ({{ c.documento }}), com endereço em {{ c.endereco }}. Para usar o Vortte, você precisa aceitar estes termos e a <a href="/privacidade/">política de privacidade</a> na tela de aceite que aparece no primeiro acesso e a cada nova versão. Sem o aceite, só ficam abertos os documentos, baixar seus dados, excluir a conta e sair.</p>
+
+<h2>1. O que o Vortte oferece</h2>
+<ul><li>O Método Vortte: um mapa de estudo montado pelo edital do seu concurso (ou por uma área, até o edital entrar), prova diagnóstica, folhas de questões por assunto, revisões e testes de nível, estudados em ciclos de pomodoros.</li>
+<li>Treinos livres por nível e assunto, montados por inteligência artificial a partir do que você escolher.</li>
+<li>Para que o uso da inteligência artificial seja justo para todos, cada conta tem limites diários (treinos, conversas, folhas novas e pedidos de edital). Quando um limite é atingido, o que já está pronto continua disponível e o resto libera no dia seguinte.</li>
+<li>Banco de Dúvidas, com explicação guiada pela inteligência artificial e resolução, e conversa com a inteligência artificial sobre as questões.</li>
+<li>Painel de desempenho, previsões de estudo e perfil.</li></ul>
+<p>O Vortte é material de estudo. Ele não garante aprovação em concurso, nem nota mínima. As previsões de estudo são estimativas feitas com o ritmo que você informa e o seu desempenho até ali, e não são promessa de prazo.</p>
+
+<h2>2. Sua conta</h2>
+<ul><li>Para usar, você precisa ter 18 anos ou mais. Quem tem de 12 a 17 anos só pode usar com autorização e acompanhamento do responsável legal, e informa o nome e o e-mail dele no aceite destes termos. Menores de 12 anos não podem usar.</li>
+<li>Os dados do cadastro precisam ser verdadeiros. Você pode corrigir nome, e-mail, WhatsApp e cidade a qualquer momento na aba Perfil.</li>
+<li>A conta é pessoal. Não compartilhe login e senha. Se perceber acesso de outra pessoa, troque a senha no Perfil e avise pelo e-mail {{ c.email }}.</li></ul>
+
+<h2>3. Acesso, compra e reembolso</h2>
+<ul><li>Hoje a conta é criada pela equipe do Vortte ou por um link de cadastro, e o acesso não tem prazo de validade.</li>
+<li>O Vortte não recebe pagamento dentro do app. Quando houver venda, a oferta vai dizer onde a compra é feita e por quanto tempo vale o acesso, e estes termos serão atualizados antes.</li>
+<li>Se você comprar pela internet, pode desistir em até 7 dias depois da compra e receber o valor de volta, como manda o art. 49 do Código de Defesa do Consumidor, pelo e-mail {{ c.email }}.</li></ul>
+
+<h2>4. Uso permitido</h2>
+<ul><li>O material é para o seu estudo pessoal.</li>
+<li>Não é permitido copiar em massa, revender, publicar ou distribuir folhas, questões, resoluções, teoria ou treinos, nem tentar burlar limites ou acessar áreas e dados de outras pessoas.</li>
+<li>Quem descumprir pode ter a conta suspensa ou encerrada, depois de aviso, salvo em caso grave.</li></ul>
+
+<h2>5. Conteúdo</h2>
+<ul><li>As questões de provas anteriores são de bancas e órgãos públicos e aparecem com a fonte. As adaptações, classificações, resoluções, teoria e a Metodologia Vortte pertencem a {{ c.nome }}.</li>
+<li>As folhas do Método, os treinos, as explicações guiadas e as respostas da conversa são gerados por inteligência artificial, e as questões passam por conferência automática. Mesmo assim, podem ter erro. Se achar algum, toque em "Reportar erro" na questão ou avise pelo e-mail {{ c.email }} que a questão é revisada.</li>
+<li>Gabaritos e regras de provas podem mudar. Confira sempre o edital do seu concurso.</li></ul>
+
+<h2>6. Disponibilidade</h2>
+<p>O Vortte pode ficar fora do ar por alguns minutos em atualizações ou por falha de servidor. Paradas longas são avisadas pelo e-mail ou WhatsApp do cadastro.</p>
+
+<h2>7. Responsabilidade</h2>
+<p>{{ c.nome }} responde pelo serviço como manda o Código de Defesa do Consumidor. Não responde pelo resultado em provas nem por decisões de estudo que você tome com base no material.</p>
+
+<h2>8. Encerramento da conta</h2>
+<p>Você pode excluir a conta quando quiser, na aba Perfil, em "Excluir minha conta". A exclusão não dá direito a reembolso fora do prazo do item 3.</p>
+
+<h2>9. Mudanças nestes termos</h2>
+<p>Se os termos mudarem de forma relevante, o Vortte mostra a nova versão no próximo acesso e pede o seu aceite antes de continuar.</p>
+
+<h2>10. Lei e foro</h2>
+<p>Valem as leis brasileiras. Como consumidor, você pode resolver qualquer conflito no foro do seu domicílio. Para os demais casos, fica eleito o foro de {{ c.foro }}.</p>
+{% endblock %}

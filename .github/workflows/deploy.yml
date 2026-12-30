@@ -1,0 +1,211 @@
+# CÓPIA TEMPORÁRIA no repositório público (30/12/2026 a ~01/01/2027), enquanto os minutos do Actions do
+# repositório privado engcesarribeiro/vortte-concursos estão no fim. O original continua lá; este ramo é só espelho.
+# Diferenças do original: roda no ramo vortte-ci; não mostra o journal no log (log de repositório público é aberto);
+# sem os segredos do droplet, só os testes rodam e o deploy é pulado com aviso (o worker já volta sozinho com o
+# código novo pelo --vigiar, e o kit publica pelo webhook do privado).
+name: Vortte - testes e deploy (espelho)
+
+on:
+  push:
+    branches: [vortte-ci]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vortte-deploy-producao
+  cancel-in-progress: false
+
+jobs:
+  testes:
+    name: Testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Rodar testes
+        env:
+          SECRET_KEY: teste-ci
+          SQLITE_PATH: /tmp/ci.sqlite3
+        run: python manage.py test
+
+  testes-postgres:
+    name: Testes no PostgreSQL
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: vortte
+          POSTGRES_PASSWORD: teste-ci
+          POSTGRES_DB: vortte
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U vortte"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Rodar testes
+        env:
+          SECRET_KEY: teste-ci
+          PGHOST: localhost
+          PGPORT: "5432"
+          PGDATABASE: vortte
+          PGUSER: vortte
+          PGPASSWORD: teste-ci
+          PGSSLMODE: disable
+        run: python manage.py test --noinput
+
+  dependencias:
+    # Achado B9 da auditoria: procura falha conhecida nas versões do requirements.txt.
+    # Não segura o deploy (o deploy não depende deste job): fica vermelho no Actions para
+    # avisar. A CVE-2026-137940 do Pillow está liberada porque fica no ImageMath, que o app
+    # não usa, e ainda não tem versão corrigida (ver requirements.txt).
+    name: Falhas conhecidas nas dependências
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pip-audit==2.10.1  # versão fixa (achado N22)
+      - run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
+
+  deploy:
+    name: Enviar para o droplet
+    needs: [testes, testes-postgres]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir segredos do droplet
+        id: segredos
+        env:
+          SSH_KEY: ${{ secrets.DROPLET_SSH_KEY }}
+          HOST: ${{ secrets.DROPLET_HOST }}
+          USER: ${{ secrets.DROPLET_USER }}
+        run: |
+          if [ -n "$SSH_KEY" ] && [ -n "$HOST" ] && [ -n "$USER" ]; then echo "tem=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Sem DROPLET_SSH_KEY, DROPLET_HOST e DROPLET_USER neste repositório: deploy pulado (só testes)."; fi
+
+      - uses: actions/checkout@v4
+        if: steps.segredos.outputs.tem == '1'
+
+      - name: Preparar chave SSH
+        if: steps.segredos.outputs.tem == '1'
+        env:
+          SSH_KEY: ${{ secrets.DROPLET_SSH_KEY }}
+          HOST: ${{ secrets.DROPLET_HOST }}
+          HOST_KEY: ${{ secrets.DROPLET_HOST_KEY }}
+        run: |
+          test -n "$SSH_KEY" && test -n "$HOST" || { echo "Cadastre DROPLET_HOST, DROPLET_USER e DROPLET_SSH_KEY em Settings > Secrets > Actions"; exit 1; }
+          # Achado B15: a chave do servidor vem do segredo (conferida uma vez pelo dono), não do ssh-keyscan
+          # de cada execução, que aceitaria a chave de quem estivesse no meio do caminho.
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          if [ -n "$HOST_KEY" ]; then
+            # A linha do .pub é "tipo chave comentário": o known_hosts quer "host tipo chave".
+            printf '%s\n' "$HOST_KEY" | awk -v h="$HOST" 'NF>=2 {print h, $1, $2}' > ~/.ssh/known_hosts
+            test -s ~/.ssh/known_hosts || { echo "DROPLET_HOST_KEY não parece uma chave pública SSH"; exit 1; }
+          else
+            # Enquanto o segredo não existe, o deploy segue como antes, com o aviso no resumo do Actions.
+            echo "::warning::Cadastre DROPLET_HOST_KEY (saída de: cat /etc/ssh/ssh_host_ed25519_key.pub no droplet) em Settings > Secrets > Actions. Até lá a chave do servidor vem do ssh-keyscan (achado B15)."
+            ssh-keyscan -H "$HOST" > ~/.ssh/known_hosts
+          fi
+          chmod 644 ~/.ssh/known_hosts
+          printf 'Host *\n  StrictHostKeyChecking yes\n' > ~/.ssh/config
+
+      - name: Enviar cópia para conferência
+        if: steps.segredos.outputs.tem == '1'
+        env:
+          HOST: ${{ secrets.DROPLET_HOST }}
+          USER: ${{ secrets.DROPLET_USER }}
+        run: |
+          # Pasta na casa do usuário do deploy, fechada para os outros (achado Q61 da auditoria de 30/12: era um nome
+          # fixo no /tmp, de onde o .service saía para o systemd com sudo).
+          ssh -i ~/.ssh/id_deploy "$USER@$HOST" 'mkdir -p -m 700 vortte-release && chmod 700 vortte-release'
+          rsync -az --delete-after \
+            --exclude '.git/' --exclude '.github/' --exclude '.venv/' \
+            --exclude 'public/' --exclude '*.sqlite3' --exclude '*.sqlite3-*' \
+            --exclude '__pycache__/' --exclude 'var/' \
+            -e "ssh -i ~/.ssh/id_deploy" \
+            ./ "$USER@$HOST:vortte-release/"
+
+      - name: Esperar o kit publicar, reiniciar o worker
+        if: steps.segredos.outputs.tem == '1'
+        env:
+          HOST: ${{ secrets.DROPLET_HOST }}
+          USER: ${{ secrets.DROPLET_USER }}
+        run: |
+          ssh -i ~/.ssh/id_deploy "$USER@$HOST" 'bash -s' <<'REMOTO'
+          set -euo pipefail
+          S="sudo"
+          KIT=/opt/apps/vortte-concursos
+          NOVO="$HOME/vortte-release"
+
+          # Quem publica o código, roda a migração e reinicia o site é o kit (webhook do GitHub).
+          # Aqui a gente só espera ele terminar e confere que a versão no ar é esta.
+          echo "== Esperando o kit publicar esta versão"
+          ok=""
+          for i in $(seq 1 60); do
+            dif=$($S diff -rq --exclude=__pycache__ --exclude=var --exclude=public --exclude=staticfiles \
+                  --exclude='*.sqlite3' --exclude=.git --exclude=.github "$NOVO/" "$KIT/current/" 2>&1 \
+                  | grep -v "^Only in $KIT/current" || true)
+            if [ -z "$dif" ]; then ok=1; break; fi
+            sleep 5
+          done
+          if [ -z "$ok" ]; then echo "O kit não publicou esta versão em 5 minutos. Diferenças:"; echo "$dif" | head -20; exit 1; fi
+          echo "Versão no ar confere com este commit."
+
+          # Achados M6 e M7 da auditoria (27/12/2026). A chave de gerenciamento do OpenRouter não
+          # fica no servidor (a troca do LEGAL_EMAIL antigo já rodou e saiu, achado B26). Só apaga a linha exata,
+          # não mostra nenhum valor e reinicia o site se mudou algo. Sem a linha, não faz nada.
+          ENV=/etc/kit/env/vortte-concursos.env
+          if $S test -f "$ENV"; then
+            mudou=""
+            if $S grep -q '^OPENROUTER_MANAGEMENT_KEY=' "$ENV"; then
+              $S sed -i '/^OPENROUTER_MANAGEMENT_KEY=/d' "$ENV"; mudou=1
+              echo "== OPENROUTER_MANAGEMENT_KEY tirada do .env"
+            fi
+            for v in LEGAL_EMAIL LEGAL_ENCARREGADO; do
+              if $S grep -q "^$v=" "$ENV"; then echo "Aviso: $v está no .env e troca o valor do código."; fi
+            done
+            if [ -n "$mudou" ]; then $S systemctl restart kit-vortte-concursos; fi
+          fi
+
+          echo "== Worker (gerador de treinos, folhas do Método e explicações)"
+          $S install -m 644 "$NOVO/deploy/vortte-worker.service" /etc/systemd/system/vortte-worker.service
+          $S systemctl daemon-reload
+          $S systemctl enable --quiet vortte-worker
+          $S systemctl restart vortte-worker
+
+          rm -rf "$NOVO"
+
+          sleep 3
+          $S systemctl is-active --quiet kit-vortte-concursos || { echo 'Site parado. Veja no droplet: sudo journalctl -u kit-vortte-concursos -n 40'; exit 1; }
+          $S systemctl is-active --quiet vortte-worker || { echo 'Worker parado. Veja no droplet: sudo journalctl -u vortte-worker -n 40'; exit 1; }
+          echo "Deploy concluído"
+          REMOTO
+
+      - name: Conferir site no ar
+        if: steps.segredos.outputs.tem == '1'
+        run: |
+          for i in 1 2 3 4 5; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' https://concursos.vortte.com.br/entrar/ || true)
+            echo "Tentativa $i: HTTP $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 5
+          done
+          exit 1

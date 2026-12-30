@@ -1,0 +1,11 @@
+{% autoescape off %}Olá.
+
+Alguém pediu para criar uma conta no Vortte Concursos com este e-mail, mas ele já tem conta.
+
+Para entrar: {{ entrar }}
+Esqueceu a senha? Peça uma nova: {{ esqueci }}
+
+Não foi você? Pode ignorar este e-mail. Nada mudou na sua conta.
+
+Vortte Concursos
+{% endautoescape %}
